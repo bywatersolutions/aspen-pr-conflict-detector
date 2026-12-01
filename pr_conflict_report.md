@@ -1,14 +1,14 @@
 # Aspen PR Conflict Report
 
-Found **74** potential conflict(s) across **1** repository.
+Found **79** potential conflict(s) across **1** repository.
 
 ## Aspen-Discovery/aspen-discovery
 
-### Cluster 1 — 38 PRs, 58 conflict(s)
+### Cluster 1 — 33 PRs, 50 conflict(s)
 
-**Authors:** @Jacobomara901, @JonahCWilson, @LiYanjun19, @kylemhall, @lucasmontoya13, @mdnoble73, @samyoung-maker, @tomascohen
+**Authors:** @Jacobomara901, @JonahCWilson, @LiYanjun19, @kylemhall, @lucasmontoya13, @mdnoble73, @tomascohen
 
-**Files:** `code/sierra_export_api/src/com/turning_leaf_technologies/sierra/SierraExportAPIMain.java`, `code/web/release_notes/26.11.00.MD`, `code/web/sys/DBMaintenance/version_updates/26.11.00.php`, `code/web/sys/UserAccount.php`
+**Files:** `code/web/release_notes/26.11.00.MD`, `code/web/sys/DBMaintenance/version_updates/26.11.00.php`, `code/web/sys/UserAccount.php`
 
 **PRs:**
 - [#4593](https://github.com/Aspen-Discovery/aspen-discovery/pull/4593) DIS-2680: aspen.sql regeneration ci
@@ -21,7 +21,6 @@ Found **74** potential conflict(s) across **1** repository.
 - [#4882](https://github.com/Aspen-Discovery/aspen-discovery/pull/4882) DIS-2897: Add an S3-compatible/CDN storage backend for uploaded files
 - [#4892](https://github.com/Aspen-Discovery/aspen-discovery/pull/4892) DIS-2885: Combine Grouped Work User Linkage Queries
 - [#4895](https://github.com/Aspen-Discovery/aspen-discovery/pull/4895) DIS-3114: Some facets are rebuilt after every index update causing search time outs on large catalogs
-- [#4900](https://github.com/Aspen-Discovery/aspen-discovery/pull/4900) DIS-3003: Only process replacement cost once when exporting from Sierra
 - [#4901](https://github.com/Aspen-Discovery/aspen-discovery/pull/4901) DIS-3141: Fix the theme import workflow from the community server.
 - [#4902](https://github.com/Aspen-Discovery/aspen-discovery/pull/4902) DIS-2276: BorrowBox integration
 - [#4905](https://github.com/Aspen-Discovery/aspen-discovery/pull/4905) DIS-2669: Split API usage data per third party
@@ -42,40 +41,28 @@ Found **74** potential conflict(s) across **1** repository.
 - [#4929](https://github.com/Aspen-Discovery/aspen-discovery/pull/4929) DIS-2868 2FA Updates
 - [#4930](https://github.com/Aspen-Discovery/aspen-discovery/pull/4930) DIS-3002 Prevent deltas from updating Last Change Processed
 - [#4932](https://github.com/Aspen-Discovery/aspen-discovery/pull/4932) DIS-3012 Fix generating placards from web resources
-- [#4935](https://github.com/Aspen-Discovery/aspen-discovery/pull/4935) DIS-2941: Editing Volume Numbers in a Series Does Not Save
-- [#4936](https://github.com/Aspen-Discovery/aspen-discovery/pull/4936) DIS-3003 Handle replacement cost once when exporting from Sierra
 - [#4938](https://github.com/Aspen-Discovery/aspen-discovery/pull/4938) DIS-3031: Properly sort Symphony delta imports
 - [#4939](https://github.com/Aspen-Discovery/aspen-discovery/pull/4939) DIS-3032: Fix Symphony import time comparison unit discrepancy
 - [#4940](https://github.com/Aspen-Discovery/aspen-discovery/pull/4940) DIS-3029 Fix the display of ILL Holds from Sierra within Aspen.
-- [#4943](https://github.com/Aspen-Discovery/aspen-discovery/pull/4943) DIS-2908 Translate item note in copy details of Where Is It
-- [#4944](https://github.com/Aspen-Discovery/aspen-discovery/pull/4944) DIS-2907 Add check digit to all items when loading Sierra vols
 
 <details>
 <summary>Pairwise details</summary>
 
 | PR A | PR B | Conflicting Files | Overlapping Lines | Authors |
 |------|------|-------------------|-------------------|---------|
-| [#4900](https://github.com/Aspen-Discovery/aspen-discovery/pull/4900) DIS-3003: Only process replacement cost once when exporting from Sierra | [#4936](https://github.com/Aspen-Discovery/aspen-discovery/pull/4936) DIS-3003 Handle replacement cost once when exporting from Sierra | `code/sierra_export_api/src/com/turning_leaf_technologies/sierra/SierraExportAPIMain.java`, `code/web/release_notes/26.11.00.MD` | L1257-L1262, L1299-L1305, L237-L243 | @mdnoble73, @samyoung-maker |
 | [#4882](https://github.com/Aspen-Discovery/aspen-discovery/pull/4882) DIS-2897: Add an S3-compatible/CDN storage backend for uploaded files | [#4913](https://github.com/Aspen-Discovery/aspen-discovery/pull/4913) DIS-656: Series facets are not customisable, but should be | `code/web/release_notes/26.11.00.MD`, `code/web/sys/DBMaintenance/version_updates/26.11.00.php` | L108-L116, L41-L63 | @Jacobomara901, @lucasmontoya13 |
 | [#4841](https://github.com/Aspen-Discovery/aspen-discovery/pull/4841) DIS-894: Omeka integration | [#4882](https://github.com/Aspen-Discovery/aspen-discovery/pull/4882) DIS-2897: Add an S3-compatible/CDN storage backend for uploaded files | `code/web/release_notes/26.11.00.MD`, `code/web/sys/DBMaintenance/version_updates/26.11.00.php` | L108-L109, L40-L63 | @Jacobomara901, @lucasmontoya13 |
-| [#4900](https://github.com/Aspen-Discovery/aspen-discovery/pull/4900) DIS-3003: Only process replacement cost once when exporting from Sierra | [#4944](https://github.com/Aspen-Discovery/aspen-discovery/pull/4944) DIS-2907 Add check digit to all items when loading Sierra vols | `code/web/release_notes/26.11.00.MD` | L237-L243 | @mdnoble73, @samyoung-maker |
-| [#4820](https://github.com/Aspen-Discovery/aspen-discovery/pull/4820) DIS-2608: Unit test portability | [#4943](https://github.com/Aspen-Discovery/aspen-discovery/pull/4943) DIS-2908 Translate item note in copy details of Where Is It | `code/web/release_notes/26.11.00.MD` | L187-L190 | @Jacobomara901, @mdnoble73 |
 | [#4908](https://github.com/Aspen-Discovery/aspen-discovery/pull/4908) DIS-1699: Logo is cached, even when a new one has been uploaded. | [#4940](https://github.com/Aspen-Discovery/aspen-discovery/pull/4940) DIS-3029 Fix the display of ILL Holds from Sierra within Aspen. | `code/web/release_notes/26.11.00.MD` | L249-L251 | @Jacobomara901, @mdnoble73 |
 | [#4901](https://github.com/Aspen-Discovery/aspen-discovery/pull/4901) DIS-3141: Fix the theme import workflow from the community server. | [#4940](https://github.com/Aspen-Discovery/aspen-discovery/pull/4940) DIS-3029 Fix the display of ILL Holds from Sierra within Aspen. | `code/web/release_notes/26.11.00.MD` | L249-L253 | @LiYanjun19, @mdnoble73 |
 | [#4820](https://github.com/Aspen-Discovery/aspen-discovery/pull/4820) DIS-2608: Unit test portability | [#4940](https://github.com/Aspen-Discovery/aspen-discovery/pull/4940) DIS-3029 Fix the display of ILL Holds from Sierra within Aspen. | `code/web/release_notes/26.11.00.MD` | L250-L255 | @Jacobomara901, @mdnoble73 |
 | [#4908](https://github.com/Aspen-Discovery/aspen-discovery/pull/4908) DIS-1699: Logo is cached, even when a new one has been uploaded. | [#4939](https://github.com/Aspen-Discovery/aspen-discovery/pull/4939) DIS-3032: Fix Symphony import time comparison unit discrepancy | `code/web/release_notes/26.11.00.MD` | L245-L247 | @Jacobomara901, @mdnoble73 |
 | [#4901](https://github.com/Aspen-Discovery/aspen-discovery/pull/4901) DIS-3141: Fix the theme import workflow from the community server. | [#4939](https://github.com/Aspen-Discovery/aspen-discovery/pull/4939) DIS-3032: Fix Symphony import time comparison unit discrepancy | `code/web/release_notes/26.11.00.MD` | L245-L247 | @LiYanjun19, @mdnoble73 |
-| [#4900](https://github.com/Aspen-Discovery/aspen-discovery/pull/4900) DIS-3003: Only process replacement cost once when exporting from Sierra | [#4939](https://github.com/Aspen-Discovery/aspen-discovery/pull/4939) DIS-3032: Fix Symphony import time comparison unit discrepancy | `code/web/release_notes/26.11.00.MD` | L241-L243 | @mdnoble73, @samyoung-maker |
 | [#4908](https://github.com/Aspen-Discovery/aspen-discovery/pull/4908) DIS-1699: Logo is cached, even when a new one has been uploaded. | [#4938](https://github.com/Aspen-Discovery/aspen-discovery/pull/4938) DIS-3031: Properly sort Symphony delta imports | `code/web/release_notes/26.11.00.MD` | L245-L247 | @Jacobomara901, @mdnoble73 |
 | [#4901](https://github.com/Aspen-Discovery/aspen-discovery/pull/4901) DIS-3141: Fix the theme import workflow from the community server. | [#4938](https://github.com/Aspen-Discovery/aspen-discovery/pull/4938) DIS-3031: Properly sort Symphony delta imports | `code/web/release_notes/26.11.00.MD` | L245-L247 | @LiYanjun19, @mdnoble73 |
-| [#4900](https://github.com/Aspen-Discovery/aspen-discovery/pull/4900) DIS-3003: Only process replacement cost once when exporting from Sierra | [#4938](https://github.com/Aspen-Discovery/aspen-discovery/pull/4938) DIS-3031: Properly sort Symphony delta imports | `code/web/release_notes/26.11.00.MD` | L241-L243 | @mdnoble73, @samyoung-maker |
-| [#4900](https://github.com/Aspen-Discovery/aspen-discovery/pull/4900) DIS-3003: Only process replacement cost once when exporting from Sierra | [#4935](https://github.com/Aspen-Discovery/aspen-discovery/pull/4935) DIS-2941: Editing Volume Numbers in a Series Does Not Save | `code/web/release_notes/26.11.00.MD` | L237-L237 | @mdnoble73, @samyoung-maker |
-| [#4895](https://github.com/Aspen-Discovery/aspen-discovery/pull/4895) DIS-3114: Some facets are rebuilt after every index update causing search time outs on large catalogs | [#4935](https://github.com/Aspen-Discovery/aspen-discovery/pull/4935) DIS-2941: Editing Volume Numbers in a Series Does Not Save | `code/web/release_notes/26.11.00.MD` | L231-L235 | @kylemhall, @mdnoble73 |
 | [#4920](https://github.com/Aspen-Discovery/aspen-discovery/pull/4920) DIS-2946: Skip nightly Polaris reading history updates for inactive patrons | [#4932](https://github.com/Aspen-Discovery/aspen-discovery/pull/4932) DIS-3012 Fix generating placards from web resources | `code/web/release_notes/26.11.00.MD` | L217-L221 | @LiYanjun19, @mdnoble73 |
 | [#4916](https://github.com/Aspen-Discovery/aspen-discovery/pull/4916) DIS-1202: Fix overdrive Records to Reindex  | [#4932](https://github.com/Aspen-Discovery/aspen-discovery/pull/4932) DIS-3012 Fix generating placards from web resources | `code/web/release_notes/26.11.00.MD` | L215-L221 | @LiYanjun19, @mdnoble73 |
 | [#4908](https://github.com/Aspen-Discovery/aspen-discovery/pull/4908) DIS-1699: Logo is cached, even when a new one has been uploaded. | [#4930](https://github.com/Aspen-Discovery/aspen-discovery/pull/4930) DIS-3002 Prevent deltas from updating Last Change Processed | `code/web/release_notes/26.11.00.MD` | L245-L248 | @Jacobomara901, @mdnoble73 |
 | [#4901](https://github.com/Aspen-Discovery/aspen-discovery/pull/4901) DIS-3141: Fix the theme import workflow from the community server. | [#4930](https://github.com/Aspen-Discovery/aspen-discovery/pull/4930) DIS-3002 Prevent deltas from updating Last Change Processed | `code/web/release_notes/26.11.00.MD` | L245-L248 | @LiYanjun19, @mdnoble73 |
-| [#4900](https://github.com/Aspen-Discovery/aspen-discovery/pull/4900) DIS-3003: Only process replacement cost once when exporting from Sierra | [#4930](https://github.com/Aspen-Discovery/aspen-discovery/pull/4930) DIS-3002 Prevent deltas from updating Last Change Processed | `code/web/release_notes/26.11.00.MD` | L242-L243 | @mdnoble73, @samyoung-maker |
 | [#4855](https://github.com/Aspen-Discovery/aspen-discovery/pull/4855) DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex | [#4930](https://github.com/Aspen-Discovery/aspen-discovery/pull/4930) DIS-3002 Prevent deltas from updating Last Change Processed | `code/web/release_notes/26.11.00.MD` | L286-L289 | @mdnoble73, @tomascohen |
 | [#4820](https://github.com/Aspen-Discovery/aspen-discovery/pull/4820) DIS-2608: Unit test portability | [#4930](https://github.com/Aspen-Discovery/aspen-discovery/pull/4930) DIS-3002 Prevent deltas from updating Last Change Processed | `code/web/release_notes/26.11.00.MD` | L184-L185 | @Jacobomara901, @mdnoble73 |
 | [#4912](https://github.com/Aspen-Discovery/aspen-discovery/pull/4912) DIS-2278: Web resources a to z links regression | [#4929](https://github.com/Aspen-Discovery/aspen-discovery/pull/4929) DIS-2868 2FA Updates | `code/web/release_notes/26.11.00.MD` | L133-L139 | @Jacobomara901, @mdnoble73 |
@@ -116,14 +103,15 @@ Found **74** potential conflict(s) across **1** repository.
 
 </details>
 
-### Cluster 2 — 10 PRs, 16 conflict(s)
+### Cluster 2 — 19 PRs, 29 conflict(s)
 
-**Authors:** @JonahCWilson, @gmcharlt, @kidclamp, @lathomas64, @librarianbryan, @lucasmontoya13, @samyoung-maker, @tomascohen
+**Authors:** @JonahCWilson, @gmcharlt, @kidclamp, @lathomas64, @librarianbryan, @lucasmontoya13, @mdnoble73, @samyoung-maker, @tomascohen
 
 **Files:** `code/web/release_notes/26.12.00.MD`, `code/web/sys/DBMaintenance/version_updates/26.12.00.php`
 
 **PRs:**
 - [#4242](https://github.com/Aspen-Discovery/aspen-discovery/pull/4242) DIS-2374
+- [#4950](https://github.com/Aspen-Discovery/aspen-discovery/pull/4950) DIS-1893
 - [#4957](https://github.com/Aspen-Discovery/aspen-discovery/pull/4957) DIS-3165 Separate firebase from the rest of PWA settings
 - [#4959](https://github.com/Aspen-Discovery/aspen-discovery/pull/4959) DIS-3152: correct breadcrumbs for Theme & Layout admin pages
 - [#4960](https://github.com/Aspen-Discovery/aspen-discovery/pull/4960) DIS-2924: Resolve DSpace 7+ Open Archives covers on demand via REST
@@ -132,13 +120,34 @@ Found **74** potential conflict(s) across **1** repository.
 - [#4969](https://github.com/Aspen-Discovery/aspen-discovery/pull/4969) DIS-3178: Choose each theme font's source and stop requesting uploaded fonts from Google Fonts
 - [#4970](https://github.com/Aspen-Discovery/aspen-discovery/pull/4970) DIS-2929: Header and footer customization options for themes
 - [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option
+- [#4972](https://github.com/Aspen-Discovery/aspen-discovery/pull/4972) DIS-2962: Keep series supplied by MARC records when hiding e-content series
 - [#4974](https://github.com/Aspen-Discovery/aspen-discovery/pull/4974) DIS-3236: Don't sort Custom Form Submissions by computed columns
+- [#4975](https://github.com/Aspen-Discovery/aspen-discovery/pull/4975) DIS-2906 - Utilize APIs for Volume based holds
+- [#4976](https://github.com/Aspen-Discovery/aspen-discovery/pull/4976) DIS-2908 Translate item note in copy details when showing Where Is It
+- [#4977](https://github.com/Aspen-Discovery/aspen-discovery/pull/4977) DIS-2907 Add check digit to all items related to a volume record
+- [#4978](https://github.com/Aspen-Discovery/aspen-discovery/pull/4978) DIS-3068 Use 007 position 5 to determine Blu-ray and DVDs
+- [#4979](https://github.com/Aspen-Discovery/aspen-discovery/pull/4979) DIS-3069 determine VideoDisc based on 300a
+- [#4980](https://github.com/Aspen-Discovery/aspen-discovery/pull/4980) DIS-3071 - Update Tonie handling logic
+- [#4981](https://github.com/Aspen-Discovery/aspen-discovery/pull/4981) DIS-2528 Remove Nashville Custom Report Code in favor of Plugin
 
 <details>
 <summary>Pairwise details</summary>
 
 | PR A | PR B | Conflicting Files | Overlapping Lines | Authors |
 |------|------|-------------------|-------------------|---------|
+| [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#4981](https://github.com/Aspen-Discovery/aspen-discovery/pull/4981) DIS-2528 Remove Nashville Custom Report Code in favor of Plugin | `code/web/release_notes/26.12.00.MD` | L99-L101, L281-L282 | @librarianbryan, @mdnoble73 |
+| [#4965](https://github.com/Aspen-Discovery/aspen-discovery/pull/4965) DIS-3191 Start Java processes with configurable JVM options (heap caps, exit on OOM) | [#4981](https://github.com/Aspen-Discovery/aspen-discovery/pull/4981) DIS-2528 Remove Nashville Custom Report Code in favor of Plugin | `code/web/release_notes/26.12.00.MD` | L280-L282 | @mdnoble73, @tomascohen |
+| [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#4980](https://github.com/Aspen-Discovery/aspen-discovery/pull/4980) DIS-3071 - Update Tonie handling logic | `code/web/release_notes/26.12.00.MD` | L288-L289 | @librarianbryan, @mdnoble73 |
+| [#4957](https://github.com/Aspen-Discovery/aspen-discovery/pull/4957) DIS-3165 Separate firebase from the rest of PWA settings | [#4980](https://github.com/Aspen-Discovery/aspen-discovery/pull/4980) DIS-3071 - Update Tonie handling logic | `code/web/release_notes/26.12.00.MD` | L19-L21 | @lathomas64, @mdnoble73 |
+| [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#4979](https://github.com/Aspen-Discovery/aspen-discovery/pull/4979) DIS-3069 determine VideoDisc based on 300a | `code/web/release_notes/26.12.00.MD` | L289-L289 | @librarianbryan, @mdnoble73 |
+| [#4957](https://github.com/Aspen-Discovery/aspen-discovery/pull/4957) DIS-3165 Separate firebase from the rest of PWA settings | [#4979](https://github.com/Aspen-Discovery/aspen-discovery/pull/4979) DIS-3069 determine VideoDisc based on 300a | `code/web/release_notes/26.12.00.MD` | L19-L21 | @lathomas64, @mdnoble73 |
+| [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#4978](https://github.com/Aspen-Discovery/aspen-discovery/pull/4978) DIS-3068 Use 007 position 5 to determine Blu-ray and DVDs | `code/web/release_notes/26.12.00.MD` | L288-L289 | @librarianbryan, @mdnoble73 |
+| [#4957](https://github.com/Aspen-Discovery/aspen-discovery/pull/4957) DIS-3165 Separate firebase from the rest of PWA settings | [#4978](https://github.com/Aspen-Discovery/aspen-discovery/pull/4978) DIS-3068 Use 007 position 5 to determine Blu-ray and DVDs | `code/web/release_notes/26.12.00.MD` | L19-L21 | @lathomas64, @mdnoble73 |
+| [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#4977](https://github.com/Aspen-Discovery/aspen-discovery/pull/4977) DIS-2907 Add check digit to all items related to a volume record | `code/web/release_notes/26.12.00.MD` | L288-L289 | @librarianbryan, @mdnoble73 |
+| [#4950](https://github.com/Aspen-Discovery/aspen-discovery/pull/4950) DIS-1893 | [#4977](https://github.com/Aspen-Discovery/aspen-discovery/pull/4977) DIS-2907 Add check digit to all items related to a volume record | `code/web/release_notes/26.12.00.MD` | L234-L234 | @kidclamp, @mdnoble73 |
+| [#4972](https://github.com/Aspen-Discovery/aspen-discovery/pull/4972) DIS-2962: Keep series supplied by MARC records when hiding e-content series | [#4976](https://github.com/Aspen-Discovery/aspen-discovery/pull/4976) DIS-2908 Translate item note in copy details when showing Where Is It | `code/web/release_notes/26.12.00.MD` | L184-L190 | @mdnoble73, @samyoung-maker |
+| [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#4976](https://github.com/Aspen-Discovery/aspen-discovery/pull/4976) DIS-2908 Translate item note in copy details when showing Where Is It | `code/web/release_notes/26.12.00.MD` | L288-L289 | @librarianbryan, @mdnoble73 |
+| [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#4975](https://github.com/Aspen-Discovery/aspen-discovery/pull/4975) DIS-2906 - Utilize APIs for Volume based holds | `code/web/release_notes/26.12.00.MD` | L107-L112, L289-L289 | @librarianbryan, @mdnoble73 |
 | [#4970](https://github.com/Aspen-Discovery/aspen-discovery/pull/4970) DIS-2929: Header and footer customization options for themes | [#4974](https://github.com/Aspen-Discovery/aspen-discovery/pull/4974) DIS-3236: Don't sort Custom Form Submissions by computed columns | `code/web/release_notes/26.12.00.MD` | L250-L252 | @lucasmontoya13, @samyoung-maker |
 | [#4969](https://github.com/Aspen-Discovery/aspen-discovery/pull/4969) DIS-3178: Choose each theme font's source and stop requesting uploaded fonts from Google Fonts | [#4974](https://github.com/Aspen-Discovery/aspen-discovery/pull/4974) DIS-3236: Don't sort Custom Form Submissions by computed columns | `code/web/release_notes/26.12.00.MD` | L250-L251 | @lucasmontoya13, @samyoung-maker |
 | [#4964](https://github.com/Aspen-Discovery/aspen-discovery/pull/4964) DIS-3173 GrapesPage unsaved template bug | [#4974](https://github.com/Aspen-Discovery/aspen-discovery/pull/4974) DIS-3236: Don't sort Custom Form Submissions by computed columns | `code/web/release_notes/26.12.00.MD` | L250-L256 | @JonahCWilson, @samyoung-maker |

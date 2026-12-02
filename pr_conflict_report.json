@@ -18,12 +18,6 @@
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4661"
                         },
                         {
-                            "number": 4690,
-                            "title": "DIS-2780 Collection Spotlight Caching",
-                            "author": "JonahCWilson",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4690"
-                        },
-                        {
                             "number": 4820,
                             "title": "DIS-2608: Unit test portability",
                             "author": "Jacobomara901",
@@ -52,12 +46,6 @@
                             "title": "DIS-2897: Add an S3-compatible/CDN storage backend for uploaded files",
                             "author": "lucasmontoya13",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4882"
-                        },
-                        {
-                            "number": 4892,
-                            "title": "DIS-2885: Combine Grouped Work User Linkage Queries",
-                            "author": "JonahCWilson",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4892"
                         },
                         {
                             "number": 4895,
@@ -802,32 +790,6 @@
                         },
                         {
                             "pr_a": {
-                                "number": 4690,
-                                "title": "DIS-2780 Collection Spotlight Caching",
-                                "author": "JonahCWilson",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4690"
-                            },
-                            "pr_b": {
-                                "number": 4918,
-                                "title": "DIS-2878: Add support for Force Reindex to retrieve data from Cloud Library",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4918"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            27,
-                                            27
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
                                 "number": 4661,
                                 "title": "DIS-2679: Refactor default database export into a PDO-based class ",
                                 "author": "Jacobomara901",
@@ -898,32 +860,6 @@
                                         [
                                             74,
                                             80
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4892,
-                                "title": "DIS-2885: Combine Grouped Work User Linkage Queries",
-                                "author": "JonahCWilson",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4892"
-                            },
-                            "pr_b": {
-                                "number": 4917,
-                                "title": "DIS-2784: Add Hoopla \"Records to Reindex\"",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4917"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            68,
-                                            74
                                         ]
                                     ]
                                 }
@@ -1036,32 +972,6 @@
                         },
                         {
                             "pr_a": {
-                                "number": 4892,
-                                "title": "DIS-2885: Combine Grouped Work User Linkage Queries",
-                                "author": "JonahCWilson",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4892"
-                            },
-                            "pr_b": {
-                                "number": 4906,
-                                "title": "DIS-1930: Translate \"on hold for another patron\"",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4906"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            74,
-                                            74
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
                                 "number": 4820,
                                 "title": "DIS-2608: Unit test portability",
                                 "author": "Jacobomara901",
@@ -1106,84 +1016,6 @@
                                         [
                                             267,
                                             269
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4690,
-                                "title": "DIS-2780 Collection Spotlight Caching",
-                                "author": "JonahCWilson",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4690"
-                            },
-                            "pr_b": {
-                                "number": 4821,
-                                "title": "DIS-2888: Tests run db updates",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4821"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            27,
-                                            31
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4661,
-                                "title": "DIS-2679: Refactor default database export into a PDO-based class ",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4661"
-                            },
-                            "pr_b": {
-                                "number": 4690,
-                                "title": "DIS-2780 Collection Spotlight Caching",
-                                "author": "JonahCWilson",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4690"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            27,
-                                            31
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4593,
-                                "title": "DIS-2680: aspen.sql regeneration ci",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4593"
-                            },
-                            "pr_b": {
-                                "number": 4690,
-                                "title": "DIS-2780 Collection Spotlight Caching",
-                                "author": "JonahCWilson",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4690"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            27,
-                                            32
                                         ]
                                     ]
                                 }
@@ -2068,7 +1900,7 @@
                                     "filename": "code/web/release_notes/26.12.00.MD",
                                     "overlapping_ranges": [
                                         [
-                                            250,
+                                            252,
                                             256
                                         ]
                                     ]
@@ -2120,34 +1952,8 @@
                                     "filename": "code/web/release_notes/26.12.00.MD",
                                     "overlapping_ranges": [
                                         [
-                                            250,
+                                            252,
                                             252
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": false
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4964,
-                                "title": "DIS-3173 GrapesPage unsaved template bug",
-                                "author": "JonahCWilson",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4964"
-                            },
-                            "pr_b": {
-                                "number": 4969,
-                                "title": "DIS-3178: Choose each theme font's source and stop requesting uploaded fonts from Google Fonts",
-                                "author": "lucasmontoya13",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4969"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            250,
-                                            251
                                         ]
                                     ]
                                 }
@@ -2417,9 +2223,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 79
+            "total_conflicts": 72
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 79
+    "total_conflicts_found": 72
 }

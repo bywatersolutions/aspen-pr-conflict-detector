@@ -1,25 +1,23 @@
 # Aspen PR Conflict Report
 
-Found **79** potential conflict(s) across **1** repository.
+Found **72** potential conflict(s) across **1** repository.
 
 ## Aspen-Discovery/aspen-discovery
 
-### Cluster 1 — 33 PRs, 50 conflict(s)
+### Cluster 1 — 31 PRs, 44 conflict(s)
 
-**Authors:** @Jacobomara901, @JonahCWilson, @LiYanjun19, @kylemhall, @lucasmontoya13, @mdnoble73, @tomascohen
+**Authors:** @Jacobomara901, @LiYanjun19, @kylemhall, @lucasmontoya13, @mdnoble73, @tomascohen
 
 **Files:** `code/web/release_notes/26.11.00.MD`, `code/web/sys/DBMaintenance/version_updates/26.11.00.php`, `code/web/sys/UserAccount.php`
 
 **PRs:**
 - [#4593](https://github.com/Aspen-Discovery/aspen-discovery/pull/4593) DIS-2680: aspen.sql regeneration ci
 - [#4661](https://github.com/Aspen-Discovery/aspen-discovery/pull/4661) DIS-2679: Refactor default database export into a PDO-based class 
-- [#4690](https://github.com/Aspen-Discovery/aspen-discovery/pull/4690) DIS-2780 Collection Spotlight Caching
 - [#4820](https://github.com/Aspen-Discovery/aspen-discovery/pull/4820) DIS-2608: Unit test portability
 - [#4821](https://github.com/Aspen-Discovery/aspen-discovery/pull/4821) DIS-2888: Tests run db updates
 - [#4841](https://github.com/Aspen-Discovery/aspen-discovery/pull/4841) DIS-894: Omeka integration
 - [#4855](https://github.com/Aspen-Discovery/aspen-discovery/pull/4855) DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex
 - [#4882](https://github.com/Aspen-Discovery/aspen-discovery/pull/4882) DIS-2897: Add an S3-compatible/CDN storage backend for uploaded files
-- [#4892](https://github.com/Aspen-Discovery/aspen-discovery/pull/4892) DIS-2885: Combine Grouped Work User Linkage Queries
 - [#4895](https://github.com/Aspen-Discovery/aspen-discovery/pull/4895) DIS-3114: Some facets are rebuilt after every index update causing search time outs on large catalogs
 - [#4901](https://github.com/Aspen-Discovery/aspen-discovery/pull/4901) DIS-3141: Fix the theme import workflow from the community server.
 - [#4902](https://github.com/Aspen-Discovery/aspen-discovery/pull/4902) DIS-2276: BorrowBox integration
@@ -72,21 +70,15 @@ Found **79** potential conflict(s) across **1** repository.
 | [#4820](https://github.com/Aspen-Discovery/aspen-discovery/pull/4820) DIS-2608: Unit test portability | [#4922](https://github.com/Aspen-Discovery/aspen-discovery/pull/4922) DIS-3146:  Use local cover cache for Loral covers | `code/web/release_notes/26.11.00.MD` | L166-L168 | @Jacobomara901, @LiYanjun19 |
 | [#4902](https://github.com/Aspen-Discovery/aspen-discovery/pull/4902) DIS-2276: BorrowBox integration | [#4918](https://github.com/Aspen-Discovery/aspen-discovery/pull/4918) DIS-2878: Add support for Force Reindex to retrieve data from Cloud Library | `code/web/release_notes/26.11.00.MD` | L21-L24 | @Jacobomara901, @LiYanjun19 |
 | [#4821](https://github.com/Aspen-Discovery/aspen-discovery/pull/4821) DIS-2888: Tests run db updates | [#4918](https://github.com/Aspen-Discovery/aspen-discovery/pull/4918) DIS-2878: Add support for Force Reindex to retrieve data from Cloud Library | `code/web/release_notes/26.11.00.MD` | L25-L27 | @Jacobomara901, @LiYanjun19 |
-| [#4690](https://github.com/Aspen-Discovery/aspen-discovery/pull/4690) DIS-2780 Collection Spotlight Caching | [#4918](https://github.com/Aspen-Discovery/aspen-discovery/pull/4918) DIS-2878: Add support for Force Reindex to retrieve data from Cloud Library | `code/web/release_notes/26.11.00.MD` | L27-L27 | @JonahCWilson, @LiYanjun19 |
 | [#4661](https://github.com/Aspen-Discovery/aspen-discovery/pull/4661) DIS-2679: Refactor default database export into a PDO-based class  | [#4918](https://github.com/Aspen-Discovery/aspen-discovery/pull/4918) DIS-2878: Add support for Force Reindex to retrieve data from Cloud Library | `code/web/release_notes/26.11.00.MD` | L25-L27 | @Jacobomara901, @LiYanjun19 |
 | [#4593](https://github.com/Aspen-Discovery/aspen-discovery/pull/4593) DIS-2680: aspen.sql regeneration ci | [#4918](https://github.com/Aspen-Discovery/aspen-discovery/pull/4918) DIS-2878: Add support for Force Reindex to retrieve data from Cloud Library | `code/web/release_notes/26.11.00.MD` | L25-L27 | @Jacobomara901, @LiYanjun19 |
 | [#4906](https://github.com/Aspen-Discovery/aspen-discovery/pull/4906) DIS-1930: Translate "on hold for another patron" | [#4917](https://github.com/Aspen-Discovery/aspen-discovery/pull/4917) DIS-2784: Add Hoopla "Records to Reindex" | `code/web/release_notes/26.11.00.MD` | L74-L80 | @Jacobomara901, @LiYanjun19 |
-| [#4892](https://github.com/Aspen-Discovery/aspen-discovery/pull/4892) DIS-2885: Combine Grouped Work User Linkage Queries | [#4917](https://github.com/Aspen-Discovery/aspen-discovery/pull/4917) DIS-2784: Add Hoopla "Records to Reindex" | `code/web/release_notes/26.11.00.MD` | L68-L74 | @JonahCWilson, @LiYanjun19 |
 | [#4841](https://github.com/Aspen-Discovery/aspen-discovery/pull/4841) DIS-894: Omeka integration | [#4917](https://github.com/Aspen-Discovery/aspen-discovery/pull/4917) DIS-2784: Add Hoopla "Records to Reindex" | `code/web/release_notes/26.11.00.MD` | L81-L83 | @Jacobomara901, @LiYanjun19 |
 | [#4882](https://github.com/Aspen-Discovery/aspen-discovery/pull/4882) DIS-2897: Add an S3-compatible/CDN storage backend for uploaded files | [#4915](https://github.com/Aspen-Discovery/aspen-discovery/pull/4915) DIS-539: Pick fields displayed in library catalogue results in Combined results | `code/web/release_notes/26.11.00.MD` | L108-L108 | @Jacobomara901, @lucasmontoya13 |
 | [#4882](https://github.com/Aspen-Discovery/aspen-discovery/pull/4882) DIS-2897: Add an S3-compatible/CDN storage backend for uploaded files | [#4914](https://github.com/Aspen-Discovery/aspen-discovery/pull/4914) DIS-233: Results per page dropdown on search results | `code/web/release_notes/26.11.00.MD` | L108-L108 | @Jacobomara901, @lucasmontoya13 |
 | [#4901](https://github.com/Aspen-Discovery/aspen-discovery/pull/4901) DIS-3141: Fix the theme import workflow from the community server. | [#4908](https://github.com/Aspen-Discovery/aspen-discovery/pull/4908) DIS-1699: Logo is cached, even when a new one has been uploaded. | `code/web/release_notes/26.11.00.MD` | L245-L251 | @Jacobomara901, @LiYanjun19 |
-| [#4892](https://github.com/Aspen-Discovery/aspen-discovery/pull/4892) DIS-2885: Combine Grouped Work User Linkage Queries | [#4906](https://github.com/Aspen-Discovery/aspen-discovery/pull/4906) DIS-1930: Translate "on hold for another patron" | `code/web/release_notes/26.11.00.MD` | L74-L74 | @Jacobomara901, @JonahCWilson |
 | [#4820](https://github.com/Aspen-Discovery/aspen-discovery/pull/4820) DIS-2608: Unit test portability | [#4901](https://github.com/Aspen-Discovery/aspen-discovery/pull/4901) DIS-3141: Fix the theme import workflow from the community server. | `code/web/release_notes/26.11.00.MD` | L250-L253 | @Jacobomara901, @LiYanjun19 |
 | [#4820](https://github.com/Aspen-Discovery/aspen-discovery/pull/4820) DIS-2608: Unit test portability | [#4895](https://github.com/Aspen-Discovery/aspen-discovery/pull/4895) DIS-3114: Some facets are rebuilt after every index update causing search time outs on large catalogs | `code/web/release_notes/26.11.00.MD` | L267-L269 | @Jacobomara901, @kylemhall |
-| [#4690](https://github.com/Aspen-Discovery/aspen-discovery/pull/4690) DIS-2780 Collection Spotlight Caching | [#4821](https://github.com/Aspen-Discovery/aspen-discovery/pull/4821) DIS-2888: Tests run db updates | `code/web/release_notes/26.11.00.MD` | L27-L31 | @Jacobomara901, @JonahCWilson |
-| [#4661](https://github.com/Aspen-Discovery/aspen-discovery/pull/4661) DIS-2679: Refactor default database export into a PDO-based class  | [#4690](https://github.com/Aspen-Discovery/aspen-discovery/pull/4690) DIS-2780 Collection Spotlight Caching | `code/web/release_notes/26.11.00.MD` | L27-L31 | @Jacobomara901, @JonahCWilson |
-| [#4593](https://github.com/Aspen-Discovery/aspen-discovery/pull/4593) DIS-2680: aspen.sql regeneration ci | [#4690](https://github.com/Aspen-Discovery/aspen-discovery/pull/4690) DIS-2780 Collection Spotlight Caching | `code/web/release_notes/26.11.00.MD` | L27-L32 | @Jacobomara901, @JonahCWilson |
 | [#4820](https://github.com/Aspen-Discovery/aspen-discovery/pull/4820) DIS-2608: Unit test portability | [#4929](https://github.com/Aspen-Discovery/aspen-discovery/pull/4929) DIS-2868 2FA Updates | `code/web/sys/UserAccount.php` | L125-L144 | @Jacobomara901, @mdnoble73 |
 | [#4882](https://github.com/Aspen-Discovery/aspen-discovery/pull/4882) DIS-2897: Add an S3-compatible/CDN storage backend for uploaded files | [#4916](https://github.com/Aspen-Discovery/aspen-discovery/pull/4916) DIS-1202: Fix overdrive Records to Reindex  | `code/web/sys/DBMaintenance/version_updates/26.11.00.php` | L34-L35 | @LiYanjun19, @lucasmontoya13 |
 | [#4855](https://github.com/Aspen-Discovery/aspen-discovery/pull/4855) DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex | [#4913](https://github.com/Aspen-Discovery/aspen-discovery/pull/4913) DIS-656: Series facets are not customisable, but should be | `code/web/sys/DBMaintenance/version_updates/26.11.00.php` | L41-L48 | @Jacobomara901, @tomascohen |
@@ -103,7 +95,7 @@ Found **79** potential conflict(s) across **1** repository.
 
 </details>
 
-### Cluster 2 — 19 PRs, 29 conflict(s)
+### Cluster 2 — 19 PRs, 28 conflict(s)
 
 **Authors:** @JonahCWilson, @gmcharlt, @kidclamp, @lathomas64, @librarianbryan, @lucasmontoya13, @mdnoble73, @samyoung-maker, @tomascohen
 
@@ -150,10 +142,9 @@ Found **79** potential conflict(s) across **1** repository.
 | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#4975](https://github.com/Aspen-Discovery/aspen-discovery/pull/4975) DIS-2906 - Utilize APIs for Volume based holds | `code/web/release_notes/26.12.00.MD` | L107-L112, L289-L289 | @librarianbryan, @mdnoble73 |
 | [#4970](https://github.com/Aspen-Discovery/aspen-discovery/pull/4970) DIS-2929: Header and footer customization options for themes | [#4974](https://github.com/Aspen-Discovery/aspen-discovery/pull/4974) DIS-3236: Don't sort Custom Form Submissions by computed columns | `code/web/release_notes/26.12.00.MD` | L250-L252 | @lucasmontoya13, @samyoung-maker |
 | [#4969](https://github.com/Aspen-Discovery/aspen-discovery/pull/4969) DIS-3178: Choose each theme font's source and stop requesting uploaded fonts from Google Fonts | [#4974](https://github.com/Aspen-Discovery/aspen-discovery/pull/4974) DIS-3236: Don't sort Custom Form Submissions by computed columns | `code/web/release_notes/26.12.00.MD` | L250-L251 | @lucasmontoya13, @samyoung-maker |
-| [#4964](https://github.com/Aspen-Discovery/aspen-discovery/pull/4964) DIS-3173 GrapesPage unsaved template bug | [#4974](https://github.com/Aspen-Discovery/aspen-discovery/pull/4974) DIS-3236: Don't sort Custom Form Submissions by computed columns | `code/web/release_notes/26.12.00.MD` | L250-L256 | @JonahCWilson, @samyoung-maker |
+| [#4964](https://github.com/Aspen-Discovery/aspen-discovery/pull/4964) DIS-3173 GrapesPage unsaved template bug | [#4974](https://github.com/Aspen-Discovery/aspen-discovery/pull/4974) DIS-3236: Don't sort Custom Form Submissions by computed columns | `code/web/release_notes/26.12.00.MD` | L252-L256 | @JonahCWilson, @samyoung-maker |
 | [#4965](https://github.com/Aspen-Discovery/aspen-discovery/pull/4965) DIS-3191 Start Java processes with configurable JVM options (heap caps, exit on OOM) | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | `code/web/release_notes/26.12.00.MD` | L281-L286 | @librarianbryan, @tomascohen |
-| [#4964](https://github.com/Aspen-Discovery/aspen-discovery/pull/4964) DIS-3173 GrapesPage unsaved template bug | [#4970](https://github.com/Aspen-Discovery/aspen-discovery/pull/4970) DIS-2929: Header and footer customization options for themes | `code/web/release_notes/26.12.00.MD` | L250-L252 | @JonahCWilson, @lucasmontoya13 |
-| [#4964](https://github.com/Aspen-Discovery/aspen-discovery/pull/4964) DIS-3173 GrapesPage unsaved template bug | [#4969](https://github.com/Aspen-Discovery/aspen-discovery/pull/4969) DIS-3178: Choose each theme font's source and stop requesting uploaded fonts from Google Fonts | `code/web/release_notes/26.12.00.MD` | L250-L251 | @JonahCWilson, @lucasmontoya13 |
+| [#4964](https://github.com/Aspen-Discovery/aspen-discovery/pull/4964) DIS-3173 GrapesPage unsaved template bug | [#4970](https://github.com/Aspen-Discovery/aspen-discovery/pull/4970) DIS-2929: Header and footer customization options for themes | `code/web/release_notes/26.12.00.MD` | L252-L252 | @JonahCWilson, @lucasmontoya13 |
 | [#4959](https://github.com/Aspen-Discovery/aspen-discovery/pull/4959) DIS-3152: correct breadcrumbs for Theme & Layout admin pages | [#4965](https://github.com/Aspen-Discovery/aspen-discovery/pull/4965) DIS-3191 Start Java processes with configurable JVM options (heap caps, exit on OOM) | `code/web/release_notes/26.12.00.MD` | L194-L198 | @gmcharlt, @tomascohen |
 | [#4970](https://github.com/Aspen-Discovery/aspen-discovery/pull/4970) DIS-2929: Header and footer customization options for themes | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | `code/web/sys/DBMaintenance/version_updates/26.12.00.php` | L41-L56 | @librarianbryan, @lucasmontoya13 |
 | [#4960](https://github.com/Aspen-Discovery/aspen-discovery/pull/4960) DIS-2924: Resolve DSpace 7+ Open Archives covers on demand via REST | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | `code/web/sys/DBMaintenance/version_updates/26.12.00.php` | L41-L56 | @librarianbryan, @lucasmontoya13 |

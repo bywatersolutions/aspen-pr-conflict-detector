@@ -50,6 +50,21 @@
     },
     {
       "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4977,
+      "pr_b": 4985,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-12-04T23:45:38.849525+00:00",
+      "pr_a_title": "DIS-2907 Add check digit to all items related to a volume record",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4977",
+      "pr_b_title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985",
+      "pr_a_author": "mdnoble73",
+      "pr_b_author": "samyoung-maker"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
       "pr_a": 4971,
       "pr_b": 4981,
       "files": [
@@ -1417,5 +1432,5 @@
       "resolved_at": "2026-12-02T07:42:29.451085+00:00"
     }
   ],
-  "last_run": "2026-12-04T16:46:46.333844+00:00"
+  "last_run": "2026-12-04T23:45:38.849977+00:00"
 }

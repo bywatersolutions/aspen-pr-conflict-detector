@@ -1,6 +1,6 @@
 # Aspen PR Conflict Report
 
-Found **78** potential conflict(s) across **1** repository.
+Found **79** potential conflict(s) across **1** repository.
 
 ## Aspen-Discovery/aspen-discovery
 
@@ -95,7 +95,7 @@ Found **78** potential conflict(s) across **1** repository.
 
 </details>
 
-### Cluster 2 — 20 PRs, 34 conflict(s)
+### Cluster 2 — 21 PRs, 35 conflict(s)
 
 **Authors:** @Chloe070196, @JonahCWilson, @gmcharlt, @kidclamp, @lathomas64, @librarianbryan, @lucasmontoya13, @mdnoble73, @samyoung-maker, @tomascohen
 
@@ -122,6 +122,7 @@ Found **78** potential conflict(s) across **1** repository.
 - [#4979](https://github.com/Aspen-Discovery/aspen-discovery/pull/4979) DIS-3069 determine VideoDisc based on 300a
 - [#4980](https://github.com/Aspen-Discovery/aspen-discovery/pull/4980) DIS-3071 - Update Tonie handling logic
 - [#4981](https://github.com/Aspen-Discovery/aspen-discovery/pull/4981) DIS-2528 Remove Nashville Custom Report Code in favor of Plugin
+- [#4985](https://github.com/Aspen-Discovery/aspen-discovery/pull/4985) DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed
 
 <details>
 <summary>Pairwise details</summary>
@@ -129,6 +130,7 @@ Found **78** potential conflict(s) across **1** repository.
 | PR A | PR B | Conflicting Files | Overlapping Lines | Authors |
 |------|------|-------------------|-------------------|---------|
 | [#4638](https://github.com/Aspen-Discovery/aspen-discovery/pull/4638) DIS-164: feat: support koha bookings | [#4957](https://github.com/Aspen-Discovery/aspen-discovery/pull/4957) DIS-3165 Separate firebase from the rest of PWA settings | `code/web/release_notes/26.12.00.MD`, `tests/phpunit/phpunit.xml` | L10-L13, L21-L24 | @Chloe070196, @lathomas64 |
+| [#4977](https://github.com/Aspen-Discovery/aspen-discovery/pull/4977) DIS-2907 Add check digit to all items related to a volume record | [#4985](https://github.com/Aspen-Discovery/aspen-discovery/pull/4985) DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed | `code/web/release_notes/26.12.00.MD` | L236-L240 | @mdnoble73, @samyoung-maker |
 | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#4981](https://github.com/Aspen-Discovery/aspen-discovery/pull/4981) DIS-2528 Remove Nashville Custom Report Code in favor of Plugin | `code/web/release_notes/26.12.00.MD` | L99-L101, L281-L282 | @librarianbryan, @mdnoble73 |
 | [#4965](https://github.com/Aspen-Discovery/aspen-discovery/pull/4965) DIS-3191 Start Java processes with configurable JVM options (heap caps, exit on OOM) | [#4981](https://github.com/Aspen-Discovery/aspen-discovery/pull/4981) DIS-2528 Remove Nashville Custom Report Code in favor of Plugin | `code/web/release_notes/26.12.00.MD` | L280-L282 | @mdnoble73, @tomascohen |
 | [#4638](https://github.com/Aspen-Discovery/aspen-discovery/pull/4638) DIS-164: feat: support koha bookings | [#4981](https://github.com/Aspen-Discovery/aspen-discovery/pull/4981) DIS-2528 Remove Nashville Custom Report Code in favor of Plugin | `code/web/release_notes/26.12.00.MD` | L95-L101 | @Chloe070196, @mdnoble73 |

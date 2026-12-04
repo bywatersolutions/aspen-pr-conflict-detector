@@ -1483,6 +1483,12 @@
                             "title": "DIS-2528 Remove Nashville Custom Report Code in favor of Plugin",
                             "author": "mdnoble73",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4981"
+                        },
+                        {
+                            "number": 4985,
+                            "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+                            "author": "samyoung-maker",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
                         }
                     ],
                     "shared_files": [
@@ -1526,6 +1532,32 @@
                                 }
                             ],
                             "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4977,
+                                "title": "DIS-2907 Add check digit to all items related to a volume record",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4977"
+                            },
+                            "pr_b": {
+                                "number": 4985,
+                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+                                "author": "samyoung-maker",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            236,
+                                            240
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
                         },
                         {
                             "pr_a": {
@@ -2396,9 +2428,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 78
+            "total_conflicts": 79
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 78
+    "total_conflicts_found": 79
 }

@@ -1,6 +1,6 @@
 # Aspen PR Conflict Report
 
-Found **72** potential conflict(s) across **1** repository.
+Found **78** potential conflict(s) across **1** repository.
 
 ## Aspen-Discovery/aspen-discovery
 
@@ -95,14 +95,15 @@ Found **72** potential conflict(s) across **1** repository.
 
 </details>
 
-### Cluster 2 — 19 PRs, 28 conflict(s)
+### Cluster 2 — 20 PRs, 34 conflict(s)
 
-**Authors:** @JonahCWilson, @gmcharlt, @kidclamp, @lathomas64, @librarianbryan, @lucasmontoya13, @mdnoble73, @samyoung-maker, @tomascohen
+**Authors:** @Chloe070196, @JonahCWilson, @gmcharlt, @kidclamp, @lathomas64, @librarianbryan, @lucasmontoya13, @mdnoble73, @samyoung-maker, @tomascohen
 
-**Files:** `code/web/release_notes/26.12.00.MD`, `code/web/sys/DBMaintenance/version_updates/26.12.00.php`
+**Files:** `code/web/release_notes/26.12.00.MD`, `code/web/sys/DBMaintenance/version_updates/26.12.00.php`, `code/web/sys/Grouping/Item.php`, `tests/phpunit/phpunit.xml`
 
 **PRs:**
 - [#4242](https://github.com/Aspen-Discovery/aspen-discovery/pull/4242) DIS-2374
+- [#4638](https://github.com/Aspen-Discovery/aspen-discovery/pull/4638) DIS-164: feat: support koha bookings
 - [#4950](https://github.com/Aspen-Discovery/aspen-discovery/pull/4950) DIS-1893
 - [#4957](https://github.com/Aspen-Discovery/aspen-discovery/pull/4957) DIS-3165 Separate firebase from the rest of PWA settings
 - [#4959](https://github.com/Aspen-Discovery/aspen-discovery/pull/4959) DIS-3152: correct breadcrumbs for Theme & Layout admin pages
@@ -127,8 +128,10 @@ Found **72** potential conflict(s) across **1** repository.
 
 | PR A | PR B | Conflicting Files | Overlapping Lines | Authors |
 |------|------|-------------------|-------------------|---------|
+| [#4638](https://github.com/Aspen-Discovery/aspen-discovery/pull/4638) DIS-164: feat: support koha bookings | [#4957](https://github.com/Aspen-Discovery/aspen-discovery/pull/4957) DIS-3165 Separate firebase from the rest of PWA settings | `code/web/release_notes/26.12.00.MD`, `tests/phpunit/phpunit.xml` | L10-L13, L21-L24 | @Chloe070196, @lathomas64 |
 | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#4981](https://github.com/Aspen-Discovery/aspen-discovery/pull/4981) DIS-2528 Remove Nashville Custom Report Code in favor of Plugin | `code/web/release_notes/26.12.00.MD` | L99-L101, L281-L282 | @librarianbryan, @mdnoble73 |
 | [#4965](https://github.com/Aspen-Discovery/aspen-discovery/pull/4965) DIS-3191 Start Java processes with configurable JVM options (heap caps, exit on OOM) | [#4981](https://github.com/Aspen-Discovery/aspen-discovery/pull/4981) DIS-2528 Remove Nashville Custom Report Code in favor of Plugin | `code/web/release_notes/26.12.00.MD` | L280-L282 | @mdnoble73, @tomascohen |
+| [#4638](https://github.com/Aspen-Discovery/aspen-discovery/pull/4638) DIS-164: feat: support koha bookings | [#4981](https://github.com/Aspen-Discovery/aspen-discovery/pull/4981) DIS-2528 Remove Nashville Custom Report Code in favor of Plugin | `code/web/release_notes/26.12.00.MD` | L95-L101 | @Chloe070196, @mdnoble73 |
 | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#4980](https://github.com/Aspen-Discovery/aspen-discovery/pull/4980) DIS-3071 - Update Tonie handling logic | `code/web/release_notes/26.12.00.MD` | L288-L289 | @librarianbryan, @mdnoble73 |
 | [#4957](https://github.com/Aspen-Discovery/aspen-discovery/pull/4957) DIS-3165 Separate firebase from the rest of PWA settings | [#4980](https://github.com/Aspen-Discovery/aspen-discovery/pull/4980) DIS-3071 - Update Tonie handling logic | `code/web/release_notes/26.12.00.MD` | L19-L21 | @lathomas64, @mdnoble73 |
 | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#4979](https://github.com/Aspen-Discovery/aspen-discovery/pull/4979) DIS-3069 determine VideoDisc based on 300a | `code/web/release_notes/26.12.00.MD` | L289-L289 | @librarianbryan, @mdnoble73 |
@@ -140,12 +143,16 @@ Found **72** potential conflict(s) across **1** repository.
 | [#4972](https://github.com/Aspen-Discovery/aspen-discovery/pull/4972) DIS-2962: Keep series supplied by MARC records when hiding e-content series | [#4976](https://github.com/Aspen-Discovery/aspen-discovery/pull/4976) DIS-2908 Translate item note in copy details when showing Where Is It | `code/web/release_notes/26.12.00.MD` | L184-L190 | @mdnoble73, @samyoung-maker |
 | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#4976](https://github.com/Aspen-Discovery/aspen-discovery/pull/4976) DIS-2908 Translate item note in copy details when showing Where Is It | `code/web/release_notes/26.12.00.MD` | L288-L289 | @librarianbryan, @mdnoble73 |
 | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#4975](https://github.com/Aspen-Discovery/aspen-discovery/pull/4975) DIS-2906 - Utilize APIs for Volume based holds | `code/web/release_notes/26.12.00.MD` | L107-L112, L289-L289 | @librarianbryan, @mdnoble73 |
+| [#4638](https://github.com/Aspen-Discovery/aspen-discovery/pull/4638) DIS-164: feat: support koha bookings | [#4975](https://github.com/Aspen-Discovery/aspen-discovery/pull/4975) DIS-2906 - Utilize APIs for Volume based holds | `code/web/release_notes/26.12.00.MD` | L107-L113 | @Chloe070196, @mdnoble73 |
 | [#4970](https://github.com/Aspen-Discovery/aspen-discovery/pull/4970) DIS-2929: Header and footer customization options for themes | [#4974](https://github.com/Aspen-Discovery/aspen-discovery/pull/4974) DIS-3236: Don't sort Custom Form Submissions by computed columns | `code/web/release_notes/26.12.00.MD` | L250-L252 | @lucasmontoya13, @samyoung-maker |
 | [#4969](https://github.com/Aspen-Discovery/aspen-discovery/pull/4969) DIS-3178: Choose each theme font's source and stop requesting uploaded fonts from Google Fonts | [#4974](https://github.com/Aspen-Discovery/aspen-discovery/pull/4974) DIS-3236: Don't sort Custom Form Submissions by computed columns | `code/web/release_notes/26.12.00.MD` | L250-L251 | @lucasmontoya13, @samyoung-maker |
 | [#4964](https://github.com/Aspen-Discovery/aspen-discovery/pull/4964) DIS-3173 GrapesPage unsaved template bug | [#4974](https://github.com/Aspen-Discovery/aspen-discovery/pull/4974) DIS-3236: Don't sort Custom Form Submissions by computed columns | `code/web/release_notes/26.12.00.MD` | L252-L256 | @JonahCWilson, @samyoung-maker |
 | [#4965](https://github.com/Aspen-Discovery/aspen-discovery/pull/4965) DIS-3191 Start Java processes with configurable JVM options (heap caps, exit on OOM) | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | `code/web/release_notes/26.12.00.MD` | L281-L286 | @librarianbryan, @tomascohen |
+| [#4638](https://github.com/Aspen-Discovery/aspen-discovery/pull/4638) DIS-164: feat: support koha bookings | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | `code/web/release_notes/26.12.00.MD` | L99-L112 | @Chloe070196, @librarianbryan |
 | [#4964](https://github.com/Aspen-Discovery/aspen-discovery/pull/4964) DIS-3173 GrapesPage unsaved template bug | [#4970](https://github.com/Aspen-Discovery/aspen-discovery/pull/4970) DIS-2929: Header and footer customization options for themes | `code/web/release_notes/26.12.00.MD` | L252-L252 | @JonahCWilson, @lucasmontoya13 |
 | [#4959](https://github.com/Aspen-Discovery/aspen-discovery/pull/4959) DIS-3152: correct breadcrumbs for Theme & Layout admin pages | [#4965](https://github.com/Aspen-Discovery/aspen-discovery/pull/4965) DIS-3191 Start Java processes with configurable JVM options (heap caps, exit on OOM) | `code/web/release_notes/26.12.00.MD` | L194-L198 | @gmcharlt, @tomascohen |
+| [#4638](https://github.com/Aspen-Discovery/aspen-discovery/pull/4638) DIS-164: feat: support koha bookings | [#4960](https://github.com/Aspen-Discovery/aspen-discovery/pull/4960) DIS-2924: Resolve DSpace 7+ Open Archives covers on demand via REST | `code/web/release_notes/26.12.00.MD` | L37-L38 | @Chloe070196, @lucasmontoya13 |
+| [#4638](https://github.com/Aspen-Discovery/aspen-discovery/pull/4638) DIS-164: feat: support koha bookings | [#4976](https://github.com/Aspen-Discovery/aspen-discovery/pull/4976) DIS-2908 Translate item note in copy details when showing Where Is It | `code/web/sys/Grouping/Item.php` | L265-L271 | @Chloe070196, @mdnoble73 |
 | [#4970](https://github.com/Aspen-Discovery/aspen-discovery/pull/4970) DIS-2929: Header and footer customization options for themes | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | `code/web/sys/DBMaintenance/version_updates/26.12.00.php` | L41-L56 | @librarianbryan, @lucasmontoya13 |
 | [#4960](https://github.com/Aspen-Discovery/aspen-discovery/pull/4960) DIS-2924: Resolve DSpace 7+ Open Archives covers on demand via REST | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | `code/web/sys/DBMaintenance/version_updates/26.12.00.php` | L41-L56 | @librarianbryan, @lucasmontoya13 |
 | [#4957](https://github.com/Aspen-Discovery/aspen-discovery/pull/4957) DIS-3165 Separate firebase from the rest of PWA settings | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | `code/web/sys/DBMaintenance/version_updates/26.12.00.php` | L41-L56 | @lathomas64, @librarianbryan |

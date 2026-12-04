@@ -1371,6 +1371,12 @@
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4242"
                         },
                         {
+                            "number": 4638,
+                            "title": "DIS-164: feat: support koha bookings",
+                            "author": "Chloe070196",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
+                        },
+                        {
                             "number": 4950,
                             "title": "DIS-1893",
                             "author": "kidclamp",
@@ -1481,9 +1487,46 @@
                     ],
                     "shared_files": [
                         "code/web/release_notes/26.12.00.MD",
-                        "code/web/sys/DBMaintenance/version_updates/26.12.00.php"
+                        "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                        "code/web/sys/Grouping/Item.php",
+                        "tests/phpunit/phpunit.xml"
                     ],
                     "conflicts": [
+                        {
+                            "pr_a": {
+                                "number": 4638,
+                                "title": "DIS-164: feat: support koha bookings",
+                                "author": "Chloe070196",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
+                            },
+                            "pr_b": {
+                                "number": 4957,
+                                "title": "DIS-3165 Separate firebase from the rest of PWA settings",
+                                "author": "lathomas64",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4957"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            10,
+                                            13
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "tests/phpunit/phpunit.xml",
+                                    "overlapping_ranges": [
+                                        [
+                                            21,
+                                            24
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
                         {
                             "pr_a": {
                                 "number": 4971,
@@ -1534,6 +1577,32 @@
                                         [
                                             280,
                                             282
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4638,
+                                "title": "DIS-164: feat: support koha bookings",
+                                "author": "Chloe070196",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
+                            },
+                            "pr_b": {
+                                "number": 4981,
+                                "title": "DIS-2528 Remove Nashville Custom Report Code in favor of Plugin",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4981"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            95,
+                                            101
                                         ]
                                     ]
                                 }
@@ -1832,6 +1901,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4638,
+                                "title": "DIS-164: feat: support koha bookings",
+                                "author": "Chloe070196",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
+                            },
+                            "pr_b": {
+                                "number": 4975,
+                                "title": "DIS-2906 - Utilize APIs for Volume based holds",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4975"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            107,
+                                            113
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4970,
                                 "title": "DIS-2929: Header and footer customization options for themes",
                                 "author": "lucasmontoya13",
@@ -1936,6 +2031,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4638,
+                                "title": "DIS-164: feat: support koha bookings",
+                                "author": "Chloe070196",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
+                            },
+                            "pr_b": {
+                                "number": 4971,
+                                "title": "DIS-2459: Add Simplified Search Box option",
+                                "author": "librarianbryan",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4971"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            99,
+                                            112
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4964,
                                 "title": "DIS-3173 GrapesPage unsaved template bug",
                                 "author": "JonahCWilson",
@@ -1980,6 +2101,58 @@
                                         [
                                             194,
                                             198
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4638,
+                                "title": "DIS-164: feat: support koha bookings",
+                                "author": "Chloe070196",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
+                            },
+                            "pr_b": {
+                                "number": 4960,
+                                "title": "DIS-2924: Resolve DSpace 7+ Open Archives covers on demand via REST",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4960"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            37,
+                                            38
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4638,
+                                "title": "DIS-164: feat: support koha bookings",
+                                "author": "Chloe070196",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
+                            },
+                            "pr_b": {
+                                "number": 4976,
+                                "title": "DIS-2908 Translate item note in copy details when showing Where Is It",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4976"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/Grouping/Item.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            265,
+                                            271
                                         ]
                                     ]
                                 }
@@ -2223,9 +2396,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 72
+            "total_conflicts": 78
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 72
+    "total_conflicts_found": 78
 }

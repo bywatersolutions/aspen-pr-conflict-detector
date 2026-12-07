@@ -132,12 +132,6 @@
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4918"
                         },
                         {
-                            "number": 4920,
-                            "title": "DIS-2946: Skip nightly Polaris reading history updates for inactive patrons",
-                            "author": "LiYanjun19",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4920"
-                        },
-                        {
                             "number": 4922,
                             "title": "DIS-3146:  Use local cover cache for Loral covers",
                             "author": "LiYanjun19",
@@ -168,12 +162,6 @@
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4930"
                         },
                         {
-                            "number": 4932,
-                            "title": "DIS-3012 Fix generating placards from web resources",
-                            "author": "mdnoble73",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4932"
-                        },
-                        {
                             "number": 4938,
                             "title": "DIS-3031: Properly sort Symphony delta imports",
                             "author": "mdnoble73",
@@ -184,12 +172,6 @@
                             "title": "DIS-3032: Fix Symphony import time comparison unit discrepancy",
                             "author": "mdnoble73",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4939"
-                        },
-                        {
-                            "number": 4940,
-                            "title": "DIS-3029 Fix the display of ILL Holds from Sierra within Aspen.",
-                            "author": "mdnoble73",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4940"
                         }
                     ],
                     "shared_files": [
@@ -276,84 +258,6 @@
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4908"
                             },
                             "pr_b": {
-                                "number": 4940,
-                                "title": "DIS-3029 Fix the display of ILL Holds from Sierra within Aspen.",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4940"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            249,
-                                            251
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4901,
-                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
-                            },
-                            "pr_b": {
-                                "number": 4940,
-                                "title": "DIS-3029 Fix the display of ILL Holds from Sierra within Aspen.",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4940"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            249,
-                                            253
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4820,
-                                "title": "DIS-2608: Unit test portability",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4820"
-                            },
-                            "pr_b": {
-                                "number": 4940,
-                                "title": "DIS-3029 Fix the display of ILL Holds from Sierra within Aspen.",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4940"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            250,
-                                            255
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4908,
-                                "title": "DIS-1699: Logo is cached, even when a new one has been uploaded.",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4908"
-                            },
-                            "pr_b": {
                                 "number": 4939,
                                 "title": "DIS-3032: Fix Symphony import time comparison unit discrepancy",
                                 "author": "mdnoble73",
@@ -444,58 +348,6 @@
                                         [
                                             245,
                                             247
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4920,
-                                "title": "DIS-2946: Skip nightly Polaris reading history updates for inactive patrons",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4920"
-                            },
-                            "pr_b": {
-                                "number": 4932,
-                                "title": "DIS-3012 Fix generating placards from web resources",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4932"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            217,
-                                            221
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4916,
-                                "title": "DIS-1202: Fix overdrive Records to Reindex ",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916"
-                            },
-                            "pr_b": {
-                                "number": 4932,
-                                "title": "DIS-3012 Fix generating placards from web resources",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4932"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            215,
-                                            221
                                         ]
                                     ]
                                 }
@@ -1489,6 +1341,12 @@
                             "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
                             "author": "samyoung-maker",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
+                        },
+                        {
+                            "number": 4986,
+                            "title": "DIS-3029 Fix viewing ILL Holds from Sierra",
+                            "author": "mdnoble73",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4986"
                         }
                     ],
                     "shared_files": [
@@ -1527,6 +1385,110 @@
                                         [
                                             21,
                                             24
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4974,
+                                "title": "DIS-3236: Don't sort Custom Form Submissions by computed columns",
+                                "author": "samyoung-maker",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4974"
+                            },
+                            "pr_b": {
+                                "number": 4986,
+                                "title": "DIS-3029 Fix viewing ILL Holds from Sierra",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4986"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            250,
+                                            254
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4970,
+                                "title": "DIS-2929: Header and footer customization options for themes",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970"
+                            },
+                            "pr_b": {
+                                "number": 4986,
+                                "title": "DIS-3029 Fix viewing ILL Holds from Sierra",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4986"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            248,
+                                            252
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4969,
+                                "title": "DIS-3178: Choose each theme font's source and stop requesting uploaded fonts from Google Fonts",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4969"
+                            },
+                            "pr_b": {
+                                "number": 4986,
+                                "title": "DIS-3029 Fix viewing ILL Holds from Sierra",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4986"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            248,
+                                            251
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4964,
+                                "title": "DIS-3173 GrapesPage unsaved template bug",
+                                "author": "JonahCWilson",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4964"
+                            },
+                            "pr_b": {
+                                "number": 4986,
+                                "title": "DIS-3029 Fix viewing ILL Holds from Sierra",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4986"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            252,
+                                            254
                                         ]
                                     ]
                                 }
@@ -2428,9 +2390,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 79
+            "total_conflicts": 78
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 79
+    "total_conflicts_found": 78
 }

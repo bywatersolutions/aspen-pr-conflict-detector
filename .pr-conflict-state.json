@@ -50,6 +50,66 @@
     },
     {
       "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4974,
+      "pr_b": 4986,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-12-07T06:37:21.884080+00:00",
+      "pr_a_title": "DIS-3236: Don't sort Custom Form Submissions by computed columns",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4974",
+      "pr_b_title": "DIS-3029 Fix viewing ILL Holds from Sierra",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4986",
+      "pr_a_author": "samyoung-maker",
+      "pr_b_author": "mdnoble73"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4970,
+      "pr_b": 4986,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-12-07T06:37:21.884100+00:00",
+      "pr_a_title": "DIS-2929: Header and footer customization options for themes",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970",
+      "pr_b_title": "DIS-3029 Fix viewing ILL Holds from Sierra",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4986",
+      "pr_a_author": "lucasmontoya13",
+      "pr_b_author": "mdnoble73"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4969,
+      "pr_b": 4986,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-12-07T06:37:21.884108+00:00",
+      "pr_a_title": "DIS-3178: Choose each theme font's source and stop requesting uploaded fonts from Google Fonts",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4969",
+      "pr_b_title": "DIS-3029 Fix viewing ILL Holds from Sierra",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4986",
+      "pr_a_author": "lucasmontoya13",
+      "pr_b_author": "mdnoble73"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4964,
+      "pr_b": 4986,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-12-07T06:37:21.884115+00:00",
+      "pr_a_title": "DIS-3173 GrapesPage unsaved template bug",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4964",
+      "pr_b_title": "DIS-3029 Fix viewing ILL Holds from Sierra",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4986",
+      "pr_a_author": "JonahCWilson",
+      "pr_b_author": "mdnoble73"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
       "pr_a": 4977,
       "pr_b": 4985,
       "files": [
@@ -561,51 +621,6 @@
     {
       "repo": "Aspen-Discovery/aspen-discovery",
       "pr_a": 4908,
-      "pr_b": 4940,
-      "files": [
-        "code/web/release_notes/26.11.00.MD"
-      ],
-      "first_seen": "2026-11-04T07:27:18.038609+00:00",
-      "pr_a_title": "DIS-1699: Logo is cached, even when a new one has been uploaded.",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4908",
-      "pr_b_title": "DIS-3029 Fix the display of ILL Holds from Sierra within Aspen.",
-      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4940",
-      "pr_a_author": "Jacobomara901",
-      "pr_b_author": "mdnoble73"
-    },
-    {
-      "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4901,
-      "pr_b": 4940,
-      "files": [
-        "code/web/release_notes/26.11.00.MD"
-      ],
-      "first_seen": "2026-11-04T07:27:18.038614+00:00",
-      "pr_a_title": "DIS-3141: Fix the theme import workflow from the community server.",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901",
-      "pr_b_title": "DIS-3029 Fix the display of ILL Holds from Sierra within Aspen.",
-      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4940",
-      "pr_a_author": "LiYanjun19",
-      "pr_b_author": "mdnoble73"
-    },
-    {
-      "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4820,
-      "pr_b": 4940,
-      "files": [
-        "code/web/release_notes/26.11.00.MD"
-      ],
-      "first_seen": "2026-11-04T07:27:18.038632+00:00",
-      "pr_a_title": "DIS-2608: Unit test portability",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4820",
-      "pr_b_title": "DIS-3029 Fix the display of ILL Holds from Sierra within Aspen.",
-      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4940",
-      "pr_a_author": "Jacobomara901",
-      "pr_b_author": "mdnoble73"
-    },
-    {
-      "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4908,
       "pr_b": 4939,
       "files": [
         "code/web/release_notes/26.11.00.MD"
@@ -660,36 +675,6 @@
       "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901",
       "pr_b_title": "DIS-3031: Properly sort Symphony delta imports",
       "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4938",
-      "pr_a_author": "LiYanjun19",
-      "pr_b_author": "mdnoble73"
-    },
-    {
-      "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4920,
-      "pr_b": 4932,
-      "files": [
-        "code/web/release_notes/26.11.00.MD"
-      ],
-      "first_seen": "2026-11-04T00:33:01.183949+00:00",
-      "pr_a_title": "DIS-2946: Skip nightly Polaris reading history updates for inactive patrons",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4920",
-      "pr_b_title": "DIS-3012 Fix generating placards from web resources",
-      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4932",
-      "pr_a_author": "LiYanjun19",
-      "pr_b_author": "mdnoble73"
-    },
-    {
-      "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4916,
-      "pr_b": 4932,
-      "files": [
-        "code/web/release_notes/26.11.00.MD"
-      ],
-      "first_seen": "2026-11-04T00:33:01.183955+00:00",
-      "pr_a_title": "DIS-1202: Fix overdrive Records to Reindex ",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916",
-      "pr_b_title": "DIS-3012 Fix generating placards from web resources",
-      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4932",
       "pr_a_author": "LiYanjun19",
       "pr_b_author": "mdnoble73"
     },
@@ -1430,7 +1415,87 @@
       "pr_a_author": "Jacobomara901",
       "pr_b_author": "JonahCWilson",
       "resolved_at": "2026-12-02T07:42:29.451085+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4908,
+      "pr_b": 4940,
+      "files": [
+        "code/web/release_notes/26.11.00.MD"
+      ],
+      "first_seen": "2026-11-04T07:27:18.038609+00:00",
+      "pr_a_title": "DIS-1699: Logo is cached, even when a new one has been uploaded.",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4908",
+      "pr_b_title": "DIS-3029 Fix the display of ILL Holds from Sierra within Aspen.",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4940",
+      "pr_a_author": "Jacobomara901",
+      "pr_b_author": "mdnoble73",
+      "resolved_at": "2026-12-07T06:37:21.884438+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4901,
+      "pr_b": 4940,
+      "files": [
+        "code/web/release_notes/26.11.00.MD"
+      ],
+      "first_seen": "2026-11-04T07:27:18.038614+00:00",
+      "pr_a_title": "DIS-3141: Fix the theme import workflow from the community server.",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901",
+      "pr_b_title": "DIS-3029 Fix the display of ILL Holds from Sierra within Aspen.",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4940",
+      "pr_a_author": "LiYanjun19",
+      "pr_b_author": "mdnoble73",
+      "resolved_at": "2026-12-07T06:37:21.884438+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4820,
+      "pr_b": 4940,
+      "files": [
+        "code/web/release_notes/26.11.00.MD"
+      ],
+      "first_seen": "2026-11-04T07:27:18.038632+00:00",
+      "pr_a_title": "DIS-2608: Unit test portability",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4820",
+      "pr_b_title": "DIS-3029 Fix the display of ILL Holds from Sierra within Aspen.",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4940",
+      "pr_a_author": "Jacobomara901",
+      "pr_b_author": "mdnoble73",
+      "resolved_at": "2026-12-07T06:37:21.884438+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4920,
+      "pr_b": 4932,
+      "files": [
+        "code/web/release_notes/26.11.00.MD"
+      ],
+      "first_seen": "2026-11-04T00:33:01.183949+00:00",
+      "pr_a_title": "DIS-2946: Skip nightly Polaris reading history updates for inactive patrons",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4920",
+      "pr_b_title": "DIS-3012 Fix generating placards from web resources",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4932",
+      "pr_a_author": "LiYanjun19",
+      "pr_b_author": "mdnoble73",
+      "resolved_at": "2026-12-07T06:37:21.884438+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4916,
+      "pr_b": 4932,
+      "files": [
+        "code/web/release_notes/26.11.00.MD"
+      ],
+      "first_seen": "2026-11-04T00:33:01.183955+00:00",
+      "pr_a_title": "DIS-1202: Fix overdrive Records to Reindex ",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916",
+      "pr_b_title": "DIS-3012 Fix generating placards from web resources",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4932",
+      "pr_a_author": "LiYanjun19",
+      "pr_b_author": "mdnoble73",
+      "resolved_at": "2026-12-07T06:37:21.884438+00:00"
     }
   ],
-  "last_run": "2026-12-04T23:45:38.849977+00:00"
+  "last_run": "2026-12-07T06:37:21.884677+00:00"
 }

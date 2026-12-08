@@ -18,6 +18,42 @@
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
                         },
                         {
+                            "number": 4901,
+                            "title": "DIS-3141: Fix the theme import workflow from the community server.",
+                            "author": "LiYanjun19",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
+                        },
+                        {
+                            "number": 4916,
+                            "title": "DIS-1202: Fix overdrive Records to Reindex ",
+                            "author": "LiYanjun19",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916"
+                        },
+                        {
+                            "number": 4917,
+                            "title": "DIS-2784: Add Hoopla \"Records to Reindex\"",
+                            "author": "LiYanjun19",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4917"
+                        },
+                        {
+                            "number": 4918,
+                            "title": "DIS-2878: Add support for Force Reindex to retrieve data from Cloud Library",
+                            "author": "LiYanjun19",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4918"
+                        },
+                        {
+                            "number": 4920,
+                            "title": "DIS-2946: Skip nightly Polaris reading history updates for inactive patrons",
+                            "author": "LiYanjun19",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4920"
+                        },
+                        {
+                            "number": 4926,
+                            "title": "DIS-2959: Fix NPE when indexing cloudLibrary records without language data",
+                            "author": "LiYanjun19",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4926"
+                        },
+                        {
                             "number": 4950,
                             "title": "DIS-1893",
                             "author": "kidclamp",
@@ -142,6 +178,12 @@
                             "title": "DIS-3029 Fix viewing ILL Holds from Sierra",
                             "author": "mdnoble73",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4986"
+                        },
+                        {
+                            "number": 4987,
+                            "title": "DIS-3012 Fix generating placards from web resources",
+                            "author": "mdnoble73",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4987"
                         },
                         {
                             "number": 4988,
@@ -280,6 +322,12 @@
                             "title": "DIS-3093: Extra Error Logging",
                             "author": "mdnoble73",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5010"
+                        },
+                        {
+                            "number": 5012,
+                            "title": "DIS-3259:Unable to delete Reading history entries for titles or authors containing apostrophes or other special characters",
+                            "author": "poojary9991",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5012"
                         }
                     ],
                     "shared_files": [
@@ -460,6 +508,84 @@
                                         [
                                             21,
                                             24
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4987,
+                                "title": "DIS-3012 Fix generating placards from web resources",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4987"
+                            },
+                            "pr_b": {
+                                "number": 5012,
+                                "title": "DIS-3259:Unable to delete Reading history entries for titles or authors containing apostrophes or other special characters",
+                                "author": "poojary9991",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5012"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            218,
+                                            218
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4920,
+                                "title": "DIS-2946: Skip nightly Polaris reading history updates for inactive patrons",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4920"
+                            },
+                            "pr_b": {
+                                "number": 5012,
+                                "title": "DIS-3259:Unable to delete Reading history entries for titles or authors containing apostrophes or other special characters",
+                                "author": "poojary9991",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5012"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            218,
+                                            220
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4916,
+                                "title": "DIS-1202: Fix overdrive Records to Reindex ",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916"
+                            },
+                            "pr_b": {
+                                "number": 5012,
+                                "title": "DIS-3259:Unable to delete Reading history entries for titles or authors containing apostrophes or other special characters",
+                                "author": "poojary9991",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5012"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            218,
+                                            224
                                         ]
                                     ]
                                 }
@@ -676,6 +802,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4901,
+                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
+                            },
+                            "pr_b": {
+                                "number": 5009,
+                                "title": "DIS-3133: Update Grove release notes",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5009"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            252,
+                                            252
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4974,
                                 "title": "DIS-3236: Don't sort Custom Form Submissions by computed columns",
                                 "author": "samyoung-maker",
@@ -772,6 +924,32 @@
                                         [
                                             252,
                                             254
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4901,
+                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
+                            },
+                            "pr_b": {
+                                "number": 5008,
+                                "title": "DIS-3187: canRenewOnline PHP Read Error",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5008"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            248,
+                                            252
                                         ]
                                     ]
                                 }
@@ -1326,6 +1504,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4916,
+                                "title": "DIS-1202: Fix overdrive Records to Reindex ",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916"
+                            },
+                            "pr_b": {
+                                "number": 5002,
+                                "title": "DIS-3188: NYT API Error",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5002"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            206,
+                                            210
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4972,
                                 "title": "DIS-2962: Keep series supplied by MARC records when hiding e-content series",
                                 "author": "samyoung-maker",
@@ -1448,6 +1652,58 @@
                                         [
                                             280,
                                             281
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4926,
+                                "title": "DIS-2959: Fix NPE when indexing cloudLibrary records without language data",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4926"
+                            },
+                            "pr_b": {
+                                "number": 5000,
+                                "title": "DIS-3034: CloudSource User List Indexing",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5000"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            150,
+                                            154
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4918,
+                                "title": "DIS-2878: Add support for Force Reindex to retrieve data from Cloud Library",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4918"
+                            },
+                            "pr_b": {
+                                "number": 5000,
+                                "title": "DIS-3034: CloudSource User List Indexing",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5000"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            150,
+                                            154
                                         ]
                                     ]
                                 }
@@ -1742,6 +1998,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4901,
+                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
+                            },
+                            "pr_b": {
+                                "number": 4996,
+                                "title": "DIS-3035 Fix release notes and database updates",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4996"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            244,
+                                            249
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4971,
                                 "title": "DIS-2459: Add Simplified Search Box option",
                                 "author": "librarianbryan",
@@ -1786,6 +2068,32 @@
                                         [
                                             283,
                                             286
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4917,
+                                "title": "DIS-2784: Add Hoopla \"Records to Reindex\"",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4917"
+                            },
+                            "pr_b": {
+                                "number": 4995,
+                                "title": "DIS-3131: Expand GMD match for book clubs",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4995"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            65,
+                                            71
                                         ]
                                     ]
                                 }
@@ -2002,6 +2310,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4901,
+                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
+                            },
+                            "pr_b": {
+                                "number": 4991,
+                                "title": "DIS-3032: Fix Symphony import time comparison unit discrepancy",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4991"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            244,
+                                            246
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4985,
                                 "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
                                 "author": "samyoung-maker",
@@ -2124,6 +2458,32 @@
                                         [
                                             283,
                                             286
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4901,
+                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
+                            },
+                            "pr_b": {
+                                "number": 4990,
+                                "title": "DIS-3031: Properly sort Symphony delta imports",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4990"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            244,
+                                            246
                                         ]
                                     ]
                                 }
@@ -2262,6 +2622,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4901,
+                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
+                            },
+                            "pr_b": {
+                                "number": 4989,
+                                "title": "DIS-3002 Prevent deltas from updating Last Change Processed",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4989"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            244,
+                                            246
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4970,
                                 "title": "DIS-2929: Header and footer customization options for themes",
                                 "author": "lucasmontoya13",
@@ -2280,6 +2666,58 @@
                                         [
                                             132,
                                             138
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4920,
+                                "title": "DIS-2946: Skip nightly Polaris reading history updates for inactive patrons",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4920"
+                            },
+                            "pr_b": {
+                                "number": 4987,
+                                "title": "DIS-3012 Fix generating placards from web resources",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4987"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            214,
+                                            218
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4916,
+                                "title": "DIS-1202: Fix overdrive Records to Reindex ",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916"
+                            },
+                            "pr_b": {
+                                "number": 4987,
+                                "title": "DIS-3012 Fix generating placards from web resources",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4987"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            212,
+                                            218
                                         ]
                                     ]
                                 }
@@ -2384,6 +2822,32 @@
                                         [
                                             252,
                                             254
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4901,
+                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
+                            },
+                            "pr_b": {
+                                "number": 4986,
+                                "title": "DIS-3029 Fix viewing ILL Holds from Sierra",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4986"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            248,
+                                            252
                                         ]
                                     ]
                                 }
@@ -2894,6 +3358,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4901,
+                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
+                            },
+                            "pr_b": {
+                                "number": 4974,
+                                "title": "DIS-3236: Don't sort Custom Form Submissions by computed columns",
+                                "author": "samyoung-maker",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4974"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            250,
+                                            252
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4965,
                                 "title": "DIS-3191 Start Java processes with configurable JVM options (heap caps, exit on OOM)",
                                 "author": "tomascohen",
@@ -2972,6 +3462,58 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4901,
+                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
+                            },
+                            "pr_b": {
+                                "number": 4970,
+                                "title": "DIS-2929: Header and footer customization options for themes",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            245,
+                                            252
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4901,
+                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
+                            },
+                            "pr_b": {
+                                "number": 4969,
+                                "title": "DIS-3178: Choose each theme font's source and stop requesting uploaded fonts from Google Fonts",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4969"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            244,
+                                            251
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4959,
                                 "title": "DIS-3152: correct breadcrumbs for Theme & Layout admin pages",
                                 "author": "gmcharlt",
@@ -2998,6 +3540,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4901,
+                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
+                            },
+                            "pr_b": {
+                                "number": 4964,
+                                "title": "DIS-3173 GrapesPage unsaved template bug",
+                                "author": "JonahCWilson",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4964"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            252,
+                                            252
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4638,
                                 "title": "DIS-164: feat: support koha bookings",
                                 "author": "Chloe070196",
@@ -3016,6 +3584,32 @@
                                         [
                                             37,
                                             38
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4638,
+                                "title": "DIS-164: feat: support koha bookings",
+                                "author": "Chloe070196",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
+                            },
+                            "pr_b": {
+                                "number": 4917,
+                                "title": "DIS-2784: Add Hoopla \"Records to Reindex\"",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4917"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            79,
+                                            80
                                         ]
                                     ]
                                 }
@@ -3206,6 +3800,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4916,
+                                "title": "DIS-1202: Fix overdrive Records to Reindex ",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916"
+                            },
+                            "pr_b": {
+                                "number": 4996,
+                                "title": "DIS-3035 Fix release notes and database updates",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4996"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            22,
+                                            33
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4960,
                                 "title": "DIS-2924: Resolve DSpace 7+ Open Archives covers on demand via REST",
                                 "author": "lucasmontoya13",
@@ -3250,6 +3870,58 @@
                                         [
                                             24,
                                             34
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4916,
+                                "title": "DIS-1202: Fix overdrive Records to Reindex ",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916"
+                            },
+                            "pr_b": {
+                                "number": 4994,
+                                "title": "DIS-3094: Web Resource Filters",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4994"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            22,
+                                            34
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4916,
+                                "title": "DIS-1202: Fix overdrive Records to Reindex ",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916"
+                            },
+                            "pr_b": {
+                                "number": 4993,
+                                "title": "DIS-3127: add new setting to aspen_lida_general_settings",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4993"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            22,
+                                            31
                                         ]
                                     ]
                                 }
@@ -3388,6 +4060,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4916,
+                                "title": "DIS-1202: Fix overdrive Records to Reindex ",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916"
+                            },
+                            "pr_b": {
+                                "number": 4970,
+                                "title": "DIS-2929: Header and footer customization options for themes",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            34,
+                                            35
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4242,
                                 "title": "DIS-2374",
                                 "author": "kidclamp",
@@ -3440,6 +4138,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4916,
+                                "title": "DIS-1202: Fix overdrive Records to Reindex ",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916"
+                            },
+                            "pr_b": {
+                                "number": 4960,
+                                "title": "DIS-2924: Resolve DSpace 7+ Open Archives covers on demand via REST",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4960"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            34,
+                                            35
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4242,
                                 "title": "DIS-2374",
                                 "author": "kidclamp",
@@ -3458,6 +4182,32 @@
                                         [
                                             41,
                                             54
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4916,
+                                "title": "DIS-1202: Fix overdrive Records to Reindex ",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916"
+                            },
+                            "pr_b": {
+                                "number": 4957,
+                                "title": "DIS-3165 Separate firebase from the rest of PWA settings",
+                                "author": "lathomas64",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4957"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            24,
+                                            35
                                         ]
                                     ]
                                 }
@@ -3521,24 +4271,6 @@
                 {
                     "prs": [
                         {
-                            "number": 4593,
-                            "title": "DIS-2680: aspen.sql regeneration ci",
-                            "author": "Jacobomara901",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4593"
-                        },
-                        {
-                            "number": 4661,
-                            "title": "DIS-2679: Refactor default database export into a PDO-based class ",
-                            "author": "Jacobomara901",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4661"
-                        },
-                        {
-                            "number": 4821,
-                            "title": "DIS-2888: Tests run db updates",
-                            "author": "Jacobomara901",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4821"
-                        },
-                        {
                             "number": 4841,
                             "title": "DIS-894: Omeka integration",
                             "author": "Jacobomara901",
@@ -3569,12 +4301,6 @@
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4905"
                         },
                         {
-                            "number": 4906,
-                            "title": "DIS-1930: Translate \"on hold for another patron\"",
-                            "author": "Jacobomara901",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4906"
-                        },
-                        {
                             "number": 4907,
                             "title": "DIS-1903: Hide fines link (scoped by library)",
                             "author": "Jacobomara901",
@@ -3603,24 +4329,6 @@
                             "title": "DIS-539: Pick fields displayed in library catalogue results in Combined results",
                             "author": "Jacobomara901",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4915"
-                        },
-                        {
-                            "number": 4916,
-                            "title": "DIS-1202: Fix overdrive Records to Reindex ",
-                            "author": "LiYanjun19",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916"
-                        },
-                        {
-                            "number": 4917,
-                            "title": "DIS-2784: Add Hoopla \"Records to Reindex\"",
-                            "author": "LiYanjun19",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4917"
-                        },
-                        {
-                            "number": 4918,
-                            "title": "DIS-2878: Add support for Force Reindex to retrieve data from Cloud Library",
-                            "author": "LiYanjun19",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4918"
                         }
                     ],
                     "shared_files": [
@@ -3700,162 +4408,6 @@
                         },
                         {
                             "pr_a": {
-                                "number": 4902,
-                                "title": "DIS-2276: BorrowBox integration",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
-                            },
-                            "pr_b": {
-                                "number": 4918,
-                                "title": "DIS-2878: Add support for Force Reindex to retrieve data from Cloud Library",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4918"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            21,
-                                            24
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4821,
-                                "title": "DIS-2888: Tests run db updates",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4821"
-                            },
-                            "pr_b": {
-                                "number": 4918,
-                                "title": "DIS-2878: Add support for Force Reindex to retrieve data from Cloud Library",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4918"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            25,
-                                            27
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4661,
-                                "title": "DIS-2679: Refactor default database export into a PDO-based class ",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4661"
-                            },
-                            "pr_b": {
-                                "number": 4918,
-                                "title": "DIS-2878: Add support for Force Reindex to retrieve data from Cloud Library",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4918"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            25,
-                                            27
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4593,
-                                "title": "DIS-2680: aspen.sql regeneration ci",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4593"
-                            },
-                            "pr_b": {
-                                "number": 4918,
-                                "title": "DIS-2878: Add support for Force Reindex to retrieve data from Cloud Library",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4918"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            25,
-                                            27
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4906,
-                                "title": "DIS-1930: Translate \"on hold for another patron\"",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4906"
-                            },
-                            "pr_b": {
-                                "number": 4917,
-                                "title": "DIS-2784: Add Hoopla \"Records to Reindex\"",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4917"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            74,
-                                            80
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4841,
-                                "title": "DIS-894: Omeka integration",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
-                            },
-                            "pr_b": {
-                                "number": 4917,
-                                "title": "DIS-2784: Add Hoopla \"Records to Reindex\"",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4917"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            81,
-                                            83
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
                                 "number": 4882,
                                 "title": "DIS-2897: Add an S3-compatible/CDN storage backend for uploaded files",
                                 "author": "lucasmontoya13",
@@ -3900,32 +4452,6 @@
                                         [
                                             108,
                                             108
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4882,
-                                "title": "DIS-2897: Add an S3-compatible/CDN storage backend for uploaded files",
-                                "author": "lucasmontoya13",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4882"
-                            },
-                            "pr_b": {
-                                "number": 4916,
-                                "title": "DIS-1202: Fix overdrive Records to Reindex ",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.11.00.php",
-                                    "overlapping_ranges": [
-                                        [
-                                            34,
-                                            35
                                         ]
                                     ]
                                 }
@@ -4223,6 +4749,85 @@
                 {
                     "prs": [
                         {
+                            "number": 4924,
+                            "title": "DIS-3147: Clear and validate original cover URLs when the image source changes ",
+                            "author": "LiYanjun19",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4924"
+                        },
+                        {
+                            "number": 4984,
+                            "title": "DIS-3193: MFHD 856 and 866$z",
+                            "author": "mdnoble73",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4984"
+                        },
+                        {
+                            "number": 5011,
+                            "title": "DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059",
+                            "author": "poojary9991",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5011"
+                        }
+                    ],
+                    "shared_files": [
+                        "code/web/release_notes/26.12.00.MD"
+                    ],
+                    "conflicts": [
+                        {
+                            "pr_a": {
+                                "number": 4984,
+                                "title": "DIS-3193: MFHD 856 and 866$z",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4984"
+                            },
+                            "pr_b": {
+                                "number": 5011,
+                                "title": "DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059",
+                                "author": "poojary9991",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5011"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            174,
+                                            177
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4924,
+                                "title": "DIS-3147: Clear and validate original cover URLs when the image source changes ",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4924"
+                            },
+                            "pr_b": {
+                                "number": 5011,
+                                "title": "DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059",
+                                "author": "poojary9991",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5011"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            170,
+                                            170
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        }
+                    ]
+                },
+                {
+                    "prs": [
+                        {
                             "number": 4820,
                             "title": "DIS-2608: Unit test portability",
                             "author": "Jacobomara901",
@@ -4233,172 +4838,12 @@
                             "title": "DIS-3114: Some facets are rebuilt after every index update causing search time outs on large catalogs",
                             "author": "kylemhall",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4895"
-                        },
-                        {
-                            "number": 4901,
-                            "title": "DIS-3141: Fix the theme import workflow from the community server.",
-                            "author": "LiYanjun19",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
-                        },
-                        {
-                            "number": 4908,
-                            "title": "DIS-1699: Logo is cached, even when a new one has been uploaded.",
-                            "author": "Jacobomara901",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4908"
-                        },
-                        {
-                            "number": 4922,
-                            "title": "DIS-3146:  Use local cover cache for Loral covers",
-                            "author": "LiYanjun19",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4922"
-                        },
-                        {
-                            "number": 4924,
-                            "title": "DIS-3147: Clear and validate original cover URLs when the image source changes ",
-                            "author": "LiYanjun19",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4924"
-                        },
-                        {
-                            "number": 4926,
-                            "title": "DIS-2959: Fix NPE when indexing cloudLibrary records without language data",
-                            "author": "LiYanjun19",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4926"
                         }
                     ],
                     "shared_files": [
                         "code/web/release_notes/26.11.00.MD"
                     ],
                     "conflicts": [
-                        {
-                            "pr_a": {
-                                "number": 4820,
-                                "title": "DIS-2608: Unit test portability",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4820"
-                            },
-                            "pr_b": {
-                                "number": 4926,
-                                "title": "DIS-2959: Fix NPE when indexing cloudLibrary records without language data",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4926"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            151,
-                                            153
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4820,
-                                "title": "DIS-2608: Unit test portability",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4820"
-                            },
-                            "pr_b": {
-                                "number": 4924,
-                                "title": "DIS-3147: Clear and validate original cover URLs when the image source changes ",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4924"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            166,
-                                            168
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4820,
-                                "title": "DIS-2608: Unit test portability",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4820"
-                            },
-                            "pr_b": {
-                                "number": 4922,
-                                "title": "DIS-3146:  Use local cover cache for Loral covers",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4922"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            166,
-                                            168
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4901,
-                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
-                            },
-                            "pr_b": {
-                                "number": 4908,
-                                "title": "DIS-1699: Logo is cached, even when a new one has been uploaded.",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4908"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            245,
-                                            251
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4820,
-                                "title": "DIS-2608: Unit test portability",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4820"
-                            },
-                            "pr_b": {
-                                "number": 4901,
-                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            250,
-                                            253
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
                         {
                             "pr_a": {
                                 "number": 4820,
@@ -4428,9 +4873,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 150
+            "total_conflicts": 167
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 150
+    "total_conflicts_found": 167
 }

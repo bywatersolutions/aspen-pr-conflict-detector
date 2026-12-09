@@ -1,14 +1,14 @@
 # Aspen PR Conflict Report
 
-Found **167** potential conflict(s) across **1** repository.
+Found **200** potential conflict(s) across **1** repository.
 
 ## Aspen-Discovery/aspen-discovery
 
-### Cluster 1 — 54 PRs, 149 conflict(s)
+### Cluster 1 — 59 PRs, 184 conflict(s)
 
 **Authors:** @Chloe070196, @JonahCWilson, @LiYanjun19, @gmcharlt, @kidclamp, @lathomas64, @librarianbryan, @lucasmontoya13, @mdnoble73, @poojary9991, @samyoung-maker, @tomascohen
 
-**Files:** `code/web/interface/themes/responsive/css/main.css`, `code/web/release_notes/26.12.00.MD`, `code/web/sys/DBMaintenance/version_updates/26.11.00.php`, `code/web/sys/DBMaintenance/version_updates/26.12.00.php`, `code/web/sys/Grouping/Item.php`, `tests/phpunit/phpunit.xml`
+**Files:** `code/symphony_export/src/com/turning_leaf_technologies/symphony/SymphonyExportMain.java`, `code/web/interface/themes/responsive/css/main.css`, `code/web/release_notes/26.12.00.MD`, `code/web/sys/DBMaintenance/version_updates/26.11.00.php`, `code/web/sys/DBMaintenance/version_updates/26.12.00.php`, `code/web/sys/Grouping/Item.php`, `tests/phpunit/phpunit.xml`
 
 **PRs:**
 - [#4242](https://github.com/Aspen-Discovery/aspen-discovery/pull/4242) DIS-2374
@@ -18,6 +18,7 @@ Found **167** potential conflict(s) across **1** repository.
 - [#4917](https://github.com/Aspen-Discovery/aspen-discovery/pull/4917) DIS-2784: Add Hoopla "Records to Reindex"
 - [#4918](https://github.com/Aspen-Discovery/aspen-discovery/pull/4918) DIS-2878: Add support for Force Reindex to retrieve data from Cloud Library
 - [#4920](https://github.com/Aspen-Discovery/aspen-discovery/pull/4920) DIS-2946: Skip nightly Polaris reading history updates for inactive patrons
+- [#4924](https://github.com/Aspen-Discovery/aspen-discovery/pull/4924) DIS-3147: Clear and validate original cover URLs when the image source changes 
 - [#4926](https://github.com/Aspen-Discovery/aspen-discovery/pull/4926) DIS-2959: Fix NPE when indexing cloudLibrary records without language data
 - [#4950](https://github.com/Aspen-Discovery/aspen-discovery/pull/4950) DIS-1893
 - [#4957](https://github.com/Aspen-Discovery/aspen-discovery/pull/4957) DIS-3165 Separate firebase from the rest of PWA settings
@@ -38,6 +39,7 @@ Found **167** potential conflict(s) across **1** repository.
 - [#4979](https://github.com/Aspen-Discovery/aspen-discovery/pull/4979) DIS-3069 determine VideoDisc based on 300a
 - [#4980](https://github.com/Aspen-Discovery/aspen-discovery/pull/4980) DIS-3071 - Update Tonie handling logic
 - [#4981](https://github.com/Aspen-Discovery/aspen-discovery/pull/4981) DIS-2528 Remove Nashville Custom Report Code in favor of Plugin
+- [#4984](https://github.com/Aspen-Discovery/aspen-discovery/pull/4984) DIS-3193: MFHD 856 and 866$z
 - [#4985](https://github.com/Aspen-Discovery/aspen-discovery/pull/4985) DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed
 - [#4986](https://github.com/Aspen-Discovery/aspen-discovery/pull/4986) DIS-3029 Fix viewing ILL Holds from Sierra
 - [#4987](https://github.com/Aspen-Discovery/aspen-discovery/pull/4987) DIS-3012 Fix generating placards from web resources
@@ -64,21 +66,59 @@ Found **167** potential conflict(s) across **1** repository.
 - [#5008](https://github.com/Aspen-Discovery/aspen-discovery/pull/5008) DIS-3187: canRenewOnline PHP Read Error
 - [#5009](https://github.com/Aspen-Discovery/aspen-discovery/pull/5009) DIS-3133: Update Grove release notes
 - [#5010](https://github.com/Aspen-Discovery/aspen-discovery/pull/5010) DIS-3093: Extra Error Logging
+- [#5011](https://github.com/Aspen-Discovery/aspen-discovery/pull/5011) DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059
 - [#5012](https://github.com/Aspen-Discovery/aspen-discovery/pull/5012) DIS-3259:Unable to delete Reading history entries for titles or authors containing apostrophes or other special characters
+- [#5013](https://github.com/Aspen-Discovery/aspen-discovery/pull/5013) DIS-3267
+- [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268
 
 <details>
 <summary>Pairwise details</summary>
 
 | PR A | PR B | Conflicting Files | Overlapping Lines | Authors |
 |------|------|-------------------|-------------------|---------|
+| [#4991](https://github.com/Aspen-Discovery/aspen-discovery/pull/4991) DIS-3032: Fix Symphony import time comparison unit discrepancy | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/symphony_export/src/com/turning_leaf_technologies/symphony/SymphonyExportMain.java`, `code/web/release_notes/26.12.00.MD` | L788-L790, L240-L246, L283-L288 | @kidclamp, @mdnoble73 |
+| [#4990](https://github.com/Aspen-Discovery/aspen-discovery/pull/4990) DIS-3031: Properly sort Symphony delta imports | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/symphony_export/src/com/turning_leaf_technologies/symphony/SymphonyExportMain.java`, `code/web/release_notes/26.12.00.MD` | L811-L818, L240-L246, L283-L288 | @kidclamp, @mdnoble73 |
 | [#4970](https://github.com/Aspen-Discovery/aspen-discovery/pull/4970) DIS-2929: Header and footer customization options for themes | [#4997](https://github.com/Aspen-Discovery/aspen-discovery/pull/4997) DIS-2438 Update Custom Form Behavior based on home library | `code/web/release_notes/26.12.00.MD`, `code/web/sys/DBMaintenance/version_updates/26.12.00.php` | L132-L137, L38-L59 | @lucasmontoya13, @mdnoble73 |
 | [#4970](https://github.com/Aspen-Discovery/aspen-discovery/pull/4970) DIS-2929: Header and footer customization options for themes | [#4994](https://github.com/Aspen-Discovery/aspen-discovery/pull/4994) DIS-3094: Web Resource Filters | `code/web/release_notes/26.12.00.MD`, `code/web/sys/DBMaintenance/version_updates/26.12.00.php` | L132-L137, L34-L34 | @lucasmontoya13, @mdnoble73 |
 | [#4962](https://github.com/Aspen-Discovery/aspen-discovery/pull/4962) DIS-2732: Make hero sliders responsive on mobile | [#4994](https://github.com/Aspen-Discovery/aspen-discovery/pull/4994) DIS-3094: Web Resource Filters | `code/web/release_notes/26.12.00.MD`, `code/web/interface/themes/responsive/css/main.css` | L123-L129, L12375-L12387 | @mdnoble73, @samyoung-maker |
 | [#4957](https://github.com/Aspen-Discovery/aspen-discovery/pull/4957) DIS-3165 Separate firebase from the rest of PWA settings | [#4993](https://github.com/Aspen-Discovery/aspen-discovery/pull/4993) DIS-3127: add new setting to aspen_lida_general_settings | `code/web/release_notes/26.12.00.MD`, `code/web/sys/DBMaintenance/version_updates/26.12.00.php` | L10-L21, L24-L31 | @lathomas64, @mdnoble73 |
 | [#4638](https://github.com/Aspen-Discovery/aspen-discovery/pull/4638) DIS-164: feat: support koha bookings | [#4957](https://github.com/Aspen-Discovery/aspen-discovery/pull/4957) DIS-3165 Separate firebase from the rest of PWA settings | `code/web/release_notes/26.12.00.MD`, `tests/phpunit/phpunit.xml` | L10-L13, L21-L24 | @Chloe070196, @lathomas64 |
+| [#5010](https://github.com/Aspen-Discovery/aspen-discovery/pull/5010) DIS-3093: Extra Error Logging | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L280-L283 | @kidclamp, @mdnoble73 |
+| [#5007](https://github.com/Aspen-Discovery/aspen-discovery/pull/5007) DIS-3172 Fix copying a theme with LiDA module not active | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L280-L283 | @kidclamp, @mdnoble73 |
+| [#5006](https://github.com/Aspen-Discovery/aspen-discovery/pull/5006) DIS-3181: Scan & Go Overdue Threshold | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L240-L242, L280-L281 | @kidclamp, @mdnoble73 |
+| [#5004](https://github.com/Aspen-Discovery/aspen-discovery/pull/5004) DIS-3145 QA Fixes | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L280-L281 | @kidclamp, @mdnoble73 |
+| [#5003](https://github.com/Aspen-Discovery/aspen-discovery/pull/5003) DIS-3126: Generate valid Sora (Overdrive) product URL | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L285-L288 | @kidclamp, @mdnoble73 |
+| [#5002](https://github.com/Aspen-Discovery/aspen-discovery/pull/5002) DIS-3188: NYT API Error | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L280-L281 | @kidclamp, @mdnoble73 |
+| [#5001](https://github.com/Aspen-Discovery/aspen-discovery/pull/5001) DIS-2859 Increase timeout when searching Gale Resources | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L280-L281 | @kidclamp, @mdnoble73 |
+| [#5000](https://github.com/Aspen-Discovery/aspen-discovery/pull/5000) DIS-3034: CloudSource User List Indexing | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L280-L281 | @kidclamp, @mdnoble73 |
+| [#4999](https://github.com/Aspen-Discovery/aspen-discovery/pull/4999) DIS-3184 Fix checkbox filters within administration | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L280-L281 | @kidclamp, @mdnoble73 |
+| [#4998](https://github.com/Aspen-Discovery/aspen-discovery/pull/4998) DIS-3171: Adding a New Year’s style for the Year in Review feature ca… | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L280-L284 | @kidclamp, @mdnoble73 |
+| [#4996](https://github.com/Aspen-Discovery/aspen-discovery/pull/4996) DIS-3035 Fix release notes and database updates | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L240-L246 | @kidclamp, @mdnoble73 |
+| [#4995](https://github.com/Aspen-Discovery/aspen-discovery/pull/4995) DIS-3131: Expand GMD match for book clubs | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L283-L288 | @kidclamp, @mdnoble73 |
+| [#4989](https://github.com/Aspen-Discovery/aspen-discovery/pull/4989) DIS-3002 Prevent deltas from updating Last Change Processed | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L240-L246, L280-L288 | @kidclamp, @mdnoble73 |
+| [#4985](https://github.com/Aspen-Discovery/aspen-discovery/pull/4985) DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L240-L242 | @kidclamp, @samyoung-maker |
+| [#4981](https://github.com/Aspen-Discovery/aspen-discovery/pull/4981) DIS-2528 Remove Nashville Custom Report Code in favor of Plugin | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L280-L282 | @kidclamp, @mdnoble73 |
+| [#4980](https://github.com/Aspen-Discovery/aspen-discovery/pull/4980) DIS-3071 - Update Tonie handling logic | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L288-L288 | @kidclamp, @mdnoble73 |
+| [#4978](https://github.com/Aspen-Discovery/aspen-discovery/pull/4978) DIS-3068 Use 007 position 5 to determine Blu-ray and DVDs | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L288-L288 | @kidclamp, @mdnoble73 |
+| [#4977](https://github.com/Aspen-Discovery/aspen-discovery/pull/4977) DIS-2907 Add check digit to all items related to a volume record | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L240-L240, L288-L288 | @kidclamp, @mdnoble73 |
+| [#4976](https://github.com/Aspen-Discovery/aspen-discovery/pull/4976) DIS-2908 Translate item note in copy details when showing Where Is It | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L288-L288 | @kidclamp, @mdnoble73 |
+| [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L281-L288 | @kidclamp, @librarianbryan |
+| [#4970](https://github.com/Aspen-Discovery/aspen-discovery/pull/4970) DIS-2929: Header and footer customization options for themes | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L245-L246 | @kidclamp, @lucasmontoya13 |
+| [#4969](https://github.com/Aspen-Discovery/aspen-discovery/pull/4969) DIS-3178: Choose each theme font's source and stop requesting uploaded fonts from Google Fonts | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L243-L246 | @kidclamp, @lucasmontoya13 |
+| [#4965](https://github.com/Aspen-Discovery/aspen-discovery/pull/4965) DIS-3191 Start Java processes with configurable JVM options (heap caps, exit on OOM) | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L280-L286 | @kidclamp, @tomascohen |
+| [#4901](https://github.com/Aspen-Discovery/aspen-discovery/pull/4901) DIS-3141: Fix the theme import workflow from the community server. | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L244-L246 | @LiYanjun19, @kidclamp |
+| [#5011](https://github.com/Aspen-Discovery/aspen-discovery/pull/5011) DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059 | [#5013](https://github.com/Aspen-Discovery/aspen-discovery/pull/5013) DIS-3267 | `code/web/release_notes/26.12.00.MD` | L174-L177 | @kidclamp, @poojary9991 |
+| [#5010](https://github.com/Aspen-Discovery/aspen-discovery/pull/5010) DIS-3093: Extra Error Logging | [#5013](https://github.com/Aspen-Discovery/aspen-discovery/pull/5013) DIS-3267 | `code/web/release_notes/26.12.00.MD` | L261-L263 | @kidclamp, @mdnoble73 |
+| [#5007](https://github.com/Aspen-Discovery/aspen-discovery/pull/5007) DIS-3172 Fix copying a theme with LiDA module not active | [#5013](https://github.com/Aspen-Discovery/aspen-discovery/pull/5013) DIS-3267 | `code/web/release_notes/26.12.00.MD` | L261-L263 | @kidclamp, @mdnoble73 |
+| [#5005](https://github.com/Aspen-Discovery/aspen-discovery/pull/5005) DIS-3104: Covers View in Author View does not wrap properly | [#5013](https://github.com/Aspen-Discovery/aspen-discovery/pull/5013) DIS-3267 | `code/web/release_notes/26.12.00.MD` | L261-L263 | @kidclamp, @mdnoble73 |
+| [#5003](https://github.com/Aspen-Discovery/aspen-discovery/pull/5003) DIS-3126: Generate valid Sora (Overdrive) product URL | [#5013](https://github.com/Aspen-Discovery/aspen-discovery/pull/5013) DIS-3267 | `code/web/release_notes/26.12.00.MD` | L261-L263 | @kidclamp, @mdnoble73 |
+| [#5001](https://github.com/Aspen-Discovery/aspen-discovery/pull/5001) DIS-2859 Increase timeout when searching Gale Resources | [#5013](https://github.com/Aspen-Discovery/aspen-discovery/pull/5013) DIS-3267 | `code/web/release_notes/26.12.00.MD` | L180-L180 | @kidclamp, @mdnoble73 |
+| [#4984](https://github.com/Aspen-Discovery/aspen-discovery/pull/4984) DIS-3193: MFHD 856 and 866$z | [#5013](https://github.com/Aspen-Discovery/aspen-discovery/pull/5013) DIS-3267 | `code/web/release_notes/26.12.00.MD` | L174-L180 | @kidclamp, @mdnoble73 |
 | [#4987](https://github.com/Aspen-Discovery/aspen-discovery/pull/4987) DIS-3012 Fix generating placards from web resources | [#5012](https://github.com/Aspen-Discovery/aspen-discovery/pull/5012) DIS-3259:Unable to delete Reading history entries for titles or authors containing apostrophes or other special characters | `code/web/release_notes/26.12.00.MD` | L218-L218 | @mdnoble73, @poojary9991 |
 | [#4920](https://github.com/Aspen-Discovery/aspen-discovery/pull/4920) DIS-2946: Skip nightly Polaris reading history updates for inactive patrons | [#5012](https://github.com/Aspen-Discovery/aspen-discovery/pull/5012) DIS-3259:Unable to delete Reading history entries for titles or authors containing apostrophes or other special characters | `code/web/release_notes/26.12.00.MD` | L218-L220 | @LiYanjun19, @poojary9991 |
 | [#4916](https://github.com/Aspen-Discovery/aspen-discovery/pull/4916) DIS-1202: Fix overdrive Records to Reindex  | [#5012](https://github.com/Aspen-Discovery/aspen-discovery/pull/5012) DIS-3259:Unable to delete Reading history entries for titles or authors containing apostrophes or other special characters | `code/web/release_notes/26.12.00.MD` | L218-L224 | @LiYanjun19, @poojary9991 |
+| [#4984](https://github.com/Aspen-Discovery/aspen-discovery/pull/4984) DIS-3193: MFHD 856 and 866$z | [#5011](https://github.com/Aspen-Discovery/aspen-discovery/pull/5011) DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059 | `code/web/release_notes/26.12.00.MD` | L174-L177 | @mdnoble73, @poojary9991 |
+| [#4924](https://github.com/Aspen-Discovery/aspen-discovery/pull/4924) DIS-3147: Clear and validate original cover URLs when the image source changes  | [#5011](https://github.com/Aspen-Discovery/aspen-discovery/pull/5011) DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059 | `code/web/release_notes/26.12.00.MD` | L170-L170 | @LiYanjun19, @poojary9991 |
 | [#4974](https://github.com/Aspen-Discovery/aspen-discovery/pull/4974) DIS-3236: Don't sort Custom Form Submissions by computed columns | [#5010](https://github.com/Aspen-Discovery/aspen-discovery/pull/5010) DIS-3093: Extra Error Logging | `code/web/release_notes/26.12.00.MD` | L255-L256 | @mdnoble73, @samyoung-maker |
 | [#4971](https://github.com/Aspen-Discovery/aspen-discovery/pull/4971) DIS-2459: Add Simplified Search Box option | [#5010](https://github.com/Aspen-Discovery/aspen-discovery/pull/5010) DIS-3093: Extra Error Logging | `code/web/release_notes/26.12.00.MD` | L281-L283 | @librarianbryan, @mdnoble73 |
 | [#4965](https://github.com/Aspen-Discovery/aspen-discovery/pull/4965) DIS-3191 Start Java processes with configurable JVM options (heap caps, exit on OOM) | [#5010](https://github.com/Aspen-Discovery/aspen-discovery/pull/5010) DIS-3093: Extra Error Logging | `code/web/release_notes/26.12.00.MD` | L280-L283 | @mdnoble73, @tomascohen |
@@ -261,27 +301,6 @@ Found **167** potential conflict(s) across **1** repository.
 | [#4855](https://github.com/Aspen-Discovery/aspen-discovery/pull/4855) DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex | [#4902](https://github.com/Aspen-Discovery/aspen-discovery/pull/4902) DIS-2276: BorrowBox integration | `code/web/sys/DBMaintenance/version_updates/26.11.00.php` | L40-L48 | @Jacobomara901, @tomascohen |
 | [#4855](https://github.com/Aspen-Discovery/aspen-discovery/pull/4855) DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex | [#4882](https://github.com/Aspen-Discovery/aspen-discovery/pull/4882) DIS-2897: Add an S3-compatible/CDN storage backend for uploaded files | `code/web/sys/DBMaintenance/version_updates/26.11.00.php` | L36-L48 | @lucasmontoya13, @tomascohen |
 | [#4841](https://github.com/Aspen-Discovery/aspen-discovery/pull/4841) DIS-894: Omeka integration | [#4855](https://github.com/Aspen-Discovery/aspen-discovery/pull/4855) DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex | `code/web/sys/DBMaintenance/version_updates/26.11.00.php` | L40-L48 | @Jacobomara901, @tomascohen |
-
-</details>
-
-### Cluster 3 — 3 PRs, 2 conflict(s)
-
-**Authors:** @LiYanjun19, @mdnoble73, @poojary9991
-
-**Files:** `code/web/release_notes/26.12.00.MD`
-
-**PRs:**
-- [#4924](https://github.com/Aspen-Discovery/aspen-discovery/pull/4924) DIS-3147: Clear and validate original cover URLs when the image source changes 
-- [#4984](https://github.com/Aspen-Discovery/aspen-discovery/pull/4984) DIS-3193: MFHD 856 and 866$z
-- [#5011](https://github.com/Aspen-Discovery/aspen-discovery/pull/5011) DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059
-
-<details>
-<summary>Pairwise details</summary>
-
-| PR A | PR B | Conflicting Files | Overlapping Lines | Authors |
-|------|------|-------------------|-------------------|---------|
-| [#4984](https://github.com/Aspen-Discovery/aspen-discovery/pull/4984) DIS-3193: MFHD 856 and 866$z | [#5011](https://github.com/Aspen-Discovery/aspen-discovery/pull/5011) DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059 | `code/web/release_notes/26.12.00.MD` | L174-L177 | @mdnoble73, @poojary9991 |
-| [#4924](https://github.com/Aspen-Discovery/aspen-discovery/pull/4924) DIS-3147: Clear and validate original cover URLs when the image source changes  | [#5011](https://github.com/Aspen-Discovery/aspen-discovery/pull/5011) DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059 | `code/web/release_notes/26.12.00.MD` | L170-L170 | @LiYanjun19, @poojary9991 |
 
 </details>
 

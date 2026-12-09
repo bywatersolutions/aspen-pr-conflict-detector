@@ -48,6 +48,12 @@
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4920"
                         },
                         {
+                            "number": 4924,
+                            "title": "DIS-3147: Clear and validate original cover URLs when the image source changes ",
+                            "author": "LiYanjun19",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4924"
+                        },
+                        {
                             "number": 4926,
                             "title": "DIS-2959: Fix NPE when indexing cloudLibrary records without language data",
                             "author": "LiYanjun19",
@@ -166,6 +172,12 @@
                             "title": "DIS-2528 Remove Nashville Custom Report Code in favor of Plugin",
                             "author": "mdnoble73",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4981"
+                        },
+                        {
+                            "number": 4984,
+                            "title": "DIS-3193: MFHD 856 and 866$z",
+                            "author": "mdnoble73",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4984"
                         },
                         {
                             "number": 4985,
@@ -324,13 +336,32 @@
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5010"
                         },
                         {
+                            "number": 5011,
+                            "title": "DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059",
+                            "author": "poojary9991",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5011"
+                        },
+                        {
                             "number": 5012,
                             "title": "DIS-3259:Unable to delete Reading history entries for titles or authors containing apostrophes or other special characters",
                             "author": "poojary9991",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5012"
+                        },
+                        {
+                            "number": 5013,
+                            "title": "DIS-3267",
+                            "author": "kidclamp",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5013"
+                        },
+                        {
+                            "number": 5014,
+                            "title": "DIS-3268",
+                            "author": "kidclamp",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
                         }
                     ],
                     "shared_files": [
+                        "code/symphony_export/src/com/turning_leaf_technologies/symphony/SymphonyExportMain.java",
                         "code/web/interface/themes/responsive/css/main.css",
                         "code/web/release_notes/26.12.00.MD",
                         "code/web/sys/DBMaintenance/version_updates/26.11.00.php",
@@ -339,6 +370,84 @@
                         "tests/phpunit/phpunit.xml"
                     ],
                     "conflicts": [
+                        {
+                            "pr_a": {
+                                "number": 4991,
+                                "title": "DIS-3032: Fix Symphony import time comparison unit discrepancy",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4991"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/symphony_export/src/com/turning_leaf_technologies/symphony/SymphonyExportMain.java",
+                                    "overlapping_ranges": [
+                                        [
+                                            788,
+                                            790
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            240,
+                                            246
+                                        ],
+                                        [
+                                            283,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4990,
+                                "title": "DIS-3031: Properly sort Symphony delta imports",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4990"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/symphony_export/src/com/turning_leaf_technologies/symphony/SymphonyExportMain.java",
+                                    "overlapping_ranges": [
+                                        [
+                                            811,
+                                            818
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            240,
+                                            246
+                                        ],
+                                        [
+                                            283,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
                         {
                             "pr_a": {
                                 "number": 4970,
@@ -516,6 +625,824 @@
                         },
                         {
                             "pr_a": {
+                                "number": 5010,
+                                "title": "DIS-3093: Extra Error Logging",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5010"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            280,
+                                            283
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5007,
+                                "title": "DIS-3172 Fix copying a theme with LiDA module not active",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5007"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            280,
+                                            283
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5006,
+                                "title": "DIS-3181: Scan & Go Overdue Threshold",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5006"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            240,
+                                            242
+                                        ],
+                                        [
+                                            280,
+                                            281
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5004,
+                                "title": "DIS-3145 QA Fixes",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5004"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            280,
+                                            281
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5003,
+                                "title": "DIS-3126: Generate valid Sora (Overdrive) product URL",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5003"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            285,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5002,
+                                "title": "DIS-3188: NYT API Error",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5002"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            280,
+                                            281
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5001,
+                                "title": "DIS-2859 Increase timeout when searching Gale Resources",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5001"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            280,
+                                            281
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5000,
+                                "title": "DIS-3034: CloudSource User List Indexing",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5000"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            280,
+                                            281
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4999,
+                                "title": "DIS-3184 Fix checkbox filters within administration",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4999"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            280,
+                                            281
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4998,
+                                "title": "DIS-3171: Adding a New Year\u2019s style for the Year in Review feature ca\u2026",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4998"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            280,
+                                            284
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4996,
+                                "title": "DIS-3035 Fix release notes and database updates",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4996"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            240,
+                                            246
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4995,
+                                "title": "DIS-3131: Expand GMD match for book clubs",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4995"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            283,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4989,
+                                "title": "DIS-3002 Prevent deltas from updating Last Change Processed",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4989"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            240,
+                                            246
+                                        ],
+                                        [
+                                            280,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4985,
+                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+                                "author": "samyoung-maker",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            240,
+                                            242
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4981,
+                                "title": "DIS-2528 Remove Nashville Custom Report Code in favor of Plugin",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4981"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            280,
+                                            282
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4980,
+                                "title": "DIS-3071 - Update Tonie handling logic",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4980"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            288,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4978,
+                                "title": "DIS-3068 Use 007 position 5 to determine Blu-ray and DVDs",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4978"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            288,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4977,
+                                "title": "DIS-2907 Add check digit to all items related to a volume record",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4977"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            240,
+                                            240
+                                        ],
+                                        [
+                                            288,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4976,
+                                "title": "DIS-2908 Translate item note in copy details when showing Where Is It",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4976"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            288,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4971,
+                                "title": "DIS-2459: Add Simplified Search Box option",
+                                "author": "librarianbryan",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4971"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            281,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4970,
+                                "title": "DIS-2929: Header and footer customization options for themes",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            245,
+                                            246
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4969,
+                                "title": "DIS-3178: Choose each theme font's source and stop requesting uploaded fonts from Google Fonts",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4969"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            243,
+                                            246
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4965,
+                                "title": "DIS-3191 Start Java processes with configurable JVM options (heap caps, exit on OOM)",
+                                "author": "tomascohen",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4965"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            280,
+                                            286
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4901,
+                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            244,
+                                            246
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5011,
+                                "title": "DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059",
+                                "author": "poojary9991",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5011"
+                            },
+                            "pr_b": {
+                                "number": 5013,
+                                "title": "DIS-3267",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5013"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            174,
+                                            177
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5010,
+                                "title": "DIS-3093: Extra Error Logging",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5010"
+                            },
+                            "pr_b": {
+                                "number": 5013,
+                                "title": "DIS-3267",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5013"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            261,
+                                            263
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5007,
+                                "title": "DIS-3172 Fix copying a theme with LiDA module not active",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5007"
+                            },
+                            "pr_b": {
+                                "number": 5013,
+                                "title": "DIS-3267",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5013"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            261,
+                                            263
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5005,
+                                "title": "DIS-3104: Covers View in Author View does not wrap properly",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5005"
+                            },
+                            "pr_b": {
+                                "number": 5013,
+                                "title": "DIS-3267",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5013"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            261,
+                                            263
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5003,
+                                "title": "DIS-3126: Generate valid Sora (Overdrive) product URL",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5003"
+                            },
+                            "pr_b": {
+                                "number": 5013,
+                                "title": "DIS-3267",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5013"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            261,
+                                            263
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5001,
+                                "title": "DIS-2859 Increase timeout when searching Gale Resources",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5001"
+                            },
+                            "pr_b": {
+                                "number": 5013,
+                                "title": "DIS-3267",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5013"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            180,
+                                            180
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4984,
+                                "title": "DIS-3193: MFHD 856 and 866$z",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4984"
+                            },
+                            "pr_b": {
+                                "number": 5013,
+                                "title": "DIS-3267",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5013"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            174,
+                                            180
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4987,
                                 "title": "DIS-3012 Fix generating placards from web resources",
                                 "author": "mdnoble73",
@@ -586,6 +1513,58 @@
                                         [
                                             218,
                                             224
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4984,
+                                "title": "DIS-3193: MFHD 856 and 866$z",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4984"
+                            },
+                            "pr_b": {
+                                "number": 5011,
+                                "title": "DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059",
+                                "author": "poojary9991",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5011"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            174,
+                                            177
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4924,
+                                "title": "DIS-3147: Clear and validate original cover URLs when the image source changes ",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4924"
+                            },
+                            "pr_b": {
+                                "number": 5011,
+                                "title": "DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059",
+                                "author": "poojary9991",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5011"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            170,
+                                            170
                                         ]
                                     ]
                                 }
@@ -4749,85 +5728,6 @@
                 {
                     "prs": [
                         {
-                            "number": 4924,
-                            "title": "DIS-3147: Clear and validate original cover URLs when the image source changes ",
-                            "author": "LiYanjun19",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4924"
-                        },
-                        {
-                            "number": 4984,
-                            "title": "DIS-3193: MFHD 856 and 866$z",
-                            "author": "mdnoble73",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4984"
-                        },
-                        {
-                            "number": 5011,
-                            "title": "DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059",
-                            "author": "poojary9991",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5011"
-                        }
-                    ],
-                    "shared_files": [
-                        "code/web/release_notes/26.12.00.MD"
-                    ],
-                    "conflicts": [
-                        {
-                            "pr_a": {
-                                "number": 4984,
-                                "title": "DIS-3193: MFHD 856 and 866$z",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4984"
-                            },
-                            "pr_b": {
-                                "number": 5011,
-                                "title": "DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059",
-                                "author": "poojary9991",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5011"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            174,
-                                            177
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": false
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4924,
-                                "title": "DIS-3147: Clear and validate original cover URLs when the image source changes ",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4924"
-                            },
-                            "pr_b": {
-                                "number": 5011,
-                                "title": "DIS-3258:Donations via Square still fail for non-logged-in users after DIS-3059",
-                                "author": "poojary9991",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5011"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            170,
-                                            170
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": false
-                        }
-                    ]
-                },
-                {
-                    "prs": [
-                        {
                             "number": 4820,
                             "title": "DIS-2608: Unit test portability",
                             "author": "Jacobomara901",
@@ -4873,9 +5773,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 167
+            "total_conflicts": 200
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 167
+    "total_conflicts_found": 200
 }

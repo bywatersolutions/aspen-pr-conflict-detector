@@ -325,7 +325,7 @@
                         },
                         {
                             "number": 5009,
-                            "title": "DIS-3133: Update Grove release notes",
+                            "title": "DIS-3133: Fix footer for PDF viewer page in full width",
                             "author": "mdnoble73",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5009"
                         },
@@ -1710,7 +1710,7 @@
                             },
                             "pr_b": {
                                 "number": 5009,
-                                "title": "DIS-3133: Update Grove release notes",
+                                "title": "DIS-3133: Fix footer for PDF viewer page in full width",
                                 "author": "mdnoble73",
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5009"
                             },
@@ -1736,7 +1736,7 @@
                             },
                             "pr_b": {
                                 "number": 5009,
-                                "title": "DIS-3133: Update Grove release notes",
+                                "title": "DIS-3133: Fix footer for PDF viewer page in full width",
                                 "author": "mdnoble73",
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5009"
                             },
@@ -1762,7 +1762,7 @@
                             },
                             "pr_b": {
                                 "number": 5009,
-                                "title": "DIS-3133: Update Grove release notes",
+                                "title": "DIS-3133: Fix footer for PDF viewer page in full width",
                                 "author": "mdnoble73",
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5009"
                             },
@@ -1788,7 +1788,7 @@
                             },
                             "pr_b": {
                                 "number": 5009,
-                                "title": "DIS-3133: Update Grove release notes",
+                                "title": "DIS-3133: Fix footer for PDF viewer page in full width",
                                 "author": "mdnoble73",
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5009"
                             },

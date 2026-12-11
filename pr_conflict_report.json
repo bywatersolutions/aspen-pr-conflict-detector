@@ -259,7 +259,7 @@
                         },
                         {
                             "number": 4996,
-                            "title": "DIS-3035 Fix release notes and database updates",
+                            "title": "DIS-3035 Sierra self registration staff message",
                             "author": "mdnoble73",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4996"
                         },
@@ -382,6 +382,12 @@
                             "title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
                             "author": "lucasmontoya13",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016"
+                        },
+                        {
+                            "number": 5017,
+                            "title": "DIS-2953: updateCommunityTranslations leaks a curl handle per batch and silently stops importing partway through the run",
+                            "author": "lucasmontoya13",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5017"
                         }
                     ],
                     "shared_files": [
@@ -960,6 +966,58 @@
                         },
                         {
                             "pr_a": {
+                                "number": 5002,
+                                "title": "DIS-3188: NYT API Error",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5002"
+                            },
+                            "pr_b": {
+                                "number": 5017,
+                                "title": "DIS-2953: updateCommunityTranslations leaks a curl handle per batch and silently stops importing partway through the run",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5017"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            204,
+                                            206
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4916,
+                                "title": "DIS-1202: Fix overdrive Records to Reindex ",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916"
+                            },
+                            "pr_b": {
+                                "number": 5017,
+                                "title": "DIS-2953: updateCommunityTranslations leaks a curl handle per batch and silently stops importing partway through the run",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5017"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            206,
+                                            206
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 5014,
                                 "title": "DIS-3268",
                                 "author": "kidclamp",
@@ -1039,7 +1097,7 @@
                         {
                             "pr_a": {
                                 "number": 4996,
-                                "title": "DIS-3035 Fix release notes and database updates",
+                                "title": "DIS-3035 Sierra self registration staff message",
                                 "author": "mdnoble73",
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4996"
                             },
@@ -1273,7 +1331,7 @@
                         {
                             "pr_a": {
                                 "number": 4996,
-                                "title": "DIS-3035 Fix release notes and database updates",
+                                "title": "DIS-3035 Sierra self registration staff message",
                                 "author": "mdnoble73",
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4996"
                             },
@@ -1641,7 +1699,7 @@
                         {
                             "pr_a": {
                                 "number": 4996,
-                                "title": "DIS-3035 Fix release notes and database updates",
+                                "title": "DIS-3035 Sierra self registration staff message",
                                 "author": "mdnoble73",
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4996"
                             },
@@ -3787,7 +3845,7 @@
                             },
                             "pr_b": {
                                 "number": 4996,
-                                "title": "DIS-3035 Fix release notes and database updates",
+                                "title": "DIS-3035 Sierra self registration staff message",
                                 "author": "mdnoble73",
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4996"
                             },
@@ -3813,7 +3871,7 @@
                             },
                             "pr_b": {
                                 "number": 4996,
-                                "title": "DIS-3035 Fix release notes and database updates",
+                                "title": "DIS-3035 Sierra self registration staff message",
                                 "author": "mdnoble73",
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4996"
                             },
@@ -3839,7 +3897,7 @@
                             },
                             "pr_b": {
                                 "number": 4996,
-                                "title": "DIS-3035 Fix release notes and database updates",
+                                "title": "DIS-3035 Sierra self registration staff message",
                                 "author": "mdnoble73",
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4996"
                             },
@@ -3865,7 +3923,7 @@
                             },
                             "pr_b": {
                                 "number": 4996,
-                                "title": "DIS-3035 Fix release notes and database updates",
+                                "title": "DIS-3035 Sierra self registration staff message",
                                 "author": "mdnoble73",
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4996"
                             },
@@ -6125,7 +6183,7 @@
                             },
                             "pr_b": {
                                 "number": 4996,
-                                "title": "DIS-3035 Fix release notes and database updates",
+                                "title": "DIS-3035 Sierra self registration staff message",
                                 "author": "mdnoble73",
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4996"
                             },
@@ -6151,7 +6209,7 @@
                             },
                             "pr_b": {
                                 "number": 4996,
-                                "title": "DIS-3035 Fix release notes and database updates",
+                                "title": "DIS-3035 Sierra self registration staff message",
                                 "author": "mdnoble73",
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4996"
                             },
@@ -7143,9 +7201,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 248
+            "total_conflicts": 250
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 248
+    "total_conflicts_found": 250
 }

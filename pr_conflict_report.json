@@ -18,10 +18,28 @@
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
                         },
                         {
+                            "number": 4841,
+                            "title": "DIS-894: Omeka integration",
+                            "author": "Jacobomara901",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
+                        },
+                        {
+                            "number": 4866,
+                            "title": "DIS-2854: Composer Autoloading",
+                            "author": "JonahCWilson",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4866"
+                        },
+                        {
                             "number": 4901,
                             "title": "DIS-3141: Fix the theme import workflow from the community server.",
                             "author": "LiYanjun19",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
+                        },
+                        {
+                            "number": 4902,
+                            "title": "DIS-2276: BorrowBox integration",
+                            "author": "Jacobomara901",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
                         },
                         {
                             "number": 4916,
@@ -70,12 +88,6 @@
                             "title": "DIS-3165 Separate firebase from the rest of PWA settings",
                             "author": "lathomas64",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4957"
-                        },
-                        {
-                            "number": 4959,
-                            "title": "DIS-3152: correct breadcrumbs for Theme & Layout admin pages",
-                            "author": "gmcharlt",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4959"
                         },
                         {
                             "number": 4960,
@@ -358,18 +370,127 @@
                             "title": "DIS-3268",
                             "author": "kidclamp",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                        },
+                        {
+                            "number": 5015,
+                            "title": "DIS-3007: Restore configurable directory permissions on local writes",
+                            "author": "lucasmontoya13",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5015"
+                        },
+                        {
+                            "number": 5016,
+                            "title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
+                            "author": "lucasmontoya13",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016"
                         }
                     ],
                     "shared_files": [
                         "code/symphony_export/src/com/turning_leaf_technologies/symphony/SymphonyExportMain.java",
+                        "code/web/index.php",
+                        "code/web/interface/themes/responsive/MyAccount/account-sidebar.tpl",
                         "code/web/interface/themes/responsive/css/main.css",
                         "code/web/release_notes/26.12.00.MD",
                         "code/web/sys/DBMaintenance/version_updates/26.11.00.php",
                         "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
                         "code/web/sys/Grouping/Item.php",
+                        "docker/files/scripts/syncEnvToConfig.php",
+                        "install/upgrade_26.12.00.sh",
+                        "install/upgrade_debian_26.12.00.sh",
                         "tests/phpunit/phpunit.xml"
                     ],
                     "conflicts": [
+                        {
+                            "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4957,
+                                "title": "DIS-3165 Separate firebase from the rest of PWA settings",
+                                "author": "lathomas64",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4957"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            12,
+                                            21
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            40,
+                                            73
+                                        ],
+                                        [
+                                            88,
+                                            175
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "tests/phpunit/phpunit.xml",
+                                    "overlapping_ranges": [
+                                        [
+                                            21,
+                                            27
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4638,
+                                "title": "DIS-164: feat: support koha bookings",
+                                "author": "Chloe070196",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
+                            },
+                            "pr_b": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            12,
+                                            13
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "code/web/interface/themes/responsive/MyAccount/account-sidebar.tpl",
+                                    "overlapping_ranges": [
+                                        [
+                                            143,
+                                            148
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "tests/phpunit/phpunit.xml",
+                                    "overlapping_ranges": [
+                                        [
+                                            21,
+                                            24
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
                         {
                             "pr_a": {
                                 "number": 4991,
@@ -385,15 +506,6 @@
                             },
                             "conflicting_files": [
                                 {
-                                    "filename": "code/symphony_export/src/com/turning_leaf_technologies/symphony/SymphonyExportMain.java",
-                                    "overlapping_ranges": [
-                                        [
-                                            788,
-                                            790
-                                        ]
-                                    ]
-                                },
-                                {
                                     "filename": "code/web/release_notes/26.12.00.MD",
                                     "overlapping_ranges": [
                                         [
@@ -403,6 +515,15 @@
                                         [
                                             283,
                                             288
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "code/symphony_export/src/com/turning_leaf_technologies/symphony/SymphonyExportMain.java",
+                                    "overlapping_ranges": [
+                                        [
+                                            788,
+                                            790
                                         ]
                                     ]
                                 }
@@ -424,15 +545,6 @@
                             },
                             "conflicting_files": [
                                 {
-                                    "filename": "code/symphony_export/src/com/turning_leaf_technologies/symphony/SymphonyExportMain.java",
-                                    "overlapping_ranges": [
-                                        [
-                                            811,
-                                            818
-                                        ]
-                                    ]
-                                },
-                                {
                                     "filename": "code/web/release_notes/26.12.00.MD",
                                     "overlapping_ranges": [
                                         [
@@ -442,6 +554,15 @@
                                         [
                                             283,
                                             288
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "code/symphony_export/src/com/turning_leaf_technologies/symphony/SymphonyExportMain.java",
+                                    "overlapping_ranges": [
+                                        [
+                                            811,
+                                            818
                                         ]
                                     ]
                                 }
@@ -590,6 +711,76 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4971,
+                                "title": "DIS-2459: Add Simplified Search Box option",
+                                "author": "librarianbryan",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4971"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            282,
+                                            288
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            41,
+                                            56
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4841,
+                                "title": "DIS-894: Omeka integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
+                            },
+                            "pr_b": {
+                                "number": 4971,
+                                "title": "DIS-2459: Add Simplified Search Box option",
+                                "author": "librarianbryan",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4971"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            99,
+                                            112
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            41,
+                                            56
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4638,
                                 "title": "DIS-164: feat: support koha bookings",
                                 "author": "Chloe070196",
@@ -622,6 +813,566 @@
                                 }
                             ],
                             "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4638,
+                                "title": "DIS-164: feat: support koha bookings",
+                                "author": "Chloe070196",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
+                            },
+                            "pr_b": {
+                                "number": 4841,
+                                "title": "DIS-894: Omeka integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            79,
+                                            113
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "tests/phpunit/phpunit.xml",
+                                    "overlapping_ranges": [
+                                        [
+                                            21,
+                                            24
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4866,
+                                "title": "DIS-2854: Composer Autoloading",
+                                "author": "JonahCWilson",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4866"
+                            },
+                            "pr_b": {
+                                "number": 5015,
+                                "title": "DIS-3007: Restore configurable directory permissions on local writes",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5015"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "install/upgrade_26.12.00.sh",
+                                    "overlapping_ranges": [
+                                        [
+                                            1,
+                                            9
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "install/upgrade_debian_26.12.00.sh",
+                                    "overlapping_ranges": [
+                                        [
+                                            1,
+                                            9
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4841,
+                                "title": "DIS-894: Omeka integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
+                            },
+                            "pr_b": {
+                                "number": 4970,
+                                "title": "DIS-2929: Header and footer customization options for themes",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            40,
+                                            81
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "code/web/index.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            58,
+                                            64
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4841,
+                                "title": "DIS-894: Omeka integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
+                            },
+                            "pr_b": {
+                                "number": 4957,
+                                "title": "DIS-3165 Separate firebase from the rest of PWA settings",
+                                "author": "lathomas64",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4957"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            40,
+                                            73
+                                        ],
+                                        [
+                                            88,
+                                            175
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "tests/phpunit/phpunit.xml",
+                                    "overlapping_ranges": [
+                                        [
+                                            21,
+                                            27
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "pr_b": {
+                                "number": 5016,
+                                "title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            240,
+                                            241
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5006,
+                                "title": "DIS-3181: Scan & Go Overdue Threshold",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5006"
+                            },
+                            "pr_b": {
+                                "number": 5016,
+                                "title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            236,
+                                            241
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5004,
+                                "title": "DIS-3145 QA Fixes",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5004"
+                            },
+                            "pr_b": {
+                                "number": 5016,
+                                "title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            231,
+                                            232
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4996,
+                                "title": "DIS-3035 Fix release notes and database updates",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4996"
+                            },
+                            "pr_b": {
+                                "number": 5016,
+                                "title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            236,
+                                            241
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4991,
+                                "title": "DIS-3032: Fix Symphony import time comparison unit discrepancy",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4991"
+                            },
+                            "pr_b": {
+                                "number": 5016,
+                                "title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            240,
+                                            241
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4990,
+                                "title": "DIS-3031: Properly sort Symphony delta imports",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4990"
+                            },
+                            "pr_b": {
+                                "number": 5016,
+                                "title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            240,
+                                            241
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4989,
+                                "title": "DIS-3002 Prevent deltas from updating Last Change Processed",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4989"
+                            },
+                            "pr_b": {
+                                "number": 5016,
+                                "title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            240,
+                                            241
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4985,
+                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+                                "author": "samyoung-maker",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
+                            },
+                            "pr_b": {
+                                "number": 5016,
+                                "title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            236,
+                                            241
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4977,
+                                "title": "DIS-2907 Add check digit to all items related to a volume record",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4977"
+                            },
+                            "pr_b": {
+                                "number": 5016,
+                                "title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            234,
+                                            240
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4950,
+                                "title": "DIS-1893",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4950"
+                            },
+                            "pr_b": {
+                                "number": 5016,
+                                "title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            231,
+                                            234
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5006,
+                                "title": "DIS-3181: Scan & Go Overdue Threshold",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5006"
+                            },
+                            "pr_b": {
+                                "number": 5015,
+                                "title": "DIS-3007: Restore configurable directory permissions on local writes",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5015"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            236,
+                                            237
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5004,
+                                "title": "DIS-3145 QA Fixes",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5004"
+                            },
+                            "pr_b": {
+                                "number": 5015,
+                                "title": "DIS-3007: Restore configurable directory permissions on local writes",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5015"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            231,
+                                            232
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4996,
+                                "title": "DIS-3035 Fix release notes and database updates",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4996"
+                            },
+                            "pr_b": {
+                                "number": 5015,
+                                "title": "DIS-3007: Restore configurable directory permissions on local writes",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5015"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            236,
+                                            237
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4985,
+                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+                                "author": "samyoung-maker",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
+                            },
+                            "pr_b": {
+                                "number": 5015,
+                                "title": "DIS-3007: Restore configurable directory permissions on local writes",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5015"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            236,
+                                            237
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4977,
+                                "title": "DIS-2907 Add check digit to all items related to a volume record",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4977"
+                            },
+                            "pr_b": {
+                                "number": 5015,
+                                "title": "DIS-3007: Restore configurable directory permissions on local writes",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5015"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            234,
+                                            237
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4950,
+                                "title": "DIS-1893",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4950"
+                            },
+                            "pr_b": {
+                                "number": 5015,
+                                "title": "DIS-3007: Restore configurable directory permissions on local writes",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5015"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            231,
+                                            234
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
                         },
                         {
                             "pr_a": {
@@ -1227,6 +1978,32 @@
                                         [
                                             280,
                                             286
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 5014,
+                                "title": "DIS-3268",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            282,
+                                            288
                                         ]
                                     ]
                                 }
@@ -1703,6 +2480,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 5010,
+                                "title": "DIS-3093: Extra Error Logging",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5010"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            282,
+                                            283
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4974,
                                 "title": "DIS-3236: Don't sort Custom Form Submissions by computed columns",
                                 "author": "samyoung-maker",
@@ -2067,6 +2870,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 5007,
+                                "title": "DIS-3172 Fix copying a theme with LiDA module not active",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5007"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            282,
+                                            283
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4985,
                                 "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
                                 "author": "samyoung-maker",
@@ -2428,6 +3257,32 @@
                                 }
                             ],
                             "verified": true
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 5003,
+                                "title": "DIS-3126: Generate valid Sora (Overdrive) product URL",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5003"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            285,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
                         },
                         {
                             "pr_a": {
@@ -2873,6 +3728,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4998,
+                                "title": "DIS-3171: Adding a New Year\u2019s style for the Year in Review feature ca\u2026",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4998"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            282,
+                                            284
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4962,
                                 "title": "DIS-2732: Make hero sliders responsive on mobile",
                                 "author": "samyoung-maker",
@@ -3081,6 +3962,58 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4995,
+                                "title": "DIS-3131: Expand GMD match for book clubs",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4995"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            283,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4993,
+                                "title": "DIS-3127: add new setting to aspen_lida_general_settings",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4993"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            12,
+                                            22
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4638,
                                 "title": "DIS-164: feat: support koha bookings",
                                 "author": "Chloe070196",
@@ -3124,6 +4057,32 @@
                                     "overlapping_ranges": [
                                         [
                                             10,
+                                            19
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4992,
+                                "title": "DIS-2984: add new setting to aspen_lida_general_settings",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4992"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            12,
                                             19
                                         ]
                                     ]
@@ -3289,6 +4248,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4991,
+                                "title": "DIS-3032: Fix Symphony import time comparison unit discrepancy",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4991"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            283,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4901,
                                 "title": "DIS-3141: Fix the theme import workflow from the community server.",
                                 "author": "LiYanjun19",
@@ -3445,6 +4430,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4990,
+                                "title": "DIS-3031: Properly sort Symphony delta imports",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4990"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            283,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4901,
                                 "title": "DIS-3141: Fix the theme import workflow from the community server.",
                                 "author": "LiYanjun19",
@@ -3593,6 +4604,32 @@
                                         [
                                             280,
                                             286
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4989,
+                                "title": "DIS-3002 Prevent deltas from updating Last Change Processed",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4989"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            282,
+                                            288
                                         ]
                                     ]
                                 }
@@ -3917,6 +4954,58 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4981,
+                                "title": "DIS-2528 Remove Nashville Custom Report Code in favor of Plugin",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4981"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            282,
+                                            282
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4841,
+                                "title": "DIS-894: Omeka integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
+                            },
+                            "pr_b": {
+                                "number": 4981,
+                                "title": "DIS-2528 Remove Nashville Custom Report Code in favor of Plugin",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4981"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            95,
+                                            101
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4638,
                                 "title": "DIS-164: feat: support koha bookings",
                                 "author": "Chloe070196",
@@ -3995,6 +5084,36 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4980,
+                                "title": "DIS-3071 - Update Tonie handling logic",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4980"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            19,
+                                            22
+                                        ],
+                                        [
+                                            288,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4971,
                                 "title": "DIS-2459: Add Simplified Search Box option",
                                 "author": "librarianbryan",
@@ -4047,6 +5166,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4979,
+                                "title": "DIS-3069 determine VideoDisc based on 300a",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4979"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            19,
+                                            22
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4971,
                                 "title": "DIS-2459: Add Simplified Search Box option",
                                 "author": "librarianbryan",
@@ -4091,6 +5236,36 @@
                                         [
                                             19,
                                             21
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4978,
+                                "title": "DIS-3068 Use 007 position 5 to determine Blu-ray and DVDs",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4978"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            19,
+                                            22
+                                        ],
+                                        [
+                                            288,
+                                            288
                                         ]
                                     ]
                                 }
@@ -4151,6 +5326,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4977,
+                                "title": "DIS-2907 Add check digit to all items related to a volume record",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4977"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            288,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4972,
                                 "title": "DIS-2962: Keep series supplied by MARC records when hiding e-content series",
                                 "author": "samyoung-maker",
@@ -4203,6 +5404,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4976,
+                                "title": "DIS-2908 Translate item note in copy details when showing Where Is It",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4976"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            288,
+                                            288
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4971,
                                 "title": "DIS-2459: Add Simplified Search Box option",
                                 "author": "librarianbryan",
@@ -4225,6 +5452,32 @@
                                         [
                                             289,
                                             289
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4841,
+                                "title": "DIS-894: Omeka integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
+                            },
+                            "pr_b": {
+                                "number": 4975,
+                                "title": "DIS-2906 - Utilize APIs for Volume based holds",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4975"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            107,
+                                            113
                                         ]
                                     ]
                                 }
@@ -4493,10 +5746,10 @@
                         },
                         {
                             "pr_a": {
-                                "number": 4959,
-                                "title": "DIS-3152: correct breadcrumbs for Theme & Layout admin pages",
-                                "author": "gmcharlt",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4959"
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
                             },
                             "pr_b": {
                                 "number": 4965,
@@ -4509,8 +5762,8 @@
                                     "filename": "code/web/release_notes/26.12.00.MD",
                                     "overlapping_ranges": [
                                         [
-                                            194,
-                                            198
+                                            282,
+                                            286
                                         ]
                                     ]
                                 }
@@ -4571,6 +5824,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4841,
+                                "title": "DIS-894: Omeka integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
+                            },
+                            "pr_b": {
+                                "number": 4917,
+                                "title": "DIS-2784: Add Hoopla \"Records to Reindex\"",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4917"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            78,
+                                            80
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4638,
                                 "title": "DIS-164: feat: support koha bookings",
                                 "author": "Chloe070196",
@@ -4589,6 +5868,40 @@
                                         [
                                             79,
                                             80
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4965,
+                                "title": "DIS-3191 Start Java processes with configurable JVM options (heap caps, exit on OOM)",
+                                "author": "tomascohen",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4965"
+                            },
+                            "pr_b": {
+                                "number": 5015,
+                                "title": "DIS-3007: Restore configurable directory permissions on local writes",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5015"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "docker/files/scripts/syncEnvToConfig.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            123,
+                                            129
+                                        ],
+                                        [
+                                            147,
+                                            153
+                                        ],
+                                        [
+                                            163,
+                                            177
                                         ]
                                     ]
                                 }
@@ -4718,6 +6031,58 @@
                                     "overlapping_ranges": [
                                         [
                                             38,
+                                            59
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4997,
+                                "title": "DIS-2438 Update Custom Form Behavior based on home library",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            40,
+                                            59
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4841,
+                                "title": "DIS-894: Omeka integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
+                            },
+                            "pr_b": {
+                                "number": 4997,
+                                "title": "DIS-2438 Update Custom Form Behavior based on home library",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            40,
                                             59
                                         ]
                                     ]
@@ -5065,6 +6430,32 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4970,
+                                "title": "DIS-2929: Header and footer customization options for themes",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            40,
+                                            81
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4242,
                                 "title": "DIS-2374",
                                 "author": "kidclamp",
@@ -5135,6 +6526,58 @@
                                         [
                                             34,
                                             35
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4960,
+                                "title": "DIS-2924: Resolve DSpace 7+ Open Archives covers on demand via REST",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4960"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            40,
+                                            56
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4841,
+                                "title": "DIS-894: Omeka integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
+                            },
+                            "pr_b": {
+                                "number": 4960,
+                                "title": "DIS-2924: Resolve DSpace 7+ Open Archives covers on demand via REST",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4960"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            40,
+                                            56
                                         ]
                                     ]
                                 }
@@ -5221,6 +6664,58 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4242,
+                                "title": "DIS-2374",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4242"
+                            },
+                            "pr_b": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            41,
+                                            54
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4242,
+                                "title": "DIS-2374",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4242"
+                            },
+                            "pr_b": {
+                                "number": 4841,
+                                "title": "DIS-894: Omeka integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            41,
+                                            54
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4638,
                                 "title": "DIS-164: feat: support koha bookings",
                                 "author": "Chloe070196",
@@ -5250,12 +6745,6 @@
                 {
                     "prs": [
                         {
-                            "number": 4841,
-                            "title": "DIS-894: Omeka integration",
-                            "author": "Jacobomara901",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
-                        },
-                        {
                             "number": 4855,
                             "title": "DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex",
                             "author": "tomascohen",
@@ -5266,12 +6755,6 @@
                             "title": "DIS-2897: Add an S3-compatible/CDN storage backend for uploaded files",
                             "author": "lucasmontoya13",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4882"
-                        },
-                        {
-                            "number": 4902,
-                            "title": "DIS-2276: BorrowBox integration",
-                            "author": "Jacobomara901",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
                         },
                         {
                             "number": 4905,
@@ -5343,41 +6826,6 @@
                                     "overlapping_ranges": [
                                         [
                                             41,
-                                            63
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4841,
-                                "title": "DIS-894: Omeka integration",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
-                            },
-                            "pr_b": {
-                                "number": 4882,
-                                "title": "DIS-2897: Add an S3-compatible/CDN storage backend for uploaded files",
-                                "author": "lucasmontoya13",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4882"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.11.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            108,
-                                            109
-                                        ]
-                                    ]
-                                },
-                                {
-                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.11.00.php",
-                                    "overlapping_ranges": [
-                                        [
-                                            40,
                                             63
                                         ]
                                     ]
@@ -5621,58 +7069,6 @@
                         },
                         {
                             "pr_a": {
-                                "number": 4882,
-                                "title": "DIS-2897: Add an S3-compatible/CDN storage backend for uploaded files",
-                                "author": "lucasmontoya13",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4882"
-                            },
-                            "pr_b": {
-                                "number": 4902,
-                                "title": "DIS-2276: BorrowBox integration",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.11.00.php",
-                                    "overlapping_ranges": [
-                                        [
-                                            40,
-                                            63
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4855,
-                                "title": "DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex",
-                                "author": "tomascohen",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4855"
-                            },
-                            "pr_b": {
-                                "number": 4902,
-                                "title": "DIS-2276: BorrowBox integration",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.11.00.php",
-                                    "overlapping_ranges": [
-                                        [
-                                            40,
-                                            48
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
                                 "number": 4855,
                                 "title": "DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex",
                                 "author": "tomascohen",
@@ -5690,32 +7086,6 @@
                                     "overlapping_ranges": [
                                         [
                                             36,
-                                            48
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4841,
-                                "title": "DIS-894: Omeka integration",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
-                            },
-                            "pr_b": {
-                                "number": 4855,
-                                "title": "DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex",
-                                "author": "tomascohen",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4855"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.11.00.php",
-                                    "overlapping_ranges": [
-                                        [
-                                            40,
                                             48
                                         ]
                                     ]
@@ -5773,9 +7143,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 200
+            "total_conflicts": 248
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 200
+    "total_conflicts_found": 248
 }

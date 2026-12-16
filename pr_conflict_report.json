@@ -138,12 +138,6 @@
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997"
                         },
                         {
-                            "number": 4998,
-                            "title": "DIS-3171: Adding a New Year\u2019s style for the Year in Review feature ca\u2026",
-                            "author": "mdnoble73",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4998"
-                        },
-                        {
                             "number": 5006,
                             "title": "DIS-3181: Scan & Go Overdue Threshold",
                             "author": "mdnoble73",
@@ -746,32 +740,6 @@
                         },
                         {
                             "pr_a": {
-                                "number": 4998,
-                                "title": "DIS-3171: Adding a New Year\u2019s style for the Year in Review feature ca\u2026",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4998"
-                            },
-                            "pr_b": {
-                                "number": 5014,
-                                "title": "DIS-3268",
-                                "author": "kidclamp",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            280,
-                                            284
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
                                 "number": 4989,
                                 "title": "DIS-3002 Prevent deltas from updating Last Change Processed",
                                 "author": "mdnoble73",
@@ -950,136 +918,6 @@
                                         [
                                             280,
                                             281
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4985,
-                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
-                                "author": "samyoung-maker",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
-                            },
-                            "pr_b": {
-                                "number": 4998,
-                                "title": "DIS-3171: Adding a New Year\u2019s style for the Year in Review feature ca\u2026",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4998"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            280,
-                                            284
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4970,
-                                "title": "DIS-2929: Header and footer customization options for themes",
-                                "author": "lucasmontoya13",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970"
-                            },
-                            "pr_b": {
-                                "number": 4998,
-                                "title": "DIS-3171: Adding a New Year\u2019s style for the Year in Review feature ca\u2026",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4998"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            119,
-                                            122
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4962,
-                                "title": "DIS-2732: Make hero sliders responsive on mobile",
-                                "author": "samyoung-maker",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4962"
-                            },
-                            "pr_b": {
-                                "number": 4998,
-                                "title": "DIS-3171: Adding a New Year\u2019s style for the Year in Review feature ca\u2026",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4998"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            123,
-                                            125
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4902,
-                                "title": "DIS-2276: BorrowBox integration",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
-                            },
-                            "pr_b": {
-                                "number": 4998,
-                                "title": "DIS-3171: Adding a New Year\u2019s style for the Year in Review feature ca\u2026",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4998"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            282,
-                                            284
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4855,
-                                "title": "DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex",
-                                "author": "tomascohen",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4855"
-                            },
-                            "pr_b": {
-                                "number": 4998,
-                                "title": "DIS-3171: Adding a New Year\u2019s style for the Year in Review feature ca\u2026",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4998"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            282,
-                                            284
                                         ]
                                     ]
                                 }
@@ -2315,9 +2153,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 75
+            "total_conflicts": 69
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 75
+    "total_conflicts_found": 69
 }

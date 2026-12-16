@@ -20,22 +20,6 @@
     {
       "repo": "Aspen-Discovery/aspen-discovery",
       "pr_a": 4970,
-      "pr_b": 4997,
-      "files": [
-        "code/web/release_notes/26.12.00.MD",
-        "code/web/sys/DBMaintenance/version_updates/26.12.00.php"
-      ],
-      "first_seen": "2026-12-07T20:48:18.224077+00:00",
-      "pr_a_title": "DIS-2929: Header and footer customization options for themes",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970",
-      "pr_b_title": "DIS-2438 Update Custom Form Behavior based on home library",
-      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997",
-      "pr_a_author": "lucasmontoya13",
-      "pr_b_author": "mdnoble73"
-    },
-    {
-      "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4970,
       "pr_b": 4994,
       "files": [
         "code/web/release_notes/26.12.00.MD",
@@ -64,6 +48,22 @@
       "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4994",
       "pr_a_author": "samyoung-maker",
       "pr_b_author": "mdnoble73"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4902,
+      "pr_b": 4985,
+      "files": [
+        "code/web/release_notes/26.12.00.MD",
+        "tests/phpunit/phpunit.xml"
+      ],
+      "first_seen": "2026-12-16T05:01:15.306176+00:00",
+      "pr_a_title": "DIS-2276: BorrowBox integration",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902",
+      "pr_b_title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985",
+      "pr_a_author": "Jacobomara901",
+      "pr_b_author": "samyoung-maker"
     },
     {
       "repo": "Aspen-Discovery/aspen-discovery",
@@ -267,21 +267,6 @@
     },
     {
       "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4985,
-      "pr_b": 5016,
-      "files": [
-        "code/web/release_notes/26.12.00.MD"
-      ],
-      "first_seen": "2026-12-11T02:38:14.898595+00:00",
-      "pr_a_title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985",
-      "pr_b_title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
-      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016",
-      "pr_a_author": "samyoung-maker",
-      "pr_b_author": "lucasmontoya13"
-    },
-    {
-      "repo": "Aspen-Discovery/aspen-discovery",
       "pr_a": 5006,
       "pr_b": 5015,
       "files": [
@@ -293,21 +278,6 @@
       "pr_b_title": "DIS-3007: Restore configurable directory permissions on local writes",
       "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5015",
       "pr_a_author": "mdnoble73",
-      "pr_b_author": "lucasmontoya13"
-    },
-    {
-      "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4985,
-      "pr_b": 5015,
-      "files": [
-        "code/web/release_notes/26.12.00.MD"
-      ],
-      "first_seen": "2026-12-11T02:38:14.898625+00:00",
-      "pr_a_title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985",
-      "pr_b_title": "DIS-3007: Restore configurable directory permissions on local writes",
-      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5015",
-      "pr_a_author": "samyoung-maker",
       "pr_b_author": "lucasmontoya13"
     },
     {
@@ -417,21 +387,6 @@
     },
     {
       "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4901,
-      "pr_b": 5014,
-      "files": [
-        "code/web/release_notes/26.12.00.MD"
-      ],
-      "first_seen": "2026-12-09T19:00:04.947427+00:00",
-      "pr_a_title": "DIS-3141: Fix the theme import workflow from the community server.",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901",
-      "pr_b_title": "DIS-3268",
-      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014",
-      "pr_a_author": "LiYanjun19",
-      "pr_b_author": "kidclamp"
-    },
-    {
-      "repo": "Aspen-Discovery/aspen-discovery",
       "pr_a": 4855,
       "pr_b": 5014,
       "files": [
@@ -457,6 +412,21 @@
       "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985",
       "pr_b_title": "DIS-3181: Scan & Go Overdue Threshold",
       "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5006",
+      "pr_a_author": "samyoung-maker",
+      "pr_b_author": "mdnoble73"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4985,
+      "pr_b": 4998,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-12-16T05:01:15.306254+00:00",
+      "pr_a_title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985",
+      "pr_b_title": "DIS-3171: Adding a New Year\u2019s style for the Year in Review feature ca\u2026",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4998",
       "pr_a_author": "samyoung-maker",
       "pr_b_author": "mdnoble73"
     },
@@ -522,17 +492,17 @@
     },
     {
       "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4962,
-      "pr_b": 4997,
+      "pr_a": 4901,
+      "pr_b": 4994,
       "files": [
         "code/web/release_notes/26.12.00.MD"
       ],
-      "first_seen": "2026-12-07T20:48:18.224346+00:00",
-      "pr_a_title": "DIS-2732: Make hero sliders responsive on mobile",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4962",
-      "pr_b_title": "DIS-2438 Update Custom Form Behavior based on home library",
-      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997",
-      "pr_a_author": "samyoung-maker",
+      "first_seen": "2026-12-16T05:01:15.306269+00:00",
+      "pr_a_title": "DIS-3141: Fix the theme import workflow from the community server.",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901",
+      "pr_b_title": "DIS-3094: Web Resource Filters",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4994",
+      "pr_a_author": "LiYanjun19",
       "pr_b_author": "mdnoble73"
     },
     {
@@ -642,21 +612,6 @@
     },
     {
       "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4901,
-      "pr_b": 4989,
-      "files": [
-        "code/web/release_notes/26.12.00.MD"
-      ],
-      "first_seen": "2026-12-08T07:15:34.479280+00:00",
-      "pr_a_title": "DIS-3141: Fix the theme import workflow from the community server.",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901",
-      "pr_b_title": "DIS-3002 Prevent deltas from updating Last Change Processed",
-      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4989",
-      "pr_a_author": "LiYanjun19",
-      "pr_b_author": "mdnoble73"
-    },
-    {
-      "repo": "Aspen-Discovery/aspen-discovery",
       "pr_a": 4855,
       "pr_b": 4989,
       "files": [
@@ -699,6 +654,36 @@
       "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4987",
       "pr_a_author": "LiYanjun19",
       "pr_b_author": "mdnoble73"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4981,
+      "pr_b": 4985,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-12-16T05:01:15.306291+00:00",
+      "pr_a_title": "DIS-2528 Remove Nashville Custom Report Code in favor of Plugin",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4981",
+      "pr_b_title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985",
+      "pr_a_author": "mdnoble73",
+      "pr_b_author": "samyoung-maker"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4855,
+      "pr_b": 4985,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-12-16T05:01:15.306294+00:00",
+      "pr_a_title": "DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4855",
+      "pr_b_title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985",
+      "pr_a_author": "tomascohen",
+      "pr_b_author": "samyoung-maker"
     },
     {
       "repo": "Aspen-Discovery/aspen-discovery",
@@ -792,47 +777,17 @@
     },
     {
       "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4964,
-      "pr_b": 4970,
-      "files": [
-        "code/web/release_notes/26.12.00.MD"
-      ],
-      "first_seen": "2026-11-20T22:17:33.495255+00:00",
-      "pr_a_title": "DIS-3173 GrapesPage unsaved template bug",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4964",
-      "pr_b_title": "DIS-2929: Header and footer customization options for themes",
-      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970",
-      "pr_a_author": "JonahCWilson",
-      "pr_b_author": "lucasmontoya13"
-    },
-    {
-      "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4901,
-      "pr_b": 4970,
-      "files": [
-        "code/web/release_notes/26.12.00.MD"
-      ],
-      "first_seen": "2026-12-08T07:15:34.479361+00:00",
-      "pr_a_title": "DIS-3141: Fix the theme import workflow from the community server.",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901",
-      "pr_b_title": "DIS-2929: Header and footer customization options for themes",
-      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970",
-      "pr_a_author": "LiYanjun19",
-      "pr_b_author": "lucasmontoya13"
-    },
-    {
-      "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4901,
+      "pr_a": 4638,
       "pr_b": 4964,
       "files": [
         "code/web/release_notes/26.12.00.MD"
       ],
-      "first_seen": "2026-12-08T07:15:34.479370+00:00",
-      "pr_a_title": "DIS-3141: Fix the theme import workflow from the community server.",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901",
+      "first_seen": "2026-12-16T05:01:15.306308+00:00",
+      "pr_a_title": "DIS-164: feat: support koha bookings",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638",
       "pr_b_title": "DIS-3173 GrapesPage unsaved template bug",
       "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4964",
-      "pr_a_author": "LiYanjun19",
+      "pr_a_author": "Chloe070196",
       "pr_b_author": "JonahCWilson"
     },
     {
@@ -897,21 +852,6 @@
     },
     {
       "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4855,
-      "pr_b": 4997,
-      "files": [
-        "code/web/sys/DBMaintenance/version_updates/26.12.00.php"
-      ],
-      "first_seen": "2026-12-12T10:43:44.760303+00:00",
-      "pr_a_title": "DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4855",
-      "pr_b_title": "DIS-2438 Update Custom Form Behavior based on home library",
-      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997",
-      "pr_a_author": "tomascohen",
-      "pr_b_author": "mdnoble73"
-    },
-    {
-      "repo": "Aspen-Discovery/aspen-discovery",
       "pr_a": 4841,
       "pr_b": 4997,
       "files": [
@@ -923,21 +863,6 @@
       "pr_b_title": "DIS-2438 Update Custom Form Behavior based on home library",
       "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997",
       "pr_a_author": "Jacobomara901",
-      "pr_b_author": "mdnoble73"
-    },
-    {
-      "repo": "Aspen-Discovery/aspen-discovery",
-      "pr_a": 4242,
-      "pr_b": 4997,
-      "files": [
-        "code/web/sys/DBMaintenance/version_updates/26.12.00.php"
-      ],
-      "first_seen": "2026-12-07T20:48:18.224546+00:00",
-      "pr_a_title": "DIS-2374",
-      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4242",
-      "pr_b_title": "DIS-2438 Update Custom Form Behavior based on home library",
-      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997",
-      "pr_a_author": "kidclamp",
       "pr_b_author": "mdnoble73"
     },
     {
@@ -1089,6 +1014,36 @@
       "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841",
       "pr_a_author": "kidclamp",
       "pr_b_author": "Jacobomara901"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4841,
+      "pr_b": 4985,
+      "files": [
+        "tests/phpunit/phpunit.xml"
+      ],
+      "first_seen": "2026-12-16T05:01:15.306338+00:00",
+      "pr_a_title": "DIS-894: Omeka integration",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841",
+      "pr_b_title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985",
+      "pr_a_author": "Jacobomara901",
+      "pr_b_author": "samyoung-maker"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4638,
+      "pr_b": 4985,
+      "files": [
+        "tests/phpunit/phpunit.xml"
+      ],
+      "first_seen": "2026-12-16T05:01:15.306341+00:00",
+      "pr_a_title": "DIS-164: feat: support koha bookings",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638",
+      "pr_b_title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985",
+      "pr_a_author": "Chloe070196",
+      "pr_b_author": "samyoung-maker"
     },
     {
       "repo": "Aspen-Discovery/aspen-discovery",
@@ -4440,7 +4395,184 @@
       "pr_a_author": "Chloe070196",
       "pr_b_author": "mdnoble73",
       "resolved_at": "2026-12-15T10:39:47.693012+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4970,
+      "pr_b": 4997,
+      "files": [
+        "code/web/release_notes/26.12.00.MD",
+        "code/web/sys/DBMaintenance/version_updates/26.12.00.php"
+      ],
+      "first_seen": "2026-12-07T20:48:18.224077+00:00",
+      "pr_a_title": "DIS-2929: Header and footer customization options for themes",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970",
+      "pr_b_title": "DIS-2438 Update Custom Form Behavior based on home library",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997",
+      "pr_a_author": "lucasmontoya13",
+      "pr_b_author": "mdnoble73",
+      "resolved_at": "2026-12-16T05:01:15.306380+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4985,
+      "pr_b": 5016,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-12-11T02:38:14.898595+00:00",
+      "pr_a_title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985",
+      "pr_b_title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016",
+      "pr_a_author": "samyoung-maker",
+      "pr_b_author": "lucasmontoya13",
+      "resolved_at": "2026-12-16T05:01:15.306380+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4985,
+      "pr_b": 5015,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-12-11T02:38:14.898625+00:00",
+      "pr_a_title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985",
+      "pr_b_title": "DIS-3007: Restore configurable directory permissions on local writes",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5015",
+      "pr_a_author": "samyoung-maker",
+      "pr_b_author": "lucasmontoya13",
+      "resolved_at": "2026-12-16T05:01:15.306380+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4901,
+      "pr_b": 5014,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-12-09T19:00:04.947427+00:00",
+      "pr_a_title": "DIS-3141: Fix the theme import workflow from the community server.",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901",
+      "pr_b_title": "DIS-3268",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014",
+      "pr_a_author": "LiYanjun19",
+      "pr_b_author": "kidclamp",
+      "resolved_at": "2026-12-16T05:01:15.306380+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4962,
+      "pr_b": 4997,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-12-07T20:48:18.224346+00:00",
+      "pr_a_title": "DIS-2732: Make hero sliders responsive on mobile",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4962",
+      "pr_b_title": "DIS-2438 Update Custom Form Behavior based on home library",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997",
+      "pr_a_author": "samyoung-maker",
+      "pr_b_author": "mdnoble73",
+      "resolved_at": "2026-12-16T05:01:15.306380+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4901,
+      "pr_b": 4989,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-12-08T07:15:34.479280+00:00",
+      "pr_a_title": "DIS-3141: Fix the theme import workflow from the community server.",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901",
+      "pr_b_title": "DIS-3002 Prevent deltas from updating Last Change Processed",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4989",
+      "pr_a_author": "LiYanjun19",
+      "pr_b_author": "mdnoble73",
+      "resolved_at": "2026-12-16T05:01:15.306380+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4964,
+      "pr_b": 4970,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-11-20T22:17:33.495255+00:00",
+      "pr_a_title": "DIS-3173 GrapesPage unsaved template bug",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4964",
+      "pr_b_title": "DIS-2929: Header and footer customization options for themes",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970",
+      "pr_a_author": "JonahCWilson",
+      "pr_b_author": "lucasmontoya13",
+      "resolved_at": "2026-12-16T05:01:15.306380+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4901,
+      "pr_b": 4970,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-12-08T07:15:34.479361+00:00",
+      "pr_a_title": "DIS-3141: Fix the theme import workflow from the community server.",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901",
+      "pr_b_title": "DIS-2929: Header and footer customization options for themes",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970",
+      "pr_a_author": "LiYanjun19",
+      "pr_b_author": "lucasmontoya13",
+      "resolved_at": "2026-12-16T05:01:15.306380+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4901,
+      "pr_b": 4964,
+      "files": [
+        "code/web/release_notes/26.12.00.MD"
+      ],
+      "first_seen": "2026-12-08T07:15:34.479370+00:00",
+      "pr_a_title": "DIS-3141: Fix the theme import workflow from the community server.",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901",
+      "pr_b_title": "DIS-3173 GrapesPage unsaved template bug",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4964",
+      "pr_a_author": "LiYanjun19",
+      "pr_b_author": "JonahCWilson",
+      "resolved_at": "2026-12-16T05:01:15.306380+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4855,
+      "pr_b": 4997,
+      "files": [
+        "code/web/sys/DBMaintenance/version_updates/26.12.00.php"
+      ],
+      "first_seen": "2026-12-12T10:43:44.760303+00:00",
+      "pr_a_title": "DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4855",
+      "pr_b_title": "DIS-2438 Update Custom Form Behavior based on home library",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997",
+      "pr_a_author": "tomascohen",
+      "pr_b_author": "mdnoble73",
+      "resolved_at": "2026-12-16T05:01:15.306380+00:00"
+    },
+    {
+      "repo": "Aspen-Discovery/aspen-discovery",
+      "pr_a": 4242,
+      "pr_b": 4997,
+      "files": [
+        "code/web/sys/DBMaintenance/version_updates/26.12.00.php"
+      ],
+      "first_seen": "2026-12-07T20:48:18.224546+00:00",
+      "pr_a_title": "DIS-2374",
+      "pr_a_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4242",
+      "pr_b_title": "DIS-2438 Update Custom Form Behavior based on home library",
+      "pr_b_url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997",
+      "pr_a_author": "kidclamp",
+      "pr_b_author": "mdnoble73",
+      "resolved_at": "2026-12-16T05:01:15.306380+00:00"
     }
   ],
-  "last_run": "2026-12-15T10:39:47.693483+00:00"
+  "last_run": "2026-12-16T05:01:15.306481+00:00"
 }

@@ -215,15 +215,6 @@
                                     ]
                                 },
                                 {
-                                    "filename": "code/web/interface/themes/responsive/MyAccount/account-sidebar.tpl",
-                                    "overlapping_ranges": [
-                                        [
-                                            143,
-                                            148
-                                        ]
-                                    ]
-                                },
-                                {
                                     "filename": "tests/phpunit/phpunit.xml",
                                     "overlapping_ranges": [
                                         [
@@ -231,39 +222,13 @@
                                             24
                                         ]
                                     ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4970,
-                                "title": "DIS-2929: Header and footer customization options for themes",
-                                "author": "lucasmontoya13",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970"
-                            },
-                            "pr_b": {
-                                "number": 4997,
-                                "title": "DIS-2438 Update Custom Form Behavior based on home library",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            132,
-                                            137
-                                        ]
-                                    ]
                                 },
                                 {
-                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "filename": "code/web/interface/themes/responsive/MyAccount/account-sidebar.tpl",
                                     "overlapping_ranges": [
                                         [
-                                            38,
-                                            59
+                                            143,
+                                            148
                                         ]
                                     ]
                                 }
@@ -334,6 +299,41 @@
                                         [
                                             12375,
                                             12387
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "pr_b": {
+                                "number": 4985,
+                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+                                "author": "samyoung-maker",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            282,
+                                            286
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "tests/phpunit/phpunit.xml",
+                                    "overlapping_ranges": [
+                                        [
+                                            21,
+                                            23
                                         ]
                                     ]
                                 }
@@ -690,62 +690,10 @@
                         },
                         {
                             "pr_a": {
-                                "number": 4985,
-                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
-                                "author": "samyoung-maker",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
-                            },
-                            "pr_b": {
-                                "number": 5016,
-                                "title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
-                                "author": "lucasmontoya13",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            236,
-                                            241
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
                                 "number": 5006,
                                 "title": "DIS-3181: Scan & Go Overdue Threshold",
                                 "author": "mdnoble73",
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5006"
-                            },
-                            "pr_b": {
-                                "number": 5015,
-                                "title": "DIS-3007: Restore configurable directory permissions on local writes",
-                                "author": "lucasmontoya13",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5015"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            236,
-                                            237
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4985,
-                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
-                                "author": "samyoung-maker",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
                             },
                             "pr_b": {
                                 "number": 5015,
@@ -870,8 +818,8 @@
                                     "filename": "code/web/release_notes/26.12.00.MD",
                                     "overlapping_ranges": [
                                         [
-                                            240,
-                                            242
+                                            280,
+                                            286
                                         ]
                                     ]
                                 }
@@ -958,32 +906,6 @@
                         },
                         {
                             "pr_a": {
-                                "number": 4901,
-                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
-                            },
-                            "pr_b": {
-                                "number": 5014,
-                                "title": "DIS-3268",
-                                "author": "kidclamp",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            244,
-                                            246
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
                                 "number": 4855,
                                 "title": "DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex",
                                 "author": "tomascohen",
@@ -1026,8 +948,34 @@
                                     "filename": "code/web/release_notes/26.12.00.MD",
                                     "overlapping_ranges": [
                                         [
-                                            236,
-                                            242
+                                            280,
+                                            281
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4985,
+                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+                                "author": "samyoung-maker",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
+                            },
+                            "pr_b": {
+                                "number": 4998,
+                                "title": "DIS-3171: Adding a New Year\u2019s style for the Year in Review feature ca\u2026",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4998"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            280,
+                                            284
                                         ]
                                     ]
                                 }
@@ -1084,7 +1032,7 @@
                                     ]
                                 }
                             ],
-                            "verified": false
+                            "verified": true
                         },
                         {
                             "pr_a": {
@@ -1140,24 +1088,24 @@
                         },
                         {
                             "pr_a": {
-                                "number": 4962,
-                                "title": "DIS-2732: Make hero sliders responsive on mobile",
-                                "author": "samyoung-maker",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4962"
+                                "number": 4901,
+                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
+                                "author": "LiYanjun19",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
                             },
                             "pr_b": {
-                                "number": 4997,
-                                "title": "DIS-2438 Update Custom Form Behavior based on home library",
+                                "number": 4994,
+                                "title": "DIS-3094: Web Resource Filters",
                                 "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997"
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4994"
                             },
                             "conflicting_files": [
                                 {
                                     "filename": "code/web/release_notes/26.12.00.MD",
                                     "overlapping_ranges": [
                                         [
-                                            123,
-                                            129
+                                            298,
+                                            301
                                         ]
                                     ]
                                 }
@@ -1286,8 +1234,8 @@
                                     "filename": "code/web/release_notes/26.12.00.MD",
                                     "overlapping_ranges": [
                                         [
-                                            240,
-                                            242
+                                            280,
+                                            286
                                         ]
                                     ]
                                 }
@@ -1340,32 +1288,6 @@
                                         [
                                             282,
                                             288
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4901,
-                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
-                            },
-                            "pr_b": {
-                                "number": 4989,
-                                "title": "DIS-3002 Prevent deltas from updating Last Change Processed",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4989"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            244,
-                                            246
                                         ]
                                     ]
                                 }
@@ -1452,6 +1374,58 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4981,
+                                "title": "DIS-2528 Remove Nashville Custom Report Code in favor of Plugin",
+                                "author": "mdnoble73",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4981"
+                            },
+                            "pr_b": {
+                                "number": 4985,
+                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+                                "author": "samyoung-maker",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            280,
+                                            282
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4855,
+                                "title": "DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex",
+                                "author": "tomascohen",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4855"
+                            },
+                            "pr_b": {
+                                "number": 4985,
+                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+                                "author": "samyoung-maker",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            282,
+                                            286
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
+                        },
+                        {
+                            "pr_a": {
                                 "number": 4902,
                                 "title": "DIS-2276: BorrowBox integration",
                                 "author": "Jacobomara901",
@@ -1608,62 +1582,10 @@
                         },
                         {
                             "pr_a": {
-                                "number": 4964,
-                                "title": "DIS-3173 GrapesPage unsaved template bug",
-                                "author": "JonahCWilson",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4964"
-                            },
-                            "pr_b": {
-                                "number": 4970,
-                                "title": "DIS-2929: Header and footer customization options for themes",
-                                "author": "lucasmontoya13",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            252,
-                                            252
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4901,
-                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
-                            },
-                            "pr_b": {
-                                "number": 4970,
-                                "title": "DIS-2929: Header and footer customization options for themes",
-                                "author": "lucasmontoya13",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            245,
-                                            252
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4901,
-                                "title": "DIS-3141: Fix the theme import workflow from the community server.",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4901"
+                                "number": 4638,
+                                "title": "DIS-164: feat: support koha bookings",
+                                "author": "Chloe070196",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
                             },
                             "pr_b": {
                                 "number": 4964,
@@ -1676,8 +1598,8 @@
                                     "filename": "code/web/release_notes/26.12.00.MD",
                                     "overlapping_ranges": [
                                         [
-                                            252,
-                                            252
+                                            318,
+                                            320
                                         ]
                                     ]
                                 }
@@ -1780,34 +1702,8 @@
                                     "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
                                     "overlapping_ranges": [
                                         [
-                                            40,
-                                            59
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4855,
-                                "title": "DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex",
-                                "author": "tomascohen",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4855"
-                            },
-                            "pr_b": {
-                                "number": 4997,
-                                "title": "DIS-2438 Update Custom Form Behavior based on home library",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
-                                    "overlapping_ranges": [
-                                        [
-                                            38,
-                                            48
+                                            128,
+                                            149
                                         ]
                                     ]
                                 }
@@ -1832,34 +1728,8 @@
                                     "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
                                     "overlapping_ranges": [
                                         [
-                                            40,
-                                            59
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4242,
-                                "title": "DIS-2374",
-                                "author": "kidclamp",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4242"
-                            },
-                            "pr_b": {
-                                "number": 4997,
-                                "title": "DIS-2438 Update Custom Form Behavior based on home library",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4997"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
-                                    "overlapping_ranges": [
-                                        [
-                                            41,
-                                            54
+                                            128,
+                                            149
                                         ]
                                     ]
                                 }
@@ -2120,6 +1990,58 @@
                                         [
                                             41,
                                             54
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4841,
+                                "title": "DIS-894: Omeka integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
+                            },
+                            "pr_b": {
+                                "number": 4985,
+                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+                                "author": "samyoung-maker",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "tests/phpunit/phpunit.xml",
+                                    "overlapping_ranges": [
+                                        [
+                                            21,
+                                            23
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4638,
+                                "title": "DIS-164: feat: support koha bookings",
+                                "author": "Chloe070196",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
+                            },
+                            "pr_b": {
+                                "number": 4985,
+                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
+                                "author": "samyoung-maker",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "tests/phpunit/phpunit.xml",
+                                    "overlapping_ranges": [
+                                        [
+                                            17,
+                                            23
                                         ]
                                     ]
                                 }
@@ -2393,9 +2315,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 78
+            "total_conflicts": 75
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 78
+    "total_conflicts_found": 75
 }

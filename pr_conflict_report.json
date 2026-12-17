@@ -84,12 +84,6 @@
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4981"
                         },
                         {
-                            "number": 4985,
-                            "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
-                            "author": "samyoung-maker",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
-                        },
-                        {
                             "number": 4987,
                             "title": "DIS-3012 Fix generating placards from web resources",
                             "author": "mdnoble73",
@@ -197,20 +191,20 @@
                                     ]
                                 },
                                 {
-                                    "filename": "tests/phpunit/phpunit.xml",
-                                    "overlapping_ranges": [
-                                        [
-                                            21,
-                                            24
-                                        ]
-                                    ]
-                                },
-                                {
                                     "filename": "code/web/interface/themes/responsive/MyAccount/account-sidebar.tpl",
                                     "overlapping_ranges": [
                                         [
                                             143,
                                             148
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "tests/phpunit/phpunit.xml",
+                                    "overlapping_ranges": [
+                                        [
+                                            21,
+                                            24
                                         ]
                                     ]
                                 }
@@ -281,41 +275,6 @@
                                         [
                                             12375,
                                             12387
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4902,
-                                "title": "DIS-2276: BorrowBox integration",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
-                            },
-                            "pr_b": {
-                                "number": 4985,
-                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
-                                "author": "samyoung-maker",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            282,
-                                            286
-                                        ]
-                                    ]
-                                },
-                                {
-                                    "filename": "tests/phpunit/phpunit.xml",
-                                    "overlapping_ranges": [
-                                        [
-                                            21,
-                                            23
                                         ]
                                     ]
                                 }
@@ -672,32 +631,6 @@
                         },
                         {
                             "pr_a": {
-                                "number": 4985,
-                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
-                                "author": "samyoung-maker",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
-                            },
-                            "pr_b": {
-                                "number": 5006,
-                                "title": "DIS-3181: Scan & Go Overdue Threshold",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5006"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            280,
-                                            281
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
                                 "number": 4901,
                                 "title": "DIS-3141: Fix the theme import workflow from the community server.",
                                 "author": "LiYanjun19",
@@ -820,32 +753,6 @@
                                         [
                                             5,
                                             13
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4985,
-                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
-                                "author": "samyoung-maker",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
-                            },
-                            "pr_b": {
-                                "number": 4989,
-                                "title": "DIS-3002 Prevent deltas from updating Last Change Processed",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4989"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            280,
-                                            286
                                         ]
                                     ]
                                 }
@@ -981,58 +888,6 @@
                                 }
                             ],
                             "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4981,
-                                "title": "DIS-2528 Remove Nashville Custom Report Code in favor of Plugin",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4981"
-                            },
-                            "pr_b": {
-                                "number": 4985,
-                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
-                                "author": "samyoung-maker",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            280,
-                                            282
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4855,
-                                "title": "DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex",
-                                "author": "tomascohen",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4855"
-                            },
-                            "pr_b": {
-                                "number": 4985,
-                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
-                                "author": "samyoung-maker",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            282,
-                                            286
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": false
                         },
                         {
                             "pr_a": {
@@ -1579,58 +1434,6 @@
                                 }
                             ],
                             "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4841,
-                                "title": "DIS-894: Omeka integration",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
-                            },
-                            "pr_b": {
-                                "number": 4985,
-                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
-                                "author": "samyoung-maker",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "tests/phpunit/phpunit.xml",
-                                    "overlapping_ranges": [
-                                        [
-                                            21,
-                                            23
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4638,
-                                "title": "DIS-164: feat: support koha bookings",
-                                "author": "Chloe070196",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
-                            },
-                            "pr_b": {
-                                "number": 4985,
-                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
-                                "author": "samyoung-maker",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "tests/phpunit/phpunit.xml",
-                                    "overlapping_ranges": [
-                                        [
-                                            17,
-                                            23
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
                         }
                     ]
                 },
@@ -1899,9 +1702,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 60
+            "total_conflicts": 53
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 60
+    "total_conflicts_found": 53
 }

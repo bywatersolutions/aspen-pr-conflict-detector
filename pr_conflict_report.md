@@ -1,10 +1,10 @@
 # Aspen PR Conflict Report
 
-Found **69** potential conflict(s) across **1** repository.
+Found **60** potential conflict(s) across **1** repository.
 
 ## Aspen-Discovery/aspen-discovery
 
-### Cluster 1 — 28 PRs, 62 conflict(s)
+### Cluster 1 — 26 PRs, 53 conflict(s)
 
 **Authors:** @Chloe070196, @Jacobomara901, @JonahCWilson, @LiYanjun19, @kidclamp, @lucasmontoya13, @mdnoble73, @samyoung-maker, @tomascohen
 
@@ -21,7 +21,6 @@ Found **69** potential conflict(s) across **1** repository.
 - [#4916](https://github.com/Aspen-Discovery/aspen-discovery/pull/4916) DIS-1202: Fix overdrive Records to Reindex 
 - [#4917](https://github.com/Aspen-Discovery/aspen-discovery/pull/4917) DIS-2784: Add Hoopla "Records to Reindex"
 - [#4962](https://github.com/Aspen-Discovery/aspen-discovery/pull/4962) DIS-2732: Make hero sliders responsive on mobile
-- [#4964](https://github.com/Aspen-Discovery/aspen-discovery/pull/4964) DIS-3173 GrapesPage unsaved template bug
 - [#4970](https://github.com/Aspen-Discovery/aspen-discovery/pull/4970) DIS-2929: Header and footer customization options for themes
 - [#4975](https://github.com/Aspen-Discovery/aspen-discovery/pull/4975) DIS-2906 - Utilize APIs for Volume based holds
 - [#4981](https://github.com/Aspen-Discovery/aspen-discovery/pull/4981) DIS-2528 Remove Nashville Custom Report Code in favor of Plugin
@@ -34,7 +33,6 @@ Found **69** potential conflict(s) across **1** repository.
 - [#4994](https://github.com/Aspen-Discovery/aspen-discovery/pull/4994) DIS-3094: Web Resource Filters
 - [#4997](https://github.com/Aspen-Discovery/aspen-discovery/pull/4997) DIS-2438 Update Custom Form Behavior based on home library
 - [#5006](https://github.com/Aspen-Discovery/aspen-discovery/pull/5006) DIS-3181: Scan & Go Overdue Threshold
-- [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268
 - [#5015](https://github.com/Aspen-Discovery/aspen-discovery/pull/5015) DIS-3007: Restore configurable directory permissions on local writes
 - [#5016](https://github.com/Aspen-Discovery/aspen-discovery/pull/5016) DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing
 - [#5017](https://github.com/Aspen-Discovery/aspen-discovery/pull/5017) DIS-2953: updateCommunityTranslations leaks a curl handle per batch and silently stops importing partway through the run
@@ -58,17 +56,9 @@ Found **69** potential conflict(s) across **1** repository.
 | [#4902](https://github.com/Aspen-Discovery/aspen-discovery/pull/4902) DIS-2276: BorrowBox integration | [#5018](https://github.com/Aspen-Discovery/aspen-discovery/pull/5018) DIS-3286: Batch Update Holidays: exact code matching, years and location dates | `code/web/release_notes/26.12.00.MD` | L12-L13 | @Jacobomara901, @samyoung-maker |
 | [#4638](https://github.com/Aspen-Discovery/aspen-discovery/pull/4638) DIS-164: feat: support koha bookings | [#5018](https://github.com/Aspen-Discovery/aspen-discovery/pull/5018) DIS-3286: Batch Update Holidays: exact code matching, years and location dates | `code/web/release_notes/26.12.00.MD` | L5-L13 | @Chloe070196, @samyoung-maker |
 | [#4916](https://github.com/Aspen-Discovery/aspen-discovery/pull/4916) DIS-1202: Fix overdrive Records to Reindex  | [#5017](https://github.com/Aspen-Discovery/aspen-discovery/pull/5017) DIS-2953: updateCommunityTranslations leaks a curl handle per batch and silently stops importing partway through the run | `code/web/release_notes/26.12.00.MD` | L206-L206 | @LiYanjun19, @lucasmontoya13 |
-| [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | [#5016](https://github.com/Aspen-Discovery/aspen-discovery/pull/5016) DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing | `code/web/release_notes/26.12.00.MD` | L240-L241 | @kidclamp, @lucasmontoya13 |
 | [#5006](https://github.com/Aspen-Discovery/aspen-discovery/pull/5006) DIS-3181: Scan & Go Overdue Threshold | [#5016](https://github.com/Aspen-Discovery/aspen-discovery/pull/5016) DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing | `code/web/release_notes/26.12.00.MD` | L236-L241 | @lucasmontoya13, @mdnoble73 |
 | [#4989](https://github.com/Aspen-Discovery/aspen-discovery/pull/4989) DIS-3002 Prevent deltas from updating Last Change Processed | [#5016](https://github.com/Aspen-Discovery/aspen-discovery/pull/5016) DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing | `code/web/release_notes/26.12.00.MD` | L240-L241 | @lucasmontoya13, @mdnoble73 |
 | [#5006](https://github.com/Aspen-Discovery/aspen-discovery/pull/5006) DIS-3181: Scan & Go Overdue Threshold | [#5015](https://github.com/Aspen-Discovery/aspen-discovery/pull/5015) DIS-3007: Restore configurable directory permissions on local writes | `code/web/release_notes/26.12.00.MD` | L236-L237 | @lucasmontoya13, @mdnoble73 |
-| [#5006](https://github.com/Aspen-Discovery/aspen-discovery/pull/5006) DIS-3181: Scan & Go Overdue Threshold | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L240-L242, L280-L281 | @kidclamp, @mdnoble73 |
-| [#4989](https://github.com/Aspen-Discovery/aspen-discovery/pull/4989) DIS-3002 Prevent deltas from updating Last Change Processed | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L240-L246, L280-L288 | @kidclamp, @mdnoble73 |
-| [#4985](https://github.com/Aspen-Discovery/aspen-discovery/pull/4985) DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L280-L286 | @kidclamp, @samyoung-maker |
-| [#4981](https://github.com/Aspen-Discovery/aspen-discovery/pull/4981) DIS-2528 Remove Nashville Custom Report Code in favor of Plugin | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L280-L282 | @kidclamp, @mdnoble73 |
-| [#4970](https://github.com/Aspen-Discovery/aspen-discovery/pull/4970) DIS-2929: Header and footer customization options for themes | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L245-L246 | @kidclamp, @lucasmontoya13 |
-| [#4902](https://github.com/Aspen-Discovery/aspen-discovery/pull/4902) DIS-2276: BorrowBox integration | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L282-L288 | @Jacobomara901, @kidclamp |
-| [#4855](https://github.com/Aspen-Discovery/aspen-discovery/pull/4855) DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex | [#5014](https://github.com/Aspen-Discovery/aspen-discovery/pull/5014) DIS-3268 | `code/web/release_notes/26.12.00.MD` | L282-L288 | @kidclamp, @tomascohen |
 | [#4985](https://github.com/Aspen-Discovery/aspen-discovery/pull/4985) DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed | [#5006](https://github.com/Aspen-Discovery/aspen-discovery/pull/5006) DIS-3181: Scan & Go Overdue Threshold | `code/web/release_notes/26.12.00.MD` | L280-L281 | @mdnoble73, @samyoung-maker |
 | [#4901](https://github.com/Aspen-Discovery/aspen-discovery/pull/4901) DIS-3141: Fix the theme import workflow from the community server. | [#4994](https://github.com/Aspen-Discovery/aspen-discovery/pull/4994) DIS-3094: Web Resource Filters | `code/web/release_notes/26.12.00.MD` | L298-L301 | @LiYanjun19, @mdnoble73 |
 | [#4902](https://github.com/Aspen-Discovery/aspen-discovery/pull/4902) DIS-2276: BorrowBox integration | [#4993](https://github.com/Aspen-Discovery/aspen-discovery/pull/4993) DIS-3127: add new setting to aspen_lida_general_settings | `code/web/release_notes/26.12.00.MD` | L12-L22 | @Jacobomara901, @mdnoble73 |
@@ -89,7 +79,6 @@ Found **69** potential conflict(s) across **1** repository.
 | [#4638](https://github.com/Aspen-Discovery/aspen-discovery/pull/4638) DIS-164: feat: support koha bookings | [#4981](https://github.com/Aspen-Discovery/aspen-discovery/pull/4981) DIS-2528 Remove Nashville Custom Report Code in favor of Plugin | `code/web/release_notes/26.12.00.MD` | L95-L101 | @Chloe070196, @mdnoble73 |
 | [#4841](https://github.com/Aspen-Discovery/aspen-discovery/pull/4841) DIS-894: Omeka integration | [#4975](https://github.com/Aspen-Discovery/aspen-discovery/pull/4975) DIS-2906 - Utilize APIs for Volume based holds | `code/web/release_notes/26.12.00.MD` | L107-L113 | @Jacobomara901, @mdnoble73 |
 | [#4638](https://github.com/Aspen-Discovery/aspen-discovery/pull/4638) DIS-164: feat: support koha bookings | [#4975](https://github.com/Aspen-Discovery/aspen-discovery/pull/4975) DIS-2906 - Utilize APIs for Volume based holds | `code/web/release_notes/26.12.00.MD` | L107-L113 | @Chloe070196, @mdnoble73 |
-| [#4638](https://github.com/Aspen-Discovery/aspen-discovery/pull/4638) DIS-164: feat: support koha bookings | [#4964](https://github.com/Aspen-Discovery/aspen-discovery/pull/4964) DIS-3173 GrapesPage unsaved template bug | `code/web/release_notes/26.12.00.MD` | L318-L320 | @Chloe070196, @JonahCWilson |
 | [#4855](https://github.com/Aspen-Discovery/aspen-discovery/pull/4855) DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex | [#4917](https://github.com/Aspen-Discovery/aspen-discovery/pull/4917) DIS-2784: Add Hoopla "Records to Reindex" | `code/web/release_notes/26.12.00.MD` | L61-L63 | @LiYanjun19, @tomascohen |
 | [#4841](https://github.com/Aspen-Discovery/aspen-discovery/pull/4841) DIS-894: Omeka integration | [#4917](https://github.com/Aspen-Discovery/aspen-discovery/pull/4917) DIS-2784: Add Hoopla "Records to Reindex" | `code/web/release_notes/26.12.00.MD` | L78-L80 | @Jacobomara901, @LiYanjun19 |
 | [#4638](https://github.com/Aspen-Discovery/aspen-discovery/pull/4638) DIS-164: feat: support koha bookings | [#4917](https://github.com/Aspen-Discovery/aspen-discovery/pull/4917) DIS-2784: Add Hoopla "Records to Reindex" | `code/web/release_notes/26.12.00.MD` | L79-L80 | @Chloe070196, @LiYanjun19 |

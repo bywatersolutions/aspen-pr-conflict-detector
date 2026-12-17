@@ -66,12 +66,6 @@
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4962"
                         },
                         {
-                            "number": 4964,
-                            "title": "DIS-3173 GrapesPage unsaved template bug",
-                            "author": "JonahCWilson",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4964"
-                        },
-                        {
                             "number": 4970,
                             "title": "DIS-2929: Header and footer customization options for themes",
                             "author": "lucasmontoya13",
@@ -142,12 +136,6 @@
                             "title": "DIS-3181: Scan & Go Overdue Threshold",
                             "author": "mdnoble73",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5006"
-                        },
-                        {
-                            "number": 5014,
-                            "title": "DIS-3268",
-                            "author": "kidclamp",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
                         },
                         {
                             "number": 5015,
@@ -606,32 +594,6 @@
                         },
                         {
                             "pr_a": {
-                                "number": 5014,
-                                "title": "DIS-3268",
-                                "author": "kidclamp",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
-                            },
-                            "pr_b": {
-                                "number": 5016,
-                                "title": "DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing",
-                                "author": "lucasmontoya13",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5016"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            240,
-                                            241
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
                                 "number": 5006,
                                 "title": "DIS-3181: Scan & Go Overdue Threshold",
                                 "author": "mdnoble73",
@@ -702,196 +664,6 @@
                                         [
                                             236,
                                             237
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 5006,
-                                "title": "DIS-3181: Scan & Go Overdue Threshold",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5006"
-                            },
-                            "pr_b": {
-                                "number": 5014,
-                                "title": "DIS-3268",
-                                "author": "kidclamp",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            240,
-                                            242
-                                        ],
-                                        [
-                                            280,
-                                            281
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4989,
-                                "title": "DIS-3002 Prevent deltas from updating Last Change Processed",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4989"
-                            },
-                            "pr_b": {
-                                "number": 5014,
-                                "title": "DIS-3268",
-                                "author": "kidclamp",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            240,
-                                            246
-                                        ],
-                                        [
-                                            280,
-                                            288
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4985,
-                                "title": "DIS-3253: Don't call getCheckDigit() when a Sierra fine's item ID can't be parsed",
-                                "author": "samyoung-maker",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4985"
-                            },
-                            "pr_b": {
-                                "number": 5014,
-                                "title": "DIS-3268",
-                                "author": "kidclamp",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            280,
-                                            286
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4981,
-                                "title": "DIS-2528 Remove Nashville Custom Report Code in favor of Plugin",
-                                "author": "mdnoble73",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4981"
-                            },
-                            "pr_b": {
-                                "number": 5014,
-                                "title": "DIS-3268",
-                                "author": "kidclamp",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            280,
-                                            282
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4970,
-                                "title": "DIS-2929: Header and footer customization options for themes",
-                                "author": "lucasmontoya13",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4970"
-                            },
-                            "pr_b": {
-                                "number": 5014,
-                                "title": "DIS-3268",
-                                "author": "kidclamp",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            245,
-                                            246
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4902,
-                                "title": "DIS-2276: BorrowBox integration",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
-                            },
-                            "pr_b": {
-                                "number": 5014,
-                                "title": "DIS-3268",
-                                "author": "kidclamp",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            282,
-                                            288
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4855,
-                                "title": "DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex",
-                                "author": "tomascohen",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4855"
-                            },
-                            "pr_b": {
-                                "number": 5014,
-                                "title": "DIS-3268",
-                                "author": "kidclamp",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5014"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            282,
-                                            288
                                         ]
                                     ]
                                 }
@@ -1260,7 +1032,7 @@
                                     ]
                                 }
                             ],
-                            "verified": true
+                            "verified": false
                         },
                         {
                             "pr_a": {
@@ -1420,32 +1192,6 @@
                         },
                         {
                             "pr_a": {
-                                "number": 4638,
-                                "title": "DIS-164: feat: support koha bookings",
-                                "author": "Chloe070196",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
-                            },
-                            "pr_b": {
-                                "number": 4964,
-                                "title": "DIS-3173 GrapesPage unsaved template bug",
-                                "author": "JonahCWilson",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4964"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            318,
-                                            320
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
                                 "number": 4855,
                                 "title": "DIS-2964 Hide 856 URLs from logged-out patrons via a configurable regex",
                                 "author": "tomascohen",
@@ -1468,7 +1214,7 @@
                                     ]
                                 }
                             ],
-                            "verified": true
+                            "verified": false
                         },
                         {
                             "pr_a": {
@@ -2153,9 +1899,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 69
+            "total_conflicts": 60
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 69
+    "total_conflicts_found": 60
 }

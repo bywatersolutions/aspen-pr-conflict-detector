@@ -1657,6 +1657,53 @@
                 {
                     "prs": [
                         {
+                            "number": 5049,
+                            "title": "DIS-3320",
+                            "author": "kidclamp",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5049"
+                        },
+                        {
+                            "number": 5056,
+                            "title": "DIS-3331: Docker cron container skips or breaks scheduled jobs and cannot see the site's data",
+                            "author": "lucasmontoya13",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5056"
+                        }
+                    ],
+                    "shared_files": [
+                        "code/web/release_notes/27.05.00.MD"
+                    ],
+                    "conflicts": [
+                        {
+                            "pr_a": {
+                                "number": 5049,
+                                "title": "DIS-3320",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5049"
+                            },
+                            "pr_b": {
+                                "number": 5056,
+                                "title": "DIS-3331: Docker cron container skips or breaks scheduled jobs and cannot see the site's data",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5056"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/27.05.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            234,
+                                            237
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        }
+                    ]
+                },
+                {
+                    "prs": [
+                        {
                             "number": 4820,
                             "title": "DIS-2608: Unit test portability",
                             "author": "Jacobomara901",
@@ -1702,9 +1749,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 53
+            "total_conflicts": 54
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 53
+    "total_conflicts_found": 54
 }

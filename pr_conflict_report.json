@@ -1657,6 +1657,53 @@
                 {
                     "prs": [
                         {
+                            "number": 5048,
+                            "title": "DIS-3315: Match NoveList series volumes by ISBN",
+                            "author": "samyoung-maker",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5048"
+                        },
+                        {
+                            "number": 5057,
+                            "title": "DIS-3335",
+                            "author": "Chloe070196",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5057"
+                        }
+                    ],
+                    "shared_files": [
+                        "code/web/sys/DBMaintenance/version_updates/27.05.00.php"
+                    ],
+                    "conflicts": [
+                        {
+                            "pr_a": {
+                                "number": 5048,
+                                "title": "DIS-3315: Match NoveList series volumes by ISBN",
+                                "author": "samyoung-maker",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5048"
+                            },
+                            "pr_b": {
+                                "number": 5057,
+                                "title": "DIS-3335",
+                                "author": "Chloe070196",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5057"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/27.05.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            41,
+                                            41
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        }
+                    ]
+                },
+                {
+                    "prs": [
+                        {
                             "number": 5049,
                             "title": "DIS-3320",
                             "author": "kidclamp",
@@ -1749,9 +1796,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 54
+            "total_conflicts": 55
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 54
+    "total_conflicts_found": 55
 }

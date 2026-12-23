@@ -1,6 +1,6 @@
 # Aspen PR Conflict Report
 
-Found **54** potential conflict(s) across **1** repository.
+Found **55** potential conflict(s) across **1** repository.
 
 ## Aspen-Discovery/aspen-discovery
 
@@ -119,6 +119,8 @@ Found **54** potential conflict(s) across **1** repository.
 | [#4882](https://github.com/Aspen-Discovery/aspen-discovery/pull/4882) DIS-2897: Add an S3-compatible/CDN storage backend for uploaded files | [#4905](https://github.com/Aspen-Discovery/aspen-discovery/pull/4905) DIS-2669: Split API usage data per third party | `code/web/sys/DBMaintenance/version_updates/26.11.00.php` | L41-L56 | @Jacobomara901, @lucasmontoya13 |
 
 </details>
+
+**[#5048](https://github.com/Aspen-Discovery/aspen-discovery/pull/5048)** ↔ **[#5057](https://github.com/Aspen-Discovery/aspen-discovery/pull/5057)** — `code/web/sys/DBMaintenance/version_updates/27.05.00.php` (L41-L41) — @Chloe070196, @samyoung-maker
 
 **[#5049](https://github.com/Aspen-Discovery/aspen-discovery/pull/5049)** ↔ **[#5056](https://github.com/Aspen-Discovery/aspen-discovery/pull/5056)** — `code/web/release_notes/27.05.00.MD` (L234-L237) — @kidclamp, @lucasmontoya13
 

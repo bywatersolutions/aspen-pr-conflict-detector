@@ -1663,16 +1663,139 @@
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5048"
                         },
                         {
+                            "number": 5051,
+                            "title": "DIS-3324: use internal greenhouse API if we have no branded Lida settings or greenhosue system variable",
+                            "author": "lathomas64",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5051"
+                        },
+                        {
+                            "number": 5054,
+                            "title": "DIS-3257: Added apple touch icon link to header when PWA is enabled.",
+                            "author": "lathomas64",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5054"
+                        },
+                        {
                             "number": 5057,
                             "title": "DIS-3335",
                             "author": "Chloe070196",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5057"
+                        },
+                        {
+                            "number": 5058,
+                            "title": "DIS-3321: Rate limit OAuth2 API requests per client",
+                            "author": "lucasmontoya13",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5058"
                         }
                     ],
                     "shared_files": [
+                        "code/web/release_notes/27.05.00.MD",
                         "code/web/sys/DBMaintenance/version_updates/27.05.00.php"
                     ],
                     "conflicts": [
+                        {
+                            "pr_a": {
+                                "number": 5054,
+                                "title": "DIS-3257: Added apple touch icon link to header when PWA is enabled.",
+                                "author": "lathomas64",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5054"
+                            },
+                            "pr_b": {
+                                "number": 5058,
+                                "title": "DIS-3321: Rate limit OAuth2 API requests per client",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5058"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/27.05.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            10,
+                                            11
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5051,
+                                "title": "DIS-3324: use internal greenhouse API if we have no branded Lida settings or greenhosue system variable",
+                                "author": "lathomas64",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5051"
+                            },
+                            "pr_b": {
+                                "number": 5058,
+                                "title": "DIS-3321: Rate limit OAuth2 API requests per client",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5058"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/27.05.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            5,
+                                            11
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5057,
+                                "title": "DIS-3335",
+                                "author": "Chloe070196",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5057"
+                            },
+                            "pr_b": {
+                                "number": 5058,
+                                "title": "DIS-3321: Rate limit OAuth2 API requests per client",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5058"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/27.05.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            34,
+                                            41
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
+                        {
+                            "pr_a": {
+                                "number": 5048,
+                                "title": "DIS-3315: Match NoveList series volumes by ISBN",
+                                "author": "samyoung-maker",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5048"
+                            },
+                            "pr_b": {
+                                "number": 5058,
+                                "title": "DIS-3321: Rate limit OAuth2 API requests per client",
+                                "author": "lucasmontoya13",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5058"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/27.05.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            41,
+                                            57
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": false
+                        },
                         {
                             "pr_a": {
                                 "number": 5048,
@@ -1796,9 +1919,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 55
+            "total_conflicts": 59
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 55
+    "total_conflicts_found": 59
 }

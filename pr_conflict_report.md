@@ -1,6 +1,6 @@
 # Aspen PR Conflict Report
 
-Found **55** potential conflict(s) across **1** repository.
+Found **59** potential conflict(s) across **1** repository.
 
 ## Aspen-Discovery/aspen-discovery
 
@@ -120,7 +120,31 @@ Found **55** potential conflict(s) across **1** repository.
 
 </details>
 
-**[#5048](https://github.com/Aspen-Discovery/aspen-discovery/pull/5048)** ↔ **[#5057](https://github.com/Aspen-Discovery/aspen-discovery/pull/5057)** — `code/web/sys/DBMaintenance/version_updates/27.05.00.php` (L41-L41) — @Chloe070196, @samyoung-maker
+### Cluster 3 — 5 PRs, 5 conflict(s)
+
+**Authors:** @Chloe070196, @lathomas64, @lucasmontoya13, @samyoung-maker
+
+**Files:** `code/web/release_notes/27.05.00.MD`, `code/web/sys/DBMaintenance/version_updates/27.05.00.php`
+
+**PRs:**
+- [#5048](https://github.com/Aspen-Discovery/aspen-discovery/pull/5048) DIS-3315: Match NoveList series volumes by ISBN
+- [#5051](https://github.com/Aspen-Discovery/aspen-discovery/pull/5051) DIS-3324: use internal greenhouse API if we have no branded Lida settings or greenhosue system variable
+- [#5054](https://github.com/Aspen-Discovery/aspen-discovery/pull/5054) DIS-3257: Added apple touch icon link to header when PWA is enabled.
+- [#5057](https://github.com/Aspen-Discovery/aspen-discovery/pull/5057) DIS-3335
+- [#5058](https://github.com/Aspen-Discovery/aspen-discovery/pull/5058) DIS-3321: Rate limit OAuth2 API requests per client
+
+<details>
+<summary>Pairwise details</summary>
+
+| PR A | PR B | Conflicting Files | Overlapping Lines | Authors |
+|------|------|-------------------|-------------------|---------|
+| [#5054](https://github.com/Aspen-Discovery/aspen-discovery/pull/5054) DIS-3257: Added apple touch icon link to header when PWA is enabled. | [#5058](https://github.com/Aspen-Discovery/aspen-discovery/pull/5058) DIS-3321: Rate limit OAuth2 API requests per client | `code/web/release_notes/27.05.00.MD` | L10-L11 | @lathomas64, @lucasmontoya13 |
+| [#5051](https://github.com/Aspen-Discovery/aspen-discovery/pull/5051) DIS-3324: use internal greenhouse API if we have no branded Lida settings or greenhosue system variable | [#5058](https://github.com/Aspen-Discovery/aspen-discovery/pull/5058) DIS-3321: Rate limit OAuth2 API requests per client | `code/web/release_notes/27.05.00.MD` | L5-L11 | @lathomas64, @lucasmontoya13 |
+| [#5057](https://github.com/Aspen-Discovery/aspen-discovery/pull/5057) DIS-3335 | [#5058](https://github.com/Aspen-Discovery/aspen-discovery/pull/5058) DIS-3321: Rate limit OAuth2 API requests per client | `code/web/sys/DBMaintenance/version_updates/27.05.00.php` | L34-L41 | @Chloe070196, @lucasmontoya13 |
+| [#5048](https://github.com/Aspen-Discovery/aspen-discovery/pull/5048) DIS-3315: Match NoveList series volumes by ISBN | [#5058](https://github.com/Aspen-Discovery/aspen-discovery/pull/5058) DIS-3321: Rate limit OAuth2 API requests per client | `code/web/sys/DBMaintenance/version_updates/27.05.00.php` | L41-L57 | @lucasmontoya13, @samyoung-maker |
+| [#5048](https://github.com/Aspen-Discovery/aspen-discovery/pull/5048) DIS-3315: Match NoveList series volumes by ISBN | [#5057](https://github.com/Aspen-Discovery/aspen-discovery/pull/5057) DIS-3335 | `code/web/sys/DBMaintenance/version_updates/27.05.00.php` | L41-L41 | @Chloe070196, @samyoung-maker |
+
+</details>
 
 **[#5049](https://github.com/Aspen-Discovery/aspen-discovery/pull/5049)** ↔ **[#5056](https://github.com/Aspen-Discovery/aspen-discovery/pull/5056)** — `code/web/release_notes/27.05.00.MD` (L234-L237) — @kidclamp, @lucasmontoya13
 

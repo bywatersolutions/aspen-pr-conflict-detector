@@ -1,10 +1,10 @@
 # Aspen PR Conflict Report
 
-Found **62** potential conflict(s) across **1** repository.
+Found **60** potential conflict(s) across **1** repository.
 
 ## Aspen-Discovery/aspen-discovery
 
-### Cluster 1 — 26 PRs, 49 conflict(s)
+### Cluster 1 — 25 PRs, 47 conflict(s)
 
 **Authors:** @Chloe070196, @Jacobomara901, @JonahCWilson, @LiYanjun19, @kidclamp, @lucasmontoya13, @mdnoble73, @samyoung-maker, @tomascohen
 
@@ -36,7 +36,6 @@ Found **62** potential conflict(s) across **1** repository.
 - [#5016](https://github.com/Aspen-Discovery/aspen-discovery/pull/5016) DIS-3278: Docker: OAuth2 support, upload limits, smaller build context and Apache/php-fpm sizing
 - [#5017](https://github.com/Aspen-Discovery/aspen-discovery/pull/5017) DIS-2953: updateCommunityTranslations leaks a curl handle per batch and silently stops importing partway through the run
 - [#5018](https://github.com/Aspen-Discovery/aspen-discovery/pull/5018) DIS-3286: Batch Update Holidays: exact code matching, years and location dates
-- [#5060](https://github.com/Aspen-Discovery/aspen-discovery/pull/5060) DIS-3343: Fix MFHD import failing on 856 fields
 
 <details>
 <summary>Pairwise details</summary>
@@ -52,8 +51,6 @@ Found **62** potential conflict(s) across **1** repository.
 | [#4841](https://github.com/Aspen-Discovery/aspen-discovery/pull/4841) DIS-894: Omeka integration | [#4970](https://github.com/Aspen-Discovery/aspen-discovery/pull/4970) DIS-2929: Header and footer customization options for themes | `code/web/sys/DBMaintenance/version_updates/26.12.00.php`, `code/web/index.php` | L40-L81, L58-L64 | @Jacobomara901, @lucasmontoya13 |
 | [#4242](https://github.com/Aspen-Discovery/aspen-discovery/pull/4242) DIS-2374 | [#4902](https://github.com/Aspen-Discovery/aspen-discovery/pull/4902) DIS-2276: BorrowBox integration | `code/web/sys/DBMaintenance/version_updates/26.12.00.php`, `tests/phpunit/phpunit.xml` | L41-L54, L21-L27 | @Jacobomara901, @kidclamp |
 | [#4242](https://github.com/Aspen-Discovery/aspen-discovery/pull/4242) DIS-2374 | [#4841](https://github.com/Aspen-Discovery/aspen-discovery/pull/4841) DIS-894: Omeka integration | `code/web/sys/DBMaintenance/version_updates/26.12.00.php`, `tests/phpunit/phpunit.xml` | L41-L54, L21-L27 | @Jacobomara901, @kidclamp |
-| [#5017](https://github.com/Aspen-Discovery/aspen-discovery/pull/5017) DIS-2953: updateCommunityTranslations leaks a curl handle per batch and silently stops importing partway through the run | [#5060](https://github.com/Aspen-Discovery/aspen-discovery/pull/5060) DIS-3343: Fix MFHD import failing on 856 fields | `code/web/release_notes/26.12.00.MD` | L205-L206 | @lucasmontoya13, @samyoung-maker |
-| [#4916](https://github.com/Aspen-Discovery/aspen-discovery/pull/4916) DIS-1202: Fix overdrive Records to Reindex  | [#5060](https://github.com/Aspen-Discovery/aspen-discovery/pull/5060) DIS-3343: Fix MFHD import failing on 856 fields | `code/web/release_notes/26.12.00.MD` | L206-L211 | @LiYanjun19, @samyoung-maker |
 | [#4993](https://github.com/Aspen-Discovery/aspen-discovery/pull/4993) DIS-3127: add new setting to aspen_lida_general_settings | [#5018](https://github.com/Aspen-Discovery/aspen-discovery/pull/5018) DIS-3286: Batch Update Holidays: exact code matching, years and location dates | `code/web/release_notes/26.12.00.MD` | L9-L13 | @mdnoble73, @samyoung-maker |
 | [#4992](https://github.com/Aspen-Discovery/aspen-discovery/pull/4992) DIS-2984: add new setting to aspen_lida_general_settings | [#5018](https://github.com/Aspen-Discovery/aspen-discovery/pull/5018) DIS-3286: Batch Update Holidays: exact code matching, years and location dates | `code/web/release_notes/26.12.00.MD` | L5-L13 | @mdnoble73, @samyoung-maker |
 | [#4902](https://github.com/Aspen-Discovery/aspen-discovery/pull/4902) DIS-2276: BorrowBox integration | [#5018](https://github.com/Aspen-Discovery/aspen-discovery/pull/5018) DIS-3286: Batch Update Holidays: exact code matching, years and location dates | `code/web/release_notes/26.12.00.MD` | L12-L13 | @Jacobomara901, @samyoung-maker |

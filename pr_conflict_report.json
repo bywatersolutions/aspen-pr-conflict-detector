@@ -154,12 +154,6 @@
                             "title": "DIS-3286: Batch Update Holidays: exact code matching, years and location dates",
                             "author": "samyoung-maker",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5018"
-                        },
-                        {
-                            "number": 5060,
-                            "title": "DIS-3343: Fix MFHD import failing on 856 fields",
-                            "author": "samyoung-maker",
-                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5060"
                         }
                     ],
                     "shared_files": [
@@ -491,58 +485,6 @@
                                         [
                                             21,
                                             27
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
-                                "number": 5017,
-                                "title": "DIS-2953: updateCommunityTranslations leaks a curl handle per batch and silently stops importing partway through the run",
-                                "author": "lucasmontoya13",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5017"
-                            },
-                            "pr_b": {
-                                "number": 5060,
-                                "title": "DIS-3343: Fix MFHD import failing on 856 fields",
-                                "author": "samyoung-maker",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5060"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            205,
-                                            206
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": false
-                        },
-                        {
-                            "pr_a": {
-                                "number": 4916,
-                                "title": "DIS-1202: Fix overdrive Records to Reindex ",
-                                "author": "LiYanjun19",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4916"
-                            },
-                            "pr_b": {
-                                "number": 5060,
-                                "title": "DIS-3343: Fix MFHD import failing on 856 fields",
-                                "author": "samyoung-maker",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5060"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/release_notes/26.12.00.MD",
-                                    "overlapping_ranges": [
-                                        [
-                                            206,
-                                            211
                                         ]
                                     ]
                                 }
@@ -2021,9 +1963,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 62
+            "total_conflicts": 60
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 62
+    "total_conflicts_found": 60
 }

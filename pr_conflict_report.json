@@ -429,6 +429,76 @@
                         },
                         {
                             "pr_a": {
+                                "number": 4242,
+                                "title": "DIS-2374",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4242"
+                            },
+                            "pr_b": {
+                                "number": 4902,
+                                "title": "DIS-2276: BorrowBox integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            41,
+                                            54
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "tests/phpunit/phpunit.xml",
+                                    "overlapping_ranges": [
+                                        [
+                                            21,
+                                            27
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4242,
+                                "title": "DIS-2374",
+                                "author": "kidclamp",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4242"
+                            },
+                            "pr_b": {
+                                "number": 4841,
+                                "title": "DIS-894: Omeka integration",
+                                "author": "Jacobomara901",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "overlapping_ranges": [
+                                        [
+                                            41,
+                                            54
+                                        ]
+                                    ]
+                                },
+                                {
+                                    "filename": "tests/phpunit/phpunit.xml",
+                                    "overlapping_ranges": [
+                                        [
+                                            21,
+                                            27
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
+                        },
+                        {
+                            "pr_a": {
                                 "number": 5017,
                                 "title": "DIS-2953: updateCommunityTranslations leaks a curl handle per batch and silently stops importing partway through the run",
                                 "author": "lucasmontoya13",
@@ -1391,32 +1461,6 @@
                         },
                         {
                             "pr_a": {
-                                "number": 4242,
-                                "title": "DIS-2374",
-                                "author": "kidclamp",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4242"
-                            },
-                            "pr_b": {
-                                "number": 4902,
-                                "title": "DIS-2276: BorrowBox integration",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4902"
-                            },
-                            "conflicting_files": [
-                                {
-                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
-                                    "overlapping_ranges": [
-                                        [
-                                            41,
-                                            54
-                                        ]
-                                    ]
-                                }
-                            ],
-                            "verified": true
-                        },
-                        {
-                            "pr_a": {
                                 "number": 4841,
                                 "title": "DIS-894: Omeka integration",
                                 "author": "Jacobomara901",
@@ -1475,18 +1519,18 @@
                                 "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4242"
                             },
                             "pr_b": {
-                                "number": 4841,
-                                "title": "DIS-894: Omeka integration",
-                                "author": "Jacobomara901",
-                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4841"
+                                "number": 4638,
+                                "title": "DIS-164: feat: support koha bookings",
+                                "author": "Chloe070196",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
                             },
                             "conflicting_files": [
                                 {
-                                    "filename": "code/web/sys/DBMaintenance/version_updates/26.12.00.php",
+                                    "filename": "tests/phpunit/phpunit.xml",
                                     "overlapping_ranges": [
                                         [
-                                            41,
-                                            54
+                                            21,
+                                            24
                                         ]
                                     ]
                                 }
@@ -1977,9 +2021,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 61
+            "total_conflicts": 62
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 61
+    "total_conflicts_found": 62
 }

@@ -154,6 +154,12 @@
                             "title": "DIS-3286: Batch Update Holidays: exact code matching, years and location dates",
                             "author": "samyoung-maker",
                             "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5018"
+                        },
+                        {
+                            "number": 5062,
+                            "title": "DIS-2041: Reindex lists when visibility changes",
+                            "author": "samyoung-maker",
+                            "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5062"
                         }
                     ],
                     "shared_files": [
@@ -485,6 +491,32 @@
                                         [
                                             21,
                                             27
+                                        ]
+                                    ]
+                                }
+                            ],
+                            "verified": true
+                        },
+                        {
+                            "pr_a": {
+                                "number": 4638,
+                                "title": "DIS-164: feat: support koha bookings",
+                                "author": "Chloe070196",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/4638"
+                            },
+                            "pr_b": {
+                                "number": 5062,
+                                "title": "DIS-2041: Reindex lists when visibility changes",
+                                "author": "samyoung-maker",
+                                "url": "https://github.com/Aspen-Discovery/aspen-discovery/pull/5062"
+                            },
+                            "conflicting_files": [
+                                {
+                                    "filename": "code/web/release_notes/26.12.00.MD",
+                                    "overlapping_ranges": [
+                                        [
+                                            320,
+                                            320
                                         ]
                                     ]
                                 }
@@ -1963,9 +1995,9 @@
                     ]
                 }
             ],
-            "total_conflicts": 60
+            "total_conflicts": 61
         }
     ],
     "total_repositories_scanned": 1,
-    "total_conflicts_found": 60
+    "total_conflicts_found": 61
 }
